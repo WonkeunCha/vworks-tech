@@ -21,6 +21,15 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "해커들이 공군 클라우드 컴퓨팅 시스템에 침입했으나 핵심 부분은 영향 없음",
+      "summary": "미 공군의 클라우드 컴퓨팅 시스템이 해커의 침입을 받았습니다. 그러나 국방부는 작전에 직결되는 핵심 시스템은 영향을 받지 않았다고 밝혔습니다. 해커들은 클라우드 환경의 일부 영역에 접근했으나, 국가안보에 미치는 영향은 제한적인 것으로 파악되었습니다. 현재 공군과 관련 기관들이 침투 경로를 조사하고 보안 조치를 강화하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "유조선 사이버공격, EU 양자 법안, 새로운 VirusTotal 기능",
       "summary": "SecurityWeek에서 보도한 최신 사이버보안 뉴스로, 유조선을 대상으로 한 사이버공격 사건이 발생했습니다. 유럽연합은 양자 컴퓨팅 시대에 대비한 새로운 양자 보안 법안을 추진하고 있습니다. 또한 악성코드 분석 플랫폼인 VirusTotal이 새로운 기능들을 추가하여 보안 전문가들의 위협 탐지 능력을 강화하고 있습니다. 이러한 뉴스들은 해상 운송 보안, 미래 암호화 보안, 그리고 위협 분석 도구의 발전을 보여주고 있습니다.",
       "category": "보안",
@@ -5332,7 +5341,7 @@
   ],
   "sources": {
     "Dell": 142,
-    "SecurityWeek": 395,
+    "SecurityWeek": 396,
     "HPE": 28,
     "VAST Data": 27
   }

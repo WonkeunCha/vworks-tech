@@ -3,10 +3,10 @@
     {
       "key": "2026-Q4",
       "file": "news-2026-Q4.json",
-      "count": 592,
+      "count": 593,
       "sources": {
         "Dell": 142,
-        "SecurityWeek": 395,
+        "SecurityWeek": 396,
         "HPE": 28,
         "VAST Data": 27
       },
@@ -74,6 +74,6 @@
       }
     }
   ],
-  "totalItems": 4468,
-  "lastUpdated": "2026-11-29T06:11:53.850Z"
+  "totalItems": 4469,
+  "lastUpdated": "2026-11-30T06:52:27.774Z"
 }
