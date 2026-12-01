@@ -3,12 +3,174 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "Dell AI 데이터 플랫폼으로 엔터프라이즈 AI 가속화",
+      "summary": "Dell AI 데이터 플랫폼은 NVIDIA cuDF GPU 가속을 데이터 엔진에 도입하여 엔터프라이즈가 데이터를 준비하고 SQL 쿼리를 더 빠르게 실행할 수 있도록 지원합니다. NVIDIA cuDF Router는 각 Spark 작업의 특성에 따라 CPU 또는 GPU 리소스로 라우팅하여 팀이 각 작업을 수동으로 라우팅하지 않고도 컴퓨팅 리소스를 더 효율적으로 사용할 수 있습니다. Dell PowerScale 및 ObjectScale과 함께 제공되는 NVIDIA OpenShell 참조 아키텍처는 엔터프라이즈 데이터에 AI 에이전트가 접근할 수 있는 범위를 제어하며, Dell 스토리지가 요청을 검증하고 자격 증명은 에이전트 샌드박스 외부에 보관됩니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/dell-ai-data-platform-accelerates-enterprise-ai",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Planet X, 프레임 드롭이 없는 스튜디오를 구축하다",
+      "summary": "Planet X Studios는 NVIDIA RTX PRO 6000 Blackwell GPU가 장착된 Dell Pro Precision Tower T2 워크스테이션 4대로 커스텀 렌더 클러스터를 구축하여 촬영 중 Unreal Engine의 변경 사항을 프레임 손실 없이 처리할 수 있는 충분한 컴퓨팅 성능을 확보했습니다. 표준 구성 대신 Dell 하드웨어를 Disguise 렌더 노드로 사용함으로써 Planet X는 유연한 작업 기반 렌더링을 구현했고, 팀은 반사, 그림자, 파티클 등에 처리 성능을 즉시 재할당할 수 있게 되었습니다. 스튜디오는 가우시안 스플래팅, 마커리스 모션 캡처, 라이브 오디언스 기반 게임쇼로 진출하고 있으며, 향후 발전에 대응하기 위해 추가 워크스테이션을 계속 도입할 계획입니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/planet-x-built-a-studio-that-never-drops-frames",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "종량제 인프라가 IT 지출을 수요와 일치시키는 방법",
+      "summary": "Dell Technologies가 후원한 IDC의 2026년 4월 Business Value White Paper에 따르면, Dell APEX 종량제 구독 솔루션을 사용하는 조직들은 평균 264%의 3년 투자수익률과 8개월의 투자 회수 기간을 달성했습니다. 연구에 참여한 조직들은 Dell APEX를 통해 IT 인프라 팀의 효율성이 평균 50% 증가했으며, 새로운 IT 자원을 67% 더 빠르게 배포하고 비즈니스 수요에 63% 더 빠르게 대응할 수 있었습니다. Dell APEX Infrastructure는 고객이 사용한 자원에 대해서만 비용을 지불하는 구독 기반 종량제 모델입니다. 또한 100개 VM당 3년간의 운영 비용이 40% 감소했으며, IDC는 이러한 조직들이 용량을 수요와 맞추고, IT 효율성을 개선하며, 비즈니스 필요에 더 빠르게 대응할 수 있었다고 보고했습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/how-pay-per-use-infrastructure-can-align-it-spending-with-demand",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE, NVIDIA와 협력하여 에이전트 AI 발전 - 기업의 AI 에이전트, 데이터 및 토큰 비용 제어 강화",
+      "summary": "HPE는 NVIDIA GTC DC 2026에서 HPE AI Factory와 NVIDIA 포트폴리오의 혁신을 발표했습니다. 이 개선사항은 기업들이 자율 AI를 대규모로 구축, 관리 및 운영할 수 있도록 지원합니다. 새로운 솔루션은 추론이 실행되는 위치와 AI 에이전트가 수행할 수 있는 작업에 대한 더 큰 제어권을 제공하면서, 운영자들이 인프라와 토큰 비용을 효과적으로 관리할 수 있도록 합니다. AI가 더욱 복잡한 비즈니스 작업을 담당함에 따라, 기업들은 각 워크로드에 맞는 최적의 모델을 선택하고 AI 에이전트가 수행할 수 있는 작업을 정의해야 합니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "VAST Polaris를 통한 멀티클라우드 스토리지 배포 자동화",
+      "summary": "VAST Polaris는 단일 제어 평면에서 여러 클라우드 환경에 걸친 VAST 스토리지 클러스터의 배포, 업그레이드 및 자가 치유 기능을 자동화하는 솔루션입니다. 이 플랫폼은 AWS, Azure, Google Cloud 등 주요 클라우드 제공업체 전반에서 멀티클라우드 스토리지 인프라를 효율적으로 관리할 수 있게 해줍니다. VAST Polaris를 통해 조직은 복잡한 클라우드 환경에서 스토리지 운영을 간소화하고, 프로비저닝 시간을 단축하며, 운영 비용을 절감할 수 있습니다. 또한 자동화된 자가 치유 메커니즘을 통해 시스템 안정성을 높이고 다운타임을 최소화합니다. 이러한 기능들은 엔터프라이즈 조직이 멀티클라우드 전략을 더욱 효과적으로 구현하고 관리할 수 있도록 지원합니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/automating-multi-cloud-storage-deployment-with-vast-polaris",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "easyDNS 데이터 유출 사고로 고객 정보 영향",
+      "summary": "DNS 서비스 제공업체인 easyDNS에서 고객 정보가 유출되는 데이터 침해 사고가 발생했습니다. 이번 사고로 고객의 AWS 키, 이름, 연락처 등의 개인정보가 영향을 받은 것으로 확인되었습니다. easyDNS는 고객들에게 이번 사건을 공시하고 영향받은 사용자들에게 즉시 보안 조치를 취할 것을 권고하고 있습니다. 이번 유출 사건은 클라우드 서비스 사용자들의 중요한 인증 정보가 노출되었을 가능성을 시사하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Typo3 CMS 취약점이 공격에 악용되고 있음",
+      "summary": "Typo3 CMS의 CVE-2026-125160 취약점이 실제 공격에 악용되고 있습니다. 이 취약점은 XSS(크로스 사이트 스크립팅) 공격으로 이어질 수 있습니다. 미국 사이버보안기관(CISA)의 알려진 악용 취약점(KEV) 목록에 포함되어 있습니다. 공격자들이 이 취약점을 이용해 활발하게 공격을 시도하고 있어 Typo3 CMS 운영자들의 시급한 패치 적용이 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "암호화 루머 속에서 Anthropic, PQC에 대한 AI 발견 공격 공개",
+      "summary": "Anthropic이 인공지능을 통해 양자 내성 암호화(PQC) 기술에 대한 새로운 공격 방식을 발견했다고 밝혔습니다. 이번 발견은 양자 컴퓨팅 시대에 대비하기 위해 개발 중인 차세대 암호화 기술의 취약점을 드러낸 것으로, 사이버보안 커뮤니티에서 주목하고 있습니다. AI 기반 보안 연구를 통해 기존의 인간 중심 분석으로는 발견하지 못한 새로운 위협이 식별되었습니다. 이는 PQC 표준 개발 과정에서 추가적인 검증과 개선이 필요함을 시사합니다. Anthropic의 이번 성과는 AI 기술이 사이버보안 위협 발견에 활용될 수 있는 가능성을 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "React2Keys 캠페인, React2Shell 취약점 악용으로 5만 개의 자격증명 탈취",
+      "summary": "React2Keys 캠페인이 React2Shell 취약점을 악용하여 5만 개의 사용자 자격증명을 탈취하는 대규모 데이터 유출 사건이 발생했습니다. 이 공격 캠페인은 React 라이브러리의 보안 취약점을 활용하여 조직적으로 민감한 인증 정보를 수집했습니다. 해당 취약점은 웹 애플리케이션 개발 환경에서 광범위하게 사용되는 React 프레임워크의 심각한 보안 결함으로 지적되고 있습니다. 보안 전문가들은 영향받은 조직들에 대해 즉시 보안 패치 적용과 사용자 자격증명 변경을 권고하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "캐나다 정부, AI 지원 사이버공격 적발...일부 서비스 오프라인 경고",
+      "summary": "캐나다 정부가 AI 기술을 활용한 것으로 의심되는 사이버공격을 적발했다고 보도했습니다. 정부는 이번 공격으로 일부 정부 서비스가 오프라인 상태에 빠질 수 있다고 경고했습니다. 이는 최근 국가 차원의 주요 인프라를 대상으로 한 고도화된 사이버 위협이 증가하고 있음을 시사합니다. AI 기술이 접목된 사이버공격은 더욱 정교하고 탐지가 어려워질 수 있다는 점에서 우려를 낳고 있습니다. 캐나다 정부는 현재 상황을 파악하고 대응 조치를 취하고 있는 것으로 알려졌습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "워드프레스 WP Rocket 중요 취약점, 패치 후 며칠 만에 악용됨",
+      "summary": "워드프레스 플러그인인 WP Rocket의 중요 취약점이 보안 패치가 배포된 지 불과 며칠 만에 실제 공격에 악용되고 있습니다. 이번 취약점은 높은 심각도로 평가되며, 많은 사용자들이 아직 업데이트를 적용하지 않아 위험에 노출되어 있습니다. 보안 전문가들은 사용자들이 즉시 최신 버전으로 업그레이드할 것을 권고하고 있습니다. WP Rocket은 워드프레스 사이트 최적화를 위해 광범위하게 사용되는 플러그인으로, 이번 공격으로 인해 다수의 웹사이트가 위협받을 수 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "일본 전력 대기업 JERA에서 해커가 데이터 유출",
+      "summary": "일본의 주요 전력 회사인 JERA에서 해커들이 데이터를 불법으로 유출하는 사건이 발생했습니다. 이 사건은 중요한 에너지 인프라를 담당하는 기업이 사이버 공격의 표적이 되었음을 시사합니다. JERA는 일본의 주요 전력 공급업체 중 하나로, 이번 데이터 유출은 국가 주요 기반시설의 보안 위험성을 드러냈습니다. 해커들이 어떤 종류의 데이터를 유출했는지와 공격의 규모에 대한 조사가 진행 중입니다. 이번 사건은 에너지 부문의 사이버보안 강화의 필요성을 강조하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Anthropic, 안전 우려로 최신 AI 모델 훈련 연기",
+      "summary": "AI 안전 연구 기업인 Anthropic이 안전 문제로 인해 최신 AI 모델의 훈련을 지연시켰다. 이는 AI 모델 개발 과정에서 안전성을 최우선으로 고려하려는 회사의 의지를 보여주는 사례이다. Anthropic은 모델 훈련 중 발견된 잠재적 위험 요소들을 충분히 검토하고 완화하기 위해 일정을 조정하기로 결정했다. 이러한 조치는 AI 기술의 안전한 배포와 운영에 대한 업계의 책임감 있는 접근 방식을 반영한다. AI 모델의 안전성 검증은 사이버보안 및 AI 거버넌스 측면에서 중요한 고려사항이 되고 있다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "AI가 소아암 분석을 며칠에서 몇 시간으로 단축",
       "summary": "독일 하이델베르그의 호프 소아암센터(KiTZ)는 AI를 활용하여 종양 분석 시간을 60% 단축하여 과거 며칠 소요되던 프로세스를 단 몇 시간으로 줄였습니다. 동일한 인프라가 아시아, 아프리카, 남미의 병원들을 연결하여 자원이 부족한 의료기관도 실시간으로 세계 수준의 소아 종양학 인사이트에 접근할 수 있게 합니다. 이는 의학의 가장 시급한 임무 중 하나인 소아암 퇴치에 직접 기여하는 AI의 활용 사례입니다. Dell은 이를 가능하게 하는 인프라를 제공합니다.",
       "category": "서버",
       "source": "Dell",
       "sourceUrl": "https://www.dell.com/en-us/blog/ai-turns-childhood-cancer-analysis-from-days-to-hours",
       "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Dell과 Reflection: 연방 정부 업무를 위한 안전하고 임무 준비 완료된 추론 제공",
+      "summary": "Dell AI 에코시스템 프로그램의 일원인 Reflection은 Iris Safety Evaluations(ISE)를 발표하고 Iris Cyber Probe(ICP)와 Iris Content Guard(ICG)를 출시하여 추론 중 및 이후에 해로움을 감지하고 해결하는 데 도움을 줍니다. 이러한 도구들은 NVIDIA와 함께 Dell AI Factory에서 지원될 예정입니다. Dell과 Reflection은 12월에 Dell Automation Platform, Kubernetes 및 NVIDIA GPU를 사용하여 Dell AI Factory에서 Beam Inference Stack의 배포를 자동화하는 블루프린트를 개발하고 있습니다. 연방 기관들은 이러한 온프레미스 방식을 통해 초지능(SI)을 임무 데이터 근처에 유지하면서 배포 및 독점 데이터에 대한 통제권을 유지할 수 있습니다. 이는 대화형 보조자, 문서 요약, 지식 발견 및 개발자 도구와 같은 애플리케이션을 지원하도록 설계되었습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/dell-and-reflection-delivering-safe-mission-ready-inference-for-federal-workloads",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE, 분석 기능과 강화된 데이터 보호 기능이 탑재된 미션 크리티컬 시스템 출시",
+      "summary": "HPE는 2026년 11월 30일 인텔 Xeon 6 프로세서 기반의 3가지 내결함 시스템을 발표했습니다. HPE Nonstop Compute T40 X6, T50 X6, T90 X6는 항상 운영되는 비즈니스를 지원하는 미션 크리티컬 인프라를 현대화하도록 설계되었습니다. 이 시스템들은 새로운 컴퓨팅, 네트워킹, 스토리지, 데이터 보호 및 소프트웨어 기능을 도입하면서도 기존 운영 모델과 애플리케이션을 그대로 유지할 수 있습니다. HPE는 또한 Striim과의 협력을 통해 실시간 분석 기능을 추가했습니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-introduces-mission-critical-systems-with-analytics-and-enhanced-data-protection.html",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "LLM 추론에 필요한 GPU 개수는 몇 개일까?",
+      "summary": "VAST Data의 이 블로그 기사는 AI 인프라 구축을 계획하는 조직들을 위해 LLM(Large Language Model) 추론에 필요한 GPU 개수를 계산하는 방법을 설명합니다. 토큰(token), KV 캐시(Key-Value cache), 그리고 벡터 데이터베이스 같은 핵심 개념들을 분석하여 실제 필요한 컴퓨팅 리소스를 파악할 수 있도록 가이드합니다. 이 기사는 AI 팩토리 구축 시 최적의 GPU 배치 계획을 세우기 위한 실용적인 체크리스트와 계산 방법을 제공합니다. 조직의 구체적인 워크로드와 성능 요구사항에 따라 필요한 GPU 리소스를 정확하게 산정할 수 있는 프레임워크를 제시합니다. 이를 통해 비용 효율성과 성능의 균형을 맞추면서 LLM 추론 인프라를 최적화할 수 있습니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/how-many-gpus-do-you-need-for-llm-inference",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "pCloud, 해커가 암호화된 비밀번호 관리자 데이터에 접근했다고 발표",
+      "summary": "클라우드 저장소 서비스 pCloud가 해커들이 암호화된 비밀번호 관리자 데이터에 접근했다고 공식 발표했습니다. 이번 보안 사건은 사용자들의 민감한 정보가 유출될 수 있다는 우려를 야기하고 있습니다. 해당 데이터가 암호화되어 있다는 점이 직접적인 피해를 제한할 수 있으나, 보안 전문가들은 추가적인 조치를 권고하고 있습니다. pCloud는 영향을 받은 사용자들에게 즉시 비밀번호 변경 및 계정 보안 검토를 권장하고 있습니다. 이번 사건은 클라우드 서비스의 보안성에 대한 의문을 제기하고 있으며, 사용자들의 데이터 보호에 대한 중요성을 다시 한번 강조하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "'4HTTP2SHELL' Cacti 취약점이 공격에 악용되고 있음",
+      "summary": "Cacti 모니터링 도구의 '4HTTP2SHELL'이라는 취약점이 실제 공격에 악용되고 있습니다. 해커들이 이 취약점을 통해 시스템에 접근하고 악의적인 행동을 수행하고 있는 것으로 확인되었습니다. 이 취약점은 PHP 기반 시스템에서 발견된 것으로 보이며, 광범위한 사이버 위협으로 간주되고 있습니다. SecurityWeek이 보도한 이 사건은 Cacti 사용자들에게 즉각적인 보안 조치를 취할 필요성을 강조하고 있습니다. 해당 취약점에 대한 패치 적용 및 시스템 보안 강화가 권장되고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "date": "2026-11-30"
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
@@ -5340,9 +5502,9 @@
     }
   ],
   "sources": {
-    "Dell": 142,
-    "SecurityWeek": 396,
-    "HPE": 28,
-    "VAST Data": 27
+    "Dell": 146,
+    "HPE": 30,
+    "VAST Data": 29,
+    "SecurityWeek": 406
   }
 }
