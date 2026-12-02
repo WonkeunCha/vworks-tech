@@ -3,6 +3,213 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "One의 힘을 실천하다: 파트너 기회를 성장으로 전환",
+      "summary": "HPE는 6월 라스베이거스에서 개최된 HPE Discover와 HPE 파트너 성장 정상회담에서 'One의 힘(Power of One)' 전략을 발표했습니다. 이는 HPE 전체 포트폴리오에 걸쳐 더 많은 기회를 창출하고, 단일 파트너 프로그램을 통해 성장을 더욱 간단하고 예측 가능하게 하며, 파트너사들이 HPE와 협력하는 방식을 개선하는 것을 목표로 합니다. HPE는 이후 HPE와 Juniper 파트너사들을 HPE Partner Ready Vantage 프로그램으로 통합하고, Partner Day One을 출시하며, 새로운 인센티브와 기회를 제공함으로써 상당한 진전을 이루었습니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/the-power-of-one-in-action-turning-partner-opportunity-into-growth.html",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE와 AMD, 개방형 대규모 AI 인프라 솔루션 가속화",
+      "summary": "HPE와 AMD는 2026년 12월 2일 바르셀로나에서 AI 배포, 에이전트 전환, 엔터프라이즈 현대화를 가속화하기 위한 협력 확대를 발표했습니다. 양사는 수십 년간의 공동 혁신을 바탕으로 AMD Helios™ AI Rack by HPE를 통해 개방형 표준 기반 인프라를 선보이고 있습니다. 새로운 혁신 사항으로는 검증된 HPE 네트워킹 참조 아키텍처, 모듈식 AI 관리 소프트웨어, 네트워킹을 위한 목적 맞춤형 에이전트 AIOps 등이 포함되어 있습니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-and-amd-accelerate-open-at-scale-ai-infrastructure-solutions.html",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE, 배포부터 복구까지 주권 클라우드 제어 강화",
+      "summary": "HPE가 규제 대상 기업, 정부 기관 및 서비스 제공업체에게 워크로드 배치, 인프라 관리, 데이터 복원력에 대한 더 큰 제어 권한을 제공하는 새로운 주권 클라우드 기능을 발표했습니다. 이러한 혁신은 조직이 정의된 지리적 및 운영적 경계 내에서 인프라를 현대화하고 클라우드 서비스를 제공하면서 퍼블릭 클라우드와 온프레미스 환경 전반에 걸쳐 지출을 관리할 수 있게 합니다. 주권 요구사항은 워크로드의 전체 수명 주기에 걸쳐 적용되며, 누가 접근할 수 있는지를 포함한 여러 운영 측면을 결정합니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-strengthens-sovereign-cloud-control-from-deployment-to-recovery.html",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE Financial Services, 엔터프라이즈 현대화 및 AI 배포 가속화를 위한 새로운 재인증 솔루션 출시",
+      "summary": "HPE Financial Services(HPEFS)는 바르셀로나에서 개최된 HPE Discover 2026 행사에서 엔터프라이즈 현대화 및 AI 투자를 가속화하기 위한 새로운 솔루션을 출시했습니다. 신제품인 HPE Recertified는 기존 및 이전 세대의 중고 HPE 기술로 구성된 글로벌 포트폴리오로, 엔터프라이즈 서버, 스토리지, 네트워킹, GPU 가속 AI 인프라를 아우릅니다. 이 솔루션은 신뢰할 수 있는 HPE 기술에 대한 빠르고 저렴한 접근을 제공하고, 변동하는 IT 경제의 영향을 줄이는 새로운 금융 옵션을 함께 제시합니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-financial-services-introduces-new-recertified-solutions-to-accelerate-enterprise-modernization-and-ai-deployment-by-providing-fast-affordable-access-to-a-trusted-supply.html",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE, 파트너가 전체 포트폴리오에서 수익을 창출하고 자금을 조달하며 성과를 거둘 수 있는 더 많은 방법 제공",
+      "summary": "HPE가 바르셀로나에서 개최된 HPE Discover 2026 행사에서 파트너들이 HPE 전체 포트폴리오에 걸쳐 판매할 때 더 많은 수익을 얻을 수 있도록 설계된 새로운 인센티브, 자금 조달 및 서비스 기회를 발표했습니다. 이번 업데이트에는 네트워킹 및 교차 포트폴리오 판매에 대한 더 높은 보상과 새로운 서비스 및 AI 기회가 포함됩니다. 이러한 발표들은 파트너들에게 하나의 포트폴리오, 하나의 프로그램, 그리고 하나의 통합된 경험을 통해 HPE와 함께 성장할 수 있는 접근성을 제공하려는 HPE의 전략을 기반으로 합니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-unlocks-more-ways-for-partners-to-earn-finance-and-win-across-its-full-portfolio.html",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Neo Clouds AI 추론 클라우드 진화 기록",
+      "summary": "이 기사는 웹 디자인의 반응형 그리드 시스템 구현에 관한 기술 문서입니다. VAST Data의 웹사이트에서 사용되는 자동 채우기 카드 그리드 레이아웃에 대한 CSS 기술 사양을 설명하고 있습니다. 주요 내용은 화면 너비에 따라 열의 개수가 자동으로 조정되는 반응형 디자인(3열 → 2열 → 1열)으로, 미완성 행의 항목들이 늘어나거나 중앙 정렬되지 않고 왼쪽 정렬 상태를 유지하도록 구현되었습니다. 1400px 이상의 화면에서는 더 작은 최소 셀 크기를 사용하여 3개 열이 적절하게 맞도록 조정되며, 모바일 기기에서의 오버플로우를 방지하기 위해 100% 너비를 초과하지 않도록 설계되었습니다. 또한 2열 제한 버전(.cc-auto-grid-2)도 제공되어 가로형 이미지와 텍스트 카드 같은 특정 콘텐츠 형식에 최적화된 옵션을 제공합니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/neoclouds-ai-inference-cloud-evolution-transcript",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "네오클라우드: AI 추론 시대를 위한 클라우드 재정의",
+      "summary": "VAST Data의 이 기사는 AI 추론 시대에 맞춰 클라우드 아키텍처가 어떻게 진화해야 하는지를 다루고 있습니다. 전통적인 클라우드 스택의 한계를 극복하기 위해 '네오클라우드'라는 새로운 개념을 제시하며, 이는 AI 추론 워크로드의 고유한 요구사항에 최적화된 인프라를 의미합니다. 기존의 범용 클라우드 서비스에서 벗어나 AI 성능, 비용 효율성, 확장성을 동시에 만족시키는 솔루션의 필요성을 강조합니다. 네오클라우드는 엣지 컴퓨팅, 고성능 스토리지, 최적화된 네트워킹을 통합한 차세대 클라우드 플랫폼으로 제안되고 있습니다. 이러한 접근 방식은 대규모 AI 모델 배포와 실시간 추론이 필수가 되는 현대적 비즈니스 환경에서 경쟁력 있는 솔루션을 제공합니다. 결국 기사는 AI 중심의 디지털 혁신 시대에서 인프라 아키텍처의 근본적인 재설계가 필연적임을 시사합니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/neoclouds-moving-up-the-stack-rethinking-the-cloud-for-the-age-of-ai-inference",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 팩토리 스토리지: 현대 AI의 데이터 수요 충족",
+      "summary": "본 기사는 현대 AI 시스템이 직면한 데이터 저장소의 과제와 해결책을 다룹니다. AI 모델 학습 및 추론에 필요한 대규모 데이터셋을 효율적으로 관리하기 위해서는 고성능 스토리지 솔루션이 필수적입니다. VAST Data는 AI 워크로드에 최적화된 혁신적인 스토리지 플랫폼을 제시하여 기업들이 AI 인프라의 병목 현상을 해결할 수 있도록 돕습니다. 기존 스토리지 시스템의 한계를 극복하고 AI 팩토리의 성능을 극대화하는 것이 현대 기업의 경쟁력 확보에 중요합니다. 저자 Derrick Harris는 AI 데이터 관리의 미래 방향성을 제시하며 실질적인 솔루션을 강조합니다. 이 기사는 AI 인프라 투자를 고려하는 기업 의사결정자들에게 귀중한 인사이트를 제공합니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/ai-factory-storage-meeting-the-data-demands-of-modern-ai",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Rival Security, 1천만 달러 펀딩으로 출범...성과 기반 가격 모델 도입",
+      "summary": "신생 사이버보안 기업 Rival Security가 1천만 달러의 초기 펀딩을 확보하고 공식 출범했습니다. 이 회사는 기존의 선불 가격 모델을 벗어나 성과에 따라 비용을 지불하는 혁신적인 가격 책정 방식을 도입했습니다. AI 기술을 활용한 보안 솔루션으로 시장에 진입하는 Rival Security는 새로운 비즈니스 모델을 통해 사이버보안 산업의 패러다임 변화를 주도하고 있습니다. 이러한 성과 기반 모델은 고객들에게 보안 솔루션의 실질적인 효과에 대해서만 비용을 지불하도록 함으로써 투명성과 책임성을 강화합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "민트 시큐리티, 3,500만 달러 펀딩 조달하며 베일을 벗다",
+      "summary": "사이버보안 스타트업 민트 시큐리티(Mint Security)가 3,500만 달러의 시리즈 펀딩을 확보하며 공식 출범했습니다. 이 회사는 인공지능(AI) 기술을 활용한 보안 솔루션을 개발하고 있으며, 베일을 벗고 본격적인 시장 진출을 추진하고 있습니다. 이번 펀딩은 AI 기반 사이버보안 솔루션에 대한 시장의 높은 수요를 반영하고 있습니다. 민트 시큐리티는 이 자금을 통해 제품 개발과 시장 확대를 가속화할 계획입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "2026 CISO 연봉 보고서: AI보다 회사 규모가 더 중요",
+      "summary": "2026년 CISO(최고정보보안책임자) 연봉 보고서에 따르면, 인공지능(AI) 기술의 도입 여부보다 회사의 규모가 연봉 결정에 더 큰 영향을 미치는 것으로 나타났습니다. 이 보고서는 SecurityWeek에서 발행했으며, 다양한 규모의 기업에서 근무하는 CISO들의 급여 수준을 분석한 결과입니다. 회사 규모가 커질수록 CISO의 중앙값 연봉도 함께 증가하는 경향을 보였으며, 이는 조직의 보안 책임 범위와 직결되어 있습니다. 보고서는 보안 리더십 직책의 보상 구조를 이해하는 데 중요한 통찰력을 제공합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Chrome 158 업데이트, 229개 취약점 패치",
+      "summary": "Google이 Chrome 158 업데이트를 통해 229개의 취약점을 패치했습니다. 이 중에는 21개의 심각도 높은(Critical) 보안 취약점이 포함되어 있습니다. Use-after-free 취약점이 주요 보안 위협으로 식별되었습니다. 이번 보안 업데이트는 사용자들의 브라우저 보안을 강화하기 위한 중요한 조치입니다. Chrome 사용자들은 가능한 한 빨리 최신 버전으로 업데이트할 것을 권장받고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "프롤리언스 서전스와 옴니 보험사 데이터 유출 사건, 각각 100만 명 이상 영향",
+      "summary": "프롤리언스 서전스(Proliance Surgeons)와 옴니 보험사(Omni Insurance)에서 각각 100만 명 이상의 개인정보가 유출되는 대규모 데이터 침해 사건이 발생했습니다. 두 기관 모두 의료 및 보험 부문의 주요 서비스 제공자로, 이번 유출로 인해 광범위한 영향을 미칠 것으로 예상됩니다. 사건은 랜섬웨어 공격과 관련된 것으로 보이며, 개인의 민감한 정보가 노출된 것으로 알려졌습니다. 현재 양 기관은 피해자들에 대한 통지 절차를 진행 중입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "텔레그램, 왓츠앱, 구형 아이폰 사용자에게 즉시 업데이트 촉구",
+      "summary": "왓츠앱과 텔레그램이 아이폰 사용자들에게 해킹 위험으로부터 보호하기 위해 즉시 업데이트할 것을 긴급히 권고했습니다. 구형 아이폰 기기에서 발견된 보안 취약점이 악의적인 공격자들에 의해 악용될 수 있기 때문입니다. 두 메신저 애플리케이션은 사용자들에게 iOS 운영 체제의 최신 버전으로 업그레이드할 것을 강조하고 있습니다. 이는 모바일 환경에서의 개인정보 보호와 통신 보안이 얼마나 중요한지를 다시 한 번 보여주는 사례입니다. 사용자들은 가능한 한 빨리 보안 패치가 적용된 최신 버전으로 업데이트하여 악성코드 감염과 해킹을 예방해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "캐나다 정부 사이버 공격으로 데이터 탈취 확인, 카니가 AI 위협 경고",
+      "summary": "캐나다 정부가 최근 사이버 공격으로 인해 정부 데이터가 탈취되었음을 공식 확인했습니다. 이번 사건은 국가 차원의 보안 위협으로 평가되고 있습니다. 카니(Carney)는 이러한 공격 사건을 언급하며 인공지능(AI) 기술이 초래할 수 있는 사이버 보안 위협에 대해 경고했습니다. 전문가들은 AI 기술의 발전이 사이버 범죄의 고도화를 가능하게 할 수 있다고 지적하고 있습니다. 캐나다 정부는 이번 데이터 유출로 인한 영향 범위를 파악하고 대응 조치를 진행 중입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "연방 기관들이 AI 지원 공격의 표적이 되면서 CISA와 FBI가 지침 공개",
+      "summary": "CISA와 FBI가 AI를 활용한 사이버 공격이 증가하는 상황에 대응하기 위해 연방 기관들을 대상으로 한 지침을 공개했습니다. 최근 여러 연방 기관들이 AI 기술을 활용한 고도화된 공격의 표적이 되고 있는 것으로 보고되었습니다. 이에 따라 미국 사이버보안기반시설보안청(CISA)과 연방수사국(FBI)은 이러한 위협에 대한 대응 방안과 보안 강화 지침을 담은 가이던스를 발표했습니다. 이 지침은 정부 기관들이 AI 기반 공격으로부터 자신들의 시스템을 보호하기 위해 취해야 할 구체적인 조치들을 포함하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "영국의 가장 어려운 AI 해킹 테스트, 첫 라운드를 통과하지 못하다",
+      "summary": "영국이 실시한 AI 보안 평가 테스트가 첫 라운드에서 예상보다 빠르게 종료되었습니다. 이 테스트는 최신 AI 모델인 GPT-6 Astra를 대상으로 한 가장 어려운 수준의 해킹 시도를 평가하기 위해 설계되었습니다. 테스트 결과는 현재 AI 시스템의 보안 취약점이 예상보다 심각할 수 있음을 시사합니다. 영국 AI 안전 연구소(AISI)는 이 결과를 토대로 AI 보안 강화 방안을 모색하고 있습니다. 이는 AI 기술의 안전성 평가 필요성을 더욱 강조하는 사례가 되었습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "오사이크 웰스 데이터 유출 사건, 330만 명에게 영향",
+      "summary": "글로벌 자산관리 회사인 오사이크 웰스(Osaic Wealth)가 대규모 데이터 유출 사건을 경험했으며, 약 330만 명의 개인정보가 노출되었습니다. 이번 사건은 금융 서비스 업계의 사이버보안 위험을 다시 한 번 부각시켰습니다. 유출된 정보에는 고객들의 개인식별정보(PII)와 금융 관련 데이터가 포함된 것으로 추정됩니다. 오사이크 웰스는 사건을 인지한 후 영향을 받은 개인들에게 알림을 제공하고 추가적인 보안 조치를 취하고 있습니다. 이 사건은 금융기관들이 고객 데이터 보호를 위해 더욱 강화된 보안 체계를 갖춰야 함을 강조합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Dell Pro Precision GB300로 주(State)와 지방정부를 위한 보안 AI 활용",
+      "summary": "Dell Pro Precision GB300는 단일 데스크사이드 시스템에서 1조 개의 매개변수를 가진 AI 모델을 지원합니다. 주민 기록, 공공 안전 데이터 및 인프라 정보는 기관이 통제하는 범위 내에서 유지됩니다. 외부 의존성을 줄이면 기관은 복원력을 강화하고 규정 준수를 단순화하며 자체 조건에 따라 확장할 수 있습니다. 이 솔루션은 정부 팀이 데이터를 외부 서비스에 넘기거나 지속적인 연결에 의존하지 않고도 AI를 실제로 활용할 수 있도록 지원합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/how-the-dell-pro-precision-with-gb300-puts-secure-ai-to-work-for-state-and-local-governments",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "에이전트가 데이터를 사용하기 전에 물어봐야 할 5가지 질문",
+      "summary": "AI 에이전트는 조직 내 암묵적 지식에 의존할 수 없으므로, 데이터 리더는 관련 소스, 담당자, 관계 및 준비 요건을 명시적으로 정의해야 합니다. 의미 계층, 지식 그래프, 온톨로지를 통해 데이터의 의미와 관계를 명확히 하고, 데이터 제자리(in-place) 접근 방식으로 신뢰할 수 있는 소스와의 연결을 유지해야 합니다. 명확한 거버넌스, 일관된 접근 범위, 추적 가능성, 재사용 가능한 파이프라인 및 데이터 카탈로그를 통해 AI 데이터 준비 태세를 지속적이고 재사용 가능한 역량으로 관리해야 합니다. 한 가지 결과와 그에 필요한 최소한의 연결된 데이터 세트부터 시작하여, 에이전트가 데이터를 올바르게 해석할 수 있도록 필요한 비즈니스 맥락을 제공하는 것이 중요합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/five-questions-to-ask-before-agents-use-your-data",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "기부 시즌에 델의 영향력 축하하기",
+      "summary": "델은 AI 기술을 활용한 파트너십을 통해 지역사회에 힘을 실어주고, 인력 양성 경로를 강화하며, 전 세계 비영리단체들의 미래를 준비하고 있습니다. 올해 출범한 델의 '미래 준비 비영리단체 프로그램'은 사명 중심의 조직들이 디지털 역량을 강화하고 영향력을 확대하도록 지원하고 있습니다. 델 팀원들이 이러한 임팩트를 주도하고 있으며, 12월 9일에 개최되는 무료 글로벌 프롬프트 엔지니어링 웨비나를 통해 전 세계 비영리단체들이 AI 기술 교육 및 자격증 프로그램에 접근할 수 있습니다. 2024년은 델이 지역사회의 이익을 위해 AI를 적극 활용한 한 해로 기억될 것이며, 더 많은 커뮤니티 조직들이 델을 진정한 파트너로 신뢰하고 대규모 문제 해결을 위해 함께하는 해가 되었습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/2026-giving-season-and-community-impact",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "컨테이너 인프라에서 리더십을 갖추기 위한 조건",
+      "summary": "IDC MarketScape는 Dell Technologies를 2026년 컨테이너 데이터 및 인프라 관리 소프트웨어 부문 리더로 선정했으며, 어레이 네이티브 데이터 서비스, 통합 가시성, 텔레메트리 기반 자동화 계층을 높이 평가했습니다. Dell Storage for Kubernetes는 Operate, Protect, Automate의 3가지 소프트웨어 계층으로 구성되어 있어 팀들이 각각의 컨테이너 성숙도에 맞는 수준을 선택할 수 있습니다. Dell Private Cloud는 템플릿화된 블루프린트와 중앙화된 자동화를 통해 배포 시간을 90% 이상 단축합니다. 컨테이너 인프라에서 리더십을 갖추려면 개별 기능들의 묶음이 아니라, 하나의 운영 모델 아래에서 함께 작동하는 스토리지, 보호, 자동화가 필요하여 플랫폼 팀이 Kubernetes에서 상태 저장 애플리케이션을 1차 워크로드와 동일한 신뢰도로 운영할 수 있게 해줍니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/what-it-takes-to-lead-in-container-infrastructure",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "소규모 기업을 위한 IT 간소화 방법",
+      "summary": "많은 소규모 기업들이 AI 도입은 빠르게 진행했지만, 그 활용 방법을 결정하는 데는 시간이 걸렸습니다. 팀이 사용할 도구와 보호해야 할 정보를 명확히 결정하면 AI 보안 위험을 관리 가능한 수준으로 전환할 수 있습니다. IT 간소화는 기술 감소가 아니라 업무 부담 감소를 의미하며, 기기, 소프트웨어, 관리 도구가 처음부터 함께 작동하도록 설계될 때 가장 효과적입니다. Dell Technologies, Microsoft, Intel의 협력으로 소규모 기업도 복잡한 IT 부서 없이 첨단 기술을 활용할 수 있습니다. 기술의 기능이 향상될수록 이를 관리하는 데 드는 시간은 늘어나지 않아야 하며, 명확한 기술 결정을 통해 보안이 유지되고 항상 최신으로 업데이트되는 기술을 선택해야 합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/small-businesses-can-simplify-it-for-the-year-ahead",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "Dell AI 데이터 플랫폼으로 엔터프라이즈 AI 가속화",
       "summary": "Dell AI 데이터 플랫폼은 NVIDIA cuDF GPU 가속을 데이터 엔진에 도입하여 엔터프라이즈가 데이터를 준비하고 SQL 쿼리를 더 빠르게 실행할 수 있도록 지원합니다. NVIDIA cuDF Router는 각 Spark 작업의 특성에 따라 CPU 또는 GPU 리소스로 라우팅하여 팀이 각 작업을 수동으로 라우팅하지 않고도 컴퓨팅 리소스를 더 효율적으로 사용할 수 있습니다. Dell PowerScale 및 ObjectScale과 함께 제공되는 NVIDIA OpenShell 참조 아키텍처는 엔터프라이즈 데이터에 AI 에이전트가 접근할 수 있는 범위를 제어하며, Dell 스토리지가 요청을 검증하고 자격 증명은 에이전트 샌드박스 외부에 보관됩니다.",
       "category": "서버",
@@ -126,6 +333,24 @@
       "source": "Dell",
       "sourceUrl": "https://www.dell.com/en-us/blog/ai-turns-childhood-cancer-analysis-from-days-to-hours",
       "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "휴일 쇼핑 시즌에 신원 공격으로부터 복원력 있는 시스템 유지하기",
+      "summary": "신원 복원력은 자격증명이 도용되거나 계정이 침해되거나 신원 서비스가 중단되었을 때에도 신뢰할 수 있는 사용자, 시스템 및 비즈니스 프로세스를 계속 운영할 수 있는 능력입니다. 보안 및 비즈니스 팀은 강력한 인증, 최소 권한 접근, 행동 모니터링 및 테스트된 복구 계획을 결합하여 도난당한 로그인이 비즈니스 전체 중단으로 이어지지 않도록 합니다. Dell PowerProtect Backup Services는 Microsoft Active Directory, Microsoft Entra ID 및 Okta와 같은 신원 환경을 격리되고 불변의 백업과 종속성 인식 복구로 보호합니다. 백업은 신원 복원력의 중요한 부분으로, 조직이 리소스 접근을 제어하는 신원 시스템을 보호하여 사이버 복원력을 전통적인 애플리케이션 및 데이터 보호를 넘어 확대합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/keep-holiday-shopping-resilient-when-identity-is-under-attack",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "임상 AI에 대한 신뢰 구축은 임상의 주도 평가에서 시작",
+      "summary": "임상의 주도 평가는 의료 조직이 임상 AI 사용 사례가 파일럿 단계에서 실제 운영 단계로 나아갈 준비가 되었는지 실제 시나리오와 체계적인 피드백을 통해 판단하도록 지원합니다. Dell이 후원하고 Mass General Brigham이 주관하는 Healthcare AI Challenge는 의료 전문가들이 의료 특화 및 범용 AI 솔루션을 체계적이고 투명한 경쟁 환경에서 평가할 수 있게 합니다. 책임 있는 임상 AI 도입은 배포 후 성능 모니터링, 최종 사용자의 피드백 수집, 그리고 모델과 워크플로우 진화에 따른 가정 재검토를 포함하는 지속적인 프로세스입니다. 의료 조직은 다양한 환자 집단, 실제 워크플로우, 전문가 사용자 간의 편차, 그리고 불완전한 결과의 영향을 포함한 임상 실무의 복잡성을 반영하는 증거가 필요합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/building-trust-in-clinical-ai-starts-with-clinician-led-evaluation",
+      "date": "2026-11-30"
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
@@ -5502,9 +5727,9 @@
     }
   ],
   "sources": {
-    "Dell": 146,
-    "HPE": 30,
-    "VAST Data": 29,
-    "SecurityWeek": 406
+    "HPE": 35,
+    "VAST Data": 32,
+    "SecurityWeek": 416,
+    "Dell": 153
   }
 }
