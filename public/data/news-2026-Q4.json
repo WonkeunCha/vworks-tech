@@ -3,6 +3,132 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "토큰 가격이 내려가도 청구액은 오르는 이유, 4가지 해결 방법",
+      "summary": "토큰 가격은 하락하고 있지만, 에이전트 AI는 훨씬 더 많은 토큰을 사용하기 때문에 파일럿이 확대되면서 AI 청구액은 계속 증가하고 있습니다. 가장 큰 문제는 운영상의 어려움으로, 누가 얼마나 사용하는지 파악이 어렵고 팀 간 접근 제어가 복잡하며 GPU 활용도가 최적화되지 못하고 있습니다. Dell의 AI 관리 서비스는 GPU와 토큰 소비에 대한 FinOps 가시성 통합, 프로젝트 수준의 예산 제어, 승인 및 감시 기능, GPU 활용도 최적화를 포함한 입증된 운영 모델로부터 시작합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/tokens-are-getting-cheaper-your-bill-isn-t-4-ways-to-take-control",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "더 똑똑한 전력: AI가 에너지를 찾고 관리하는 방법",
+      "summary": "AI 에너지는 실질적인 과제이지만, 에너지 AI는 실질적인 기회입니다. 이 두 가지에 동시에 집중해야 합니다. AI는 에너지 생태계 전반에 배포되어 미활용 용량을 찾고, 재생에너지 발전을 최적화하며, 모든 전력망 사용자에게 이익이 되는 더 똑똑한 수요 대응 시스템을 구축하고 있습니다. 데이터 센터는 실시간으로 전력망 상태에 지능적으로 대응하도록 설계될 경우 긍정적인 전력망 자산이 될 수 있습니다. AI 인프라는 막대한 전력을 필요로 하며, 수요 문제는 더 이상 추상적인 논의가 아닙니다. 정책입안자, 규제 당국자, 지역 사회 지도자들은 AI를 에너지 시스템을 더 똑똑하고 저렴하며 효율적이고 복원력 있게 만드는 방식으로 배포하고 있는지 검토해야 합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/smarter-power-how-ai-can-find-and-manage-energy",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Ramya가 제조 분야에서 데이터 과학으로 성장한 방법",
+      "summary": "Ramya는 데이터에 대한 호기심을 따라가고, 풀타임으로 일하면서 데이터 과학 석사 학위를 취득하며, 배운 내용을 실제 제조 문제에 적용함으로써 Dell Technologies의 제조 직무에서 데이터 과학으로 전환했습니다. 그녀의 멘토는 답변을 제공하는 대신 질문을 던지는 방식으로 접근했으며, 이러한 방식은 그녀가 스스로 문제를 해결할 수 있는 자신감을 갖추도록 도왔습니다. Innovation Olympics와 WIA Tech Innovates를 포함한 Dell Technologies의 혁신 프로그램은 Ramya에게 데이터 과학을 제조 과제에 적용하고 새로운 아이디어를 협업할 수 있는 기회를 제공했습니다. 그녀의 경험은 지속적인 학습, 멘토십, 혁신 프로그램이 원래 계획에 없었던 새로운 경로를 열어줄 수 있음을 보여줍니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/how-ramya-grew-from-manufacturing-into-data-science",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE, 에이전틱 AI와 보안 혁신으로 안전한 자율주행 네트워킹 가속화",
+      "summary": "HPE는 2026년 12월 3일 바르셀로나에서 개최된 HPE Discover에서 네트워킹 포트폴리오 전반에 걸친 중요한 발전을 발표했습니다. 새로운 HPE Marvis 에이전틱 하네스는 HPE 자율주행 네트워크가 추론하고, 전문화된 에이전트와 도구를 조율하며, 엔터프라이즈 전체에서 신뢰할 수 있는 자율 작업을 안전하게 실행할 수 있도록 지원합니다. 이를 통해 기업들은 에이전틱 AI의 증가하는 요구를 충족하고, 네트워크 인프라를 현대화하며, 보안을 강화할 수 있게 됩니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations.html",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "VAST, S3 over RDMA 소개 - 성능, 단순성, 보안의 완벽한 조화",
+      "summary": "VAST Data가 S3 over RDMA 기술을 새롭게 선보였습니다. 이 기술은 고성능, 단순성, 보안을 모두 충족시키는 혁신적인 솔루션입니다. RDMA(Remote Direct Memory Access) 기반의 S3 프로토콜 구현으로 기존 성능 한계를 극복하고 더 빠른 데이터 전송 속도를 제공합니다. 사용자는 별도의 복잡한 설정 없이도 쉽게 도입할 수 있으며, 엔터프라이즈급 보안 기능을 그대로 유지합니다. 클라우드 스토리지와 온프레미스 환경 간의 데이터 이동을 더욱 효율적으로 만들며, 기업의 데이터 인프라 현대화를 가속화합니다. 성능 타협 없이 보안과 관리의 용이성을 동시에 확보할 수 있는 획기적인 기술입니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/vast-introduces-s3-over-rdma-performance-simplicity-and-security-without-compromise",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "폭스콘, 1500만 달러 협박 시도 속 서버 해킹 확인",
+      "summary": "폭스콘이 서버 해킹 사건을 확인했으며, 공격자들이 1500만 달러의 협박금을 요구하고 있는 것으로 알려졌다. WhiteArmor로 추정되는 위협 행위자들이 회사의 시스템에 접근하여 민감한 데이터를 탈취한 것으로 보인다. 이번 사건은 대규모 제조업체인 폭스콘의 사이버보안 체계가 고도화된 공격에 노출될 수 있음을 시사한다. 협박 시도는 해킹된 데이터 공개 위협과 함께 진행되고 있으며, 회사는 현재 사건 대응에 나서고 있다. 이는 최근 증가하고 있는 랜섬웨어 및 데이터 탈취형 공격의 또 다른 사례이다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "GitHub 히스토리에 노출된 2년간의 중국 스파이 활동 지령",
+      "summary": "GitHub의 커밋 히스토리를 통해 중국의 2년간 스파이 활동 지령이 노출되었습니다. 이는 중국 국가 지원 해킹 그룹의 조직적인 사이버 첩보 활동을 드러내는 중요한 증거입니다. SecurityWeek이 보도한 이 사건은 개발자 플랫폼이 얼마나 취약할 수 있는지를 보여줍니다. 연구원들은 GitHub 저장소의 버전 관리 기록에서 의도적으로 남겨진 흔적들을 추적하여 첩보 활동의 규모와 범위를 파악했습니다. 이 발견은 소프트웨어 공급망 보안의 중요성을 다시 한번 강조하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "정부와 기술 대기업, 양자내성암호(PQC)로의 더 빠른 전환 촉구",
+      "summary": "정부와 기술 대기업들이 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 가속화할 것을 촉구하고 있습니다. 양자 컴퓨팅의 발전에 따라 현재의 암호화 방식이 위협받을 수 있다는 우려가 제기되고 있으며, NSA를 포함한 정부 기관들이 이러한 전환의 필요성을 강조하고 있습니다. 이는 국가 안보와 개인 데이터 보호를 위한 중요한 사안으로 취급되고 있습니다. 기술 기업들도 이에 동참하여 양자내성암호 기술 개발 및 도입을 추진하고 있는 상황입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "CISO 대담: 파스칼 앙드레이 - 에어버스가 CISO가 아닌 CSO를 두는 이유",
+      "summary": "에어버스의 최고보안책임자(CSO) 파스칼 앙드레이와의 인터뷰를 다룬 기사입니다. 에어버스는 전통적인 CISO(Chief Information Security Officer) 직책 대신 CSO(Chief Security Officer) 체제를 운영하고 있으며, 이는 조직의 사이버보안 전략과 구조에 대한 차별화된 접근 방식을 반영합니다. 앙드레이는 현대적 사이버보안 위협과 조직의 대응 방안에 대해 논의합니다. 이 대담은 대규모 글로벌 기업의 보안 리더십 구조와 사이버보안 전략의 진화를 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Django, RCE 취약점 'Django4Shell' 패치 배포",
+      "summary": "Django 웹 프레임워크가 원격 코드 실행(RCE)으로 이어질 수 있는 'Django4Shell' 취약점을 패치했습니다. 해당 취약점은 CVE-2026-1248로 등록되었으며, Django 개발팀이 보안 업데이트를 통해 이 결함을 수정했습니다. 이 취약점이 악용될 경우 공격자가 영향받은 Django 애플리케이션에서 임의의 코드를 실행할 수 있는 심각한 보안 위험이 있습니다. Django 사용자들은 즉시 최신 패치 버전으로 업그레이드할 것을 권장받고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Accenture, INC 랜섬웨어 그룹의 데이터 탈취 주장에 대응",
+      "summary": "글로벌 컨설팅 기업 Accenture가 INC 랜섬웨어 그룹의 데이터 탈취 주장에 대해 공식 대응했습니다. INC 랜섬웨어 그룹은 Accenture로부터 대량의 데이터를 탈취했다고 주장하고 있으며, 이는 최근 증가하는 기업 대상 사이버 공격의 일부입니다. Accenture는 이 사건과 관련하여 자사의 보안 태세와 대응 조치에 대해 설명했습니다. 본 사건은 대규모 기업도 고도의 랜섬웨어 위협으로부터 안전하지 않음을 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE, 온프레미스 중앙 플랫폼의 심각한 결함 패치",
+      "summary": "HPE가 자사의 온프레미스 중앙 플랫폼에서 발견된 여러 심각한 보안 취약점에 대한 패치를 릴리스했습니다. 이 결함들은 공격자가 시스템에 대한 무단 접근을 획득할 수 있는 위험성을 가지고 있습니다. HPE는 영향을 받은 사용자들에게 즉시 보안 업데이트를 적용할 것을 권고하고 있습니다. 해당 취약점의 구체적인 세부사항은 공식 보안 공지를 통해 확인할 수 있습니다. 이번 패치는 기업 환경의 보안 강화를 위한 중요한 조치로 평가됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Android 2026년 12월 업데이트, 취약점 패치 및 보안 강화",
+      "summary": "Google이 2026년 12월 Android 보안 업데이트를 배포하여 다양한 취약점을 패치했습니다. 이번 업데이트는 모바일 기기의 보안을 강화하고 사용자 데이터 보호를 개선하기 위한 조치입니다. Android 플랫폼의 여러 보안 허점이 이번 패치를 통해 수정되었으며, 사용자들은 가능한 한 빨리 업데이트를 적용할 것을 권장받고 있습니다. 정기적인 보안 업데이트는 사이버 공격 및 악성 소프트웨어로부터 기기를 보호하는 데 중요한 역할을 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "아이키도 시큐리티의 기업가치, 3억7천만 달러 펀딩 라운드로 40억 달러 도달",
+      "summary": "사이버보안 기업 아이키도 시큐리티가 최근 펀딩 라운드를 통해 3억7천만 달러를 조달하며 기업가치를 40억 달러로 끌어올렸다. 이는 애플리케이션 보안 분야의 사이버보안 스타트업에 대한 투자자들의 강한 관심을 반영하는 것으로 보인다. 아이키도 시큐리티는 개발자 중심의 보안 솔루션 제공업체로 알려져 있으며, 이번 펀딩은 회사의 성장과 시장 확대를 위한 추가 자금 조성이 될 것으로 예상된다. 사이버보안 분야의 지속적인 투자 증가 추세 속에서 아이키도 시큐리티의 평가액 상승은 업계의 성장 가능성을 보여주는 사례가 되고 있다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "One의 힘을 실천하다: 파트너 기회를 성장으로 전환",
       "summary": "HPE는 6월 라스베이거스에서 개최된 HPE Discover와 HPE 파트너 성장 정상회담에서 'One의 힘(Power of One)' 전략을 발표했습니다. 이는 HPE 전체 포트폴리오에 걸쳐 더 많은 기회를 창출하고, 단일 파트너 프로그램을 통해 성장을 더욱 간단하고 예측 가능하게 하며, 파트너사들이 HPE와 협력하는 방식을 개선하는 것을 목표로 합니다. HPE는 이후 HPE와 Juniper 파트너사들을 HPE Partner Ready Vantage 프로그램으로 통합하고, Partner Day One을 출시하며, 새로운 인센티브와 기회를 제공함으로써 상당한 진전을 이루었습니다.",
       "category": "HPC·서버",
@@ -5727,9 +5853,9 @@
     }
   ],
   "sources": {
-    "HPE": 35,
-    "VAST Data": 32,
-    "SecurityWeek": 416,
-    "Dell": 153
+    "Dell": 156,
+    "HPE": 36,
+    "VAST Data": 33,
+    "SecurityWeek": 425
   }
 }
