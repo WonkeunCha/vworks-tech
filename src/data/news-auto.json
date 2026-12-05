@@ -4525,9 +4525,111 @@
     "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
     "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
     "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
-    "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
+    "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+    "https://www.dell.com/en-us/blog/mission-first-turning-technology-into-capability",
+    "https://www.dell.com/en-us/blog/crn-picked-a-winner-it-s-dell-private-cloud-",
+    "https://www.dell.com/en-us/blog/dell-14s-ds14260-vs-dell-14s-ds14270-which-one-is-right-for-you-",
+    "https://www.dell.com/en-us/blog/learn-how-single-server-du-design-can-help-cloud-ran-scale",
+    "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+    "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+    "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+    "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+    "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+    "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+    "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미션 우선: 기술을 역량으로 전환하기",
+      "summary": "미션 조직은 배포한 기술이 아닌 결과로 평가됩니다. 컴퓨팅, 연결성 및 인프라는 운영 역량의 기초를 형성합니다. 데이터를 인사이트로 전환하면 더 빠르고 정보에 입각한 의사결정이 가능합니다. Dell Technologies는 사람들이 매일 사용하는 기기로 인정받지만, 우리의 작업은 엔드포인트에서 멈추지 않습니다. 우리는 기관들이 데이터를 결정으로, 기술을 역량으로, 복잡한 요구사항을 미션 결과로 전환하도록 돕는 데 중점을 두고 있습니다. 이는 데이터 센터, 엣지 또는 연결성이 제한적이고 상황이 급변하는 전방 배치 환경 등 미션이 일어나는 곳에서 사람들을 만나는 것을 의미합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/mission-first-turning-technology-into-capability",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "CRN이 선택한 우승자, Dell Private Cloud",
+      "summary": "Dell Private Cloud가 Private Cloud and Virtualization 카테고리에서 CRN의 2026 Product of the Year로 선정되었습니다. 이 제품은 카테고리 전체에서 최고 점수와 기술 부문에서 최고 점수를 획득했습니다. Dell Automation Platform도 Enterprise IT Management 카테고리에서 Customer Need 부문 최우수상으로 별도 인정받았습니다. 이러한 평가는 매일 이 제품들을 설계, 판매 및 지원하는 솔루션 제공업체 파트너들에 의해 기술과 고객 니즈를 기준으로 진행되었습니다. Dell Private Cloud는 파트너들이 프라이빗 클라우드 환경 현대화에 반복 가능한 접근 방식을 제공할 수 있게 함으로써 게임 체인저 역할을 하고 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/crn-picked-a-winner-it-s-dell-private-cloud-",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "기타 뉴스: 악용되는 Veeam 버그, AI 지원 Linux 해킹, PLC2Shell 취약점",
+      "summary": "SecurityWeek이 보도한 최신 사이버보안 뉴스에서 여러 주요 위협이 확인되었습니다. Veeam 백업 소프트웨어의 버그들이 실제로 악용되고 있으며, AI 기술을 활용한 Linux 시스템 해킹 공격이 증가하고 있습니다. 또한 PLC2Shell 도구의 새로운 취약점들이 발견되어 산업용 제어 시스템의 보안 위험이 높아지고 있습니다. 이러한 위협들은 엔터프라이즈 환경과 중요 기반시설을 대상으로 하고 있어 즉각적인 패치와 보안 강화가 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 기반 암호화 경고에 대한 업계 반응: 피드백 프라이데이",
+      "summary": "이 기사는 AI 기반 암호화 경고에 대한 글로벌 사이버보안 업계의 다양한 반응을 다루고 있습니다. 보안 전문가들과 기업들이 AI 기술의 발전으로 인한 암호화 보안 위협에 대해 어떻게 대응하고 있는지를 조명합니다. 특히 양자 컴퓨팅과 AI의 결합으로 인한 데이터 보호의 미래에 대한 우려가 주요 논점입니다. 업계는 현재의 암호화 기술을 재평가하고 더욱 강력한 보안 체계 개발의 필요성을 강조하고 있습니다. 이러한 경고들은 조직들이 장기적인 데이터 보호 전략을 수립하도록 촉구하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "DoorDash 사용자 정보, AI 기반 공격으로 유출",
+      "summary": "음식 배달 서비스 DoorDash의 사용자 정보가 인공지능을 활용한 공격으로 인해 유출되었습니다. 이번 사건은 AI 기술이 사이버 공격에 악용되는 사례를 보여줍니다. SecurityWeek에 따르면 공격자들이 고도화된 AI 기술을 활용하여 DoorDash 시스템에 접근했습니다. 해당 데이터 유출로 인해 사용자의 개인정보가 위험에 노출되었으며, DoorDash는 이에 대한 대응 조치를 진행 중입니다. 이번 사건은 대규모 온라인 서비스 플랫폼도 AI 기반의 고도화된 사이버 위협으로부터 안전하지 않음을 시사합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Acquia 데이터 유출로 고객 자격증명 위험에 노출",
+      "summary": "콘텐츠 관리 플랫폼 기업인 Acquia가 사이버 공격의 피해를 입어 고객 자격증명이 위험에 처했습니다. 이번 데이터 유출 사건으로 인해 고객들의 민감한 인증 정보가 노출될 가능성이 있습니다. Acquia는 SecurityWeek을 통해 이 보안 사건에 대한 경고를 발표했으며, 영향을 받은 고객들에게 보안 조치를 취할 것을 권고하고 있습니다. 사용자들은 계정 비밀번호 변경 및 추가 보안 인증 활성화를 고려해야 합니다. 이 사건은 엔터프라이즈급 소프트웨어 서비스 제공자의 보안 위협이 얼마나 광범위한 영향을 미칠 수 있는지를 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "JetBrains TeamCity 취약점, 공개 1일 후 악용",
+      "summary": "JetBrains TeamCity의 보안 취약점이 공개된 지 단 하루 만에 공격자들에 의해 악용되기 시작했다. 이는 취약점 정보가 공개된 직후 빠르게 악의적으로 이용되는 추세를 보여준다. 조직들은 이러한 신규 취약점에 대해 긴급히 보안 패치를 적용할 필요가 있다. TeamCity는 개발 및 배포 자동화에 널리 사용되는 플랫폼으로, 이번 취약점 악용으로 인해 많은 기업의 CI/CD 파이프라인이 위험에 처할 수 있다. 보안 업체들은 기업들에게 즉시 업데이트를 권고하고 있다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "영국, 표적화된 랜섬웨어 신금 금지 추진",
+      "summary": "영국이 공공 기관과 주요 기반시설에 대한 랜섬웨어 신금 지불을 금지하고 대규모 기업들에 신금 지불을 보고하도록 하는 정책을 추진하고 있습니다. 이러한 규제는 랜섬웨어 공격의 증가 추세에 대응하기 위한 정부 차원의 노력입니다. 신금 금지 정책은 사이버 범죄자들의 자금 조달을 차단하고 랜섬웨어 공격의 동기를 감소시키기 위한 전략입니다. 영국은 이를 통해 국가 안보와 사이버 보안 태세를 강화하고자 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "F5, Zenity 인수로 AI 에이전트 보안에 7억 달러 투자",
+      "summary": "F5가 AI 에이전트 보안 솔루션을 개발하는 Zenity를 7억 달러에 인수하기로 결정했다. 이는 AI 기술의 확산에 따라 증가하는 AI 에이전트 관련 보안 위협에 대응하려는 F5의 전략적 투자이다. Zenity는 AI 에이전트 환경에서의 보안 모니터링 및 위험 관리 기술을 보유하고 있다. 이번 인수를 통해 F5는 자신의 보안 포트폴리오를 강화하고 AI 보안 시장에서의 입지를 확대할 계획이다. 이러한 대형 인수는 사이버보안 업계에서 AI 보안의 중요성이 얼마나 급속도로 높아지고 있는지를 보여준다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "또 다른 Acronis 백업 플러그인 제로데이 취약점이 공격에 악용됨",
+      "summary": "Acronis 백업 솔루션의 플러그인에서 새로운 제로데이 취약점이 발견되어 실제 공격에 악용되고 있습니다. 이는 Acronis 백업 제품군에서 발견된 또 다른 보안 결함으로, 공격자들이 이를 활용하여 시스템에 접근하고 악의적인 활동을 수행할 수 있습니다. SecurityWeek의 보도에 따르면 이 취약점은 현재 활발한 공격 캠페인에서 악용되고 있는 상태입니다. 사용자들은 긴급히 보안 패치를 적용하고 시스템을 업데이트할 것을 권장받고 있습니다. 이러한 공격은 기업의 백업 시스템을 목표로 하는 사이버 위협의 증가 추세를 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "date": "2026-12-04"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "토큰 가격이 내려가도 청구액은 오르는 이유, 4가지 해결 방법",
@@ -4815,6 +4917,24 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
       "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Dell 14S (DS14260) vs. Dell 14S (DS14270): 어떤 모델이 당신에게 맞을까요?",
+      "summary": "Dell 14S DS14260은 Intel Core Ultra 프로세서, 선택적 Intel Arc 그래픽스, 55W 버스트 성능으로 창의적인 작업과 집약적인 멀티태스킹에 최적화된 성능 중심 모델입니다. Dell 14S DS14270은 4가지 색상 옵션, 일상적인 AI 기능, 효율적인 Intel Core Series 3 프로세싱으로 이동 중인 학생과 전문가를 위한 개성 중심 모델입니다. 두 모델 모두 동일한 알루미늄 구조와 MIL-STD-810H 내구성 테스트를 갖추고 있어 어느 선택이든 Dell의 뛰어난 빌드 품질을 제공합니다. 사양 및 성능 정보는 2026년 4월 내부 랩 테스팅 기준이며, 구매 전에 Dell 담당자에게 현재 사양과 가용성을 확인하시기 바랍니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/dell-14s-ds14260-vs-dell-14s-ds14270-which-one-is-right-for-you-",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "단일 서버 DU 설계가 Cloud RAN 확장에 도움이 되는 방법 학습",
+      "summary": "단일 서버 분산 유닛(DU) 설계는 각 사이트에서 운영자가 관리해야 하는 장치, 종속성 및 의사결정의 수를 줄여 Cloud RAN의 확장을 지원할 수 있습니다. 실제 가입자 트래픽은 사이트당 16~24개의 프론트홀 및 백홀 포트가 필요하므로 Cloud RAN DU 설계는 실험실 조건뿐만 아니라 대표적인 조건에서 검증되어야 합니다. 지원되는 구성에서 Dell PowerEdge XR8720t는 Cloud RAN 처리를 단일의 견고한 2U 시스템으로 통합하며 서버당 최대 48개의 포트를 제공합니다. Cloud RAN은 개념 증명 단계를 넘어섰으며, 이제 운영 비용과 위험을 추가하지 않고 운영 사이트 전체에 걸쳐 확장할 수 있는지가 핵심 질문입니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/learn-how-single-server-du-design-can-help-cloud-ran-scale",
+      "date": "2026-12-01"
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
@@ -13419,116 +13539,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/the-mfa-identity-trap-when-authentication-creates-a-false-sense-of-security/",
       "date": "2026-08-26"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Chrome 152, 300개 이상의 취약점 패치",
-      "summary": "Google이 Chrome 152를 출시하여 300개 이상의 취약점을 패치했습니다. 패치된 취약점의 대다수는 AI를 활용한 내부 보안 검사를 통해 발견되었습니다. 이번 업데이트는 브라우저의 보안성을 대폭 강화하는 것으로 평가됩니다. 사용자들은 최신 버전으로 업데이트하여 다양한 보안 위협으로부터 보호받을 수 있습니다. Google의 AI 기반 취약점 탐지 기술이 점점 더 중요한 역할을 하고 있음을 보여주는 사례입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/chrome-152-patches-over-300-vulnerabilities/",
-      "date": "2026-08-26"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "뉴텍스 헬스 데이터 유출 사건에서 민감한 정보 노출",
-      "summary": "미국 의료 회사인 뉴텍스 헬스(Nutex Health)에서 대규모 데이터 유출 사건이 발생했습니다. 이번 사건으로 인해 환자들의 개인정보와 민감한 의료 정보가 노출되었습니다. SecurityWeek에 따르면 유출된 정보에는 환자의 이름, 연락처, 의료 기록 등 다양한 민감 데이터가 포함되어 있습니다. 이는 의료 산업에 대한 지속적인 사이버 위협을 시사하며, 의료 기관들의 강화된 데이터 보안 대책의 필요성을 강조합니다. 해당 회사는 영향을 받은 개인들에게 통지할 예정이며, 관련 당국에 보고하게 됩니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/sensitive-information-exposed-in-nutex-health-data-breach/",
-      "date": "2026-08-26"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "CISA, 악용 중인 Gitea 취약점 경고",
-      "summary": "미국 사이버보안 및 기반시설 보안청(CISA)이 적극적으로 악용되고 있는 Gitea의 중요 취약점에 대해 경고했습니다. CVE-2026-60004로 식별된 이 취약점은 원격 코드 실행(RCE)을 가능하게 하는 심각한 보안 결함입니다. 해커들이 이미 이 취약점을 악용하여 시스템에 침입하고 있으며, 관련 시스템 관리자들의 즉각적인 패치 적용이 권고되고 있습니다. CISA는 해당 취약점을 KEV(Known Exploited Vulnerabilities) 카탈로그에 추가하여 광범위한 주의를 환기시키고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/cisa-warns-of-exploited-gitea-vulnerability/",
-      "date": "2026-08-26"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "더 적은 파트너, 더 큰 성과: AI 규모 확대의 필수 요소",
-      "summary": "기업들은 단편화된 벤더로부터 벗어나고 있습니다. AI 규모에 맞는 전략적 파트너십의 핵심은 통합된 솔루션 제공자와의 장기적 협력입니다. 기존의 여러 벤더를 통한 복잡한 구조에서 벗어나 소수의 신뢰할 수 있는 파트너와 깊이 있는 관계를 구축하는 것이 중요합니다. 이러한 접근 방식은 기술 통합, 비용 효율성, 그리고 운영 효율성을 동시에 달성할 수 있게 합니다. AI 시대에는 파트너의 기술 역량, 신뢰성, 그리고 장기적 지원 능력이 기업의 성공을 좌우하는 결정 요소가 됩니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/fewer-partners-bigger-results-the-ai-scale-imperative/",
-      "date": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "두 명의 인턴, 하나의 미션: 기술의 미래를 만들다",
-      "summary": "Sophia와 Lynn은 Dell Technologies에서의 인턴십을 통해 호기심을 실제 경력 경험으로 전환했습니다. 두 인턴은 기술 산업의 최전선에서 실무 경험을 쌓으며 전문성을 개발할 수 있었습니다. 이들의 경험은 단순한 일자리를 넘어 기술 분야에서의 장기적인 커리어 기반을 구축하는 기회가 되었습니다. Dell Technologies의 인턴십 프로그램은 다음 세대 기술 인재들을 양성하고 미래 산업을 함께 만들어가는 플랫폼 역할을 하고 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/two-interns-one-mission-shaping-tech-s-future/",
-      "date": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "HPE의 최고 인사 책임자 스테이시 딜로우를 만나다",
-      "summary": "HPE의 최고경영진 겸 최고 인사 책임자인 스테이시 딜로우는 비즈니스 혁신, 주요 자본 프로젝트, 그리고 다양한 산업 분야의 운영에 걸쳐 30년의 리더십 경험을 보유하고 있습니다. 이 인터뷰에서는 그동안 얻은 교훈, 직업 생활에서 불편함을 감수하는 것이 왜 중요한지, 그리고 리더들이 구성원들의 성장을 돕기 위해 할 수 있는 일들에 대해 논의합니다.",
-      "category": "HPC·서버",
-      "source": "HPE",
-      "sourceUrl": "https://www.hpe.com/us/en/newsroom/blog-post/2026/08/get-to-know-stacy-dillow-hpes-executive-vice-president-and-chief-people-officer.html",
-      "date": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "리눅스 재단, AI 런타임 증명을 위한 개방형 표준 'TRACE' 관리",
-      "summary": "리눅스 재단이 AI 런타임 증명(Runtime Attestation)을 위한 개방형 표준인 TRACE를 관리하게 되었습니다. TRACE는 AI 시스템의 실행 환경을 검증하고 무결성을 확보하기 위한 표준으로, AI 애플리케이션의 보안과 신뢰성을 강화하는 데 중점을 두고 있습니다. 리눅스 재단의 지배 아래 진행되는 이 이니셔티브는 AI 보안 분야의 업계 표준화를 추진하며 다양한 기업의 참여를 통해 개발되고 있습니다. 이를 통해 AI 런타임 환경에서의 공격 위험을 감소시키고 시스템 투명성을 높일 수 있을 것으로 예상됩니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/linux-foundation-to-govern-trace-an-open-standard-for-ai-runtime-attestation/",
-      "date": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Alice, AI 모델 방어 및 기업 보안 강화 확대를 위해 1억4천만 달러 자금 조성",
-      "summary": "AI 보안 솔루션 기업 Alice가 1억4천만 달러 규모의 자금 조성에 성공했습니다. 이 자금은 AI 모델 방어 기술과 기업용 보안 제어 기능(guardrails) 확대에 투입될 예정입니다. 이번 투자는 AI 시스템의 보안 위협으로부터 기업을 보호하는 기술 개발에 중점을 두고 있습니다. 빠르게 성장하는 AI 보안 시장에서 기업들의 보안 요구가 증가함에 따라 이러한 투자가 이루어졌습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/alice-raises-140m-to-expand-ai-model-defenses-and-enterprise-guardrails/",
-      "date": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "WordPress 웹사이트, MiniOrange 플러그인 취약점을 통해 표적 공격 받음",
-      "summary": "WordPress 웹사이트들이 MiniOrange 플러그인의 보안 취약점을 악용한 공격의 표적이 되고 있습니다. 이 플러그인의 결함을 통해 공격자들이 WordPress 사이트에 무단으로 접근할 수 있는 것으로 파악되었습니다. 보안 전문가들은 해당 플러그인을 사용 중인 관리자들에게 즉시 업데이트를 권고하고 있습니다. 이번 취약점 악용은 대규모 WordPress 사이트들에 광범위한 영향을 미칠 수 있는 심각한 위협으로 평가되고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/wordpress-websites-targeted-via-miniorange-plugin-vulnerabilities/",
-      "date": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "WhatsApp, 다중 패스키 및 강화된 2단계 인증 추가",
-      "summary": "WhatsApp이 계정 보안을 강화하기 위해 다중 패스키와 더욱 강화된 2단계 인증(2SV) 기능을 추가했습니다. 이번 업데이트는 사용자들이 여러 개의 패스키를 등록할 수 있도록 허용하여 계정 접근 보안을 높입니다. 강화된 2단계 인증 옵션은 추가적인 보호 계층을 제공하여 무단 접근을 방지합니다. 이러한 보안 개선 사항은 사용자의 개인 정보와 계정을 더욱 효과적으로 보호하는 데 목적이 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/whatsapp-adds-multiple-passkeys-and-stronger-2sv-in-account-security-update/",
-      "date": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "실습형 사이버-물리 시스템 교육이 ICS 사이버보안 컨퍼런스로 돌아온다",
-      "summary": "ICS 사이버보안 컨퍼런스에서 사이버-물리 시스템(CPS)에 대한 실습형 교육 프로그램이 재개된다. 이 교육은 산업제어시스템(ICS)과 운영기술(OT) 보안 전문가들을 대상으로 실제 환경에서의 보안 위협과 방어 방법을 학습하는 기회를 제공한다. SecurityWeek에서 보도한 이번 뉴스는 ICS/OT 분야의 보안 인력 양성과 역량 강화의 중요성을 강조하고 있다. 실습 기반의 교육을 통해 참가자들은 사이버 공격에 대한 실제 대응 능력을 배양할 수 있을 것으로 기대된다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/hands-on-cyber-physical-systems-training-returns-to-ics-cybersecurity-conference/",
-      "date": "2026-08-25"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "자동차 헤드 유닛을 겨냥한 최초 악성코드, 봇네트 구성",
-      "summary": "자동차 헤드 유닛(인포테인먼트 시스템)을 구체적으로 목표로 하는 첫 번째 악성코드가 발견되었습니다. 이 악성코드는 안드로이드 기반의 카 시스템을 감염시켜 대규모 봇네트를 형성하는 데 악용되고 있습니다. 이번 발견은 자동차 사이버보안 분야에서 새로운 위협이 등장했음을 의미하며, 차량의 인포테인먼트 시스템이 해킹 대상이 될 수 있음을 보여줍니다. 이러한 악성코드 활동은 자동차의 연결성이 증가함에 따라 이루어지는 것으로, IoT 보안 위협의 범위가 확대되고 있음을 시사합니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/first-malware-built-specifically-for-car-head-units-fuels-botnet/",
-      "date": "2026-08-25"
     }
   ],
-  "totalItems": 4526,
+  "totalItems": 4538,
   "hasArchive": true
 }
