@@ -3,6 +3,96 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "미션 우선: 기술을 역량으로 전환하기",
+      "summary": "미션 조직은 배포한 기술이 아닌 결과로 평가됩니다. 컴퓨팅, 연결성 및 인프라는 운영 역량의 기초를 형성합니다. 데이터를 인사이트로 전환하면 더 빠르고 정보에 입각한 의사결정이 가능합니다. Dell Technologies는 사람들이 매일 사용하는 기기로 인정받지만, 우리의 작업은 엔드포인트에서 멈추지 않습니다. 우리는 기관들이 데이터를 결정으로, 기술을 역량으로, 복잡한 요구사항을 미션 결과로 전환하도록 돕는 데 중점을 두고 있습니다. 이는 데이터 센터, 엣지 또는 연결성이 제한적이고 상황이 급변하는 전방 배치 환경 등 미션이 일어나는 곳에서 사람들을 만나는 것을 의미합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/mission-first-turning-technology-into-capability",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "CRN이 선택한 우승자, Dell Private Cloud",
+      "summary": "Dell Private Cloud가 Private Cloud and Virtualization 카테고리에서 CRN의 2026 Product of the Year로 선정되었습니다. 이 제품은 카테고리 전체에서 최고 점수와 기술 부문에서 최고 점수를 획득했습니다. Dell Automation Platform도 Enterprise IT Management 카테고리에서 Customer Need 부문 최우수상으로 별도 인정받았습니다. 이러한 평가는 매일 이 제품들을 설계, 판매 및 지원하는 솔루션 제공업체 파트너들에 의해 기술과 고객 니즈를 기준으로 진행되었습니다. Dell Private Cloud는 파트너들이 프라이빗 클라우드 환경 현대화에 반복 가능한 접근 방식을 제공할 수 있게 함으로써 게임 체인저 역할을 하고 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/crn-picked-a-winner-it-s-dell-private-cloud-",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "기타 뉴스: 악용되는 Veeam 버그, AI 지원 Linux 해킹, PLC2Shell 취약점",
+      "summary": "SecurityWeek이 보도한 최신 사이버보안 뉴스에서 여러 주요 위협이 확인되었습니다. Veeam 백업 소프트웨어의 버그들이 실제로 악용되고 있으며, AI 기술을 활용한 Linux 시스템 해킹 공격이 증가하고 있습니다. 또한 PLC2Shell 도구의 새로운 취약점들이 발견되어 산업용 제어 시스템의 보안 위험이 높아지고 있습니다. 이러한 위협들은 엔터프라이즈 환경과 중요 기반시설을 대상으로 하고 있어 즉각적인 패치와 보안 강화가 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 기반 암호화 경고에 대한 업계 반응: 피드백 프라이데이",
+      "summary": "이 기사는 AI 기반 암호화 경고에 대한 글로벌 사이버보안 업계의 다양한 반응을 다루고 있습니다. 보안 전문가들과 기업들이 AI 기술의 발전으로 인한 암호화 보안 위협에 대해 어떻게 대응하고 있는지를 조명합니다. 특히 양자 컴퓨팅과 AI의 결합으로 인한 데이터 보호의 미래에 대한 우려가 주요 논점입니다. 업계는 현재의 암호화 기술을 재평가하고 더욱 강력한 보안 체계 개발의 필요성을 강조하고 있습니다. 이러한 경고들은 조직들이 장기적인 데이터 보호 전략을 수립하도록 촉구하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "DoorDash 사용자 정보, AI 기반 공격으로 유출",
+      "summary": "음식 배달 서비스 DoorDash의 사용자 정보가 인공지능을 활용한 공격으로 인해 유출되었습니다. 이번 사건은 AI 기술이 사이버 공격에 악용되는 사례를 보여줍니다. SecurityWeek에 따르면 공격자들이 고도화된 AI 기술을 활용하여 DoorDash 시스템에 접근했습니다. 해당 데이터 유출로 인해 사용자의 개인정보가 위험에 노출되었으며, DoorDash는 이에 대한 대응 조치를 진행 중입니다. 이번 사건은 대규모 온라인 서비스 플랫폼도 AI 기반의 고도화된 사이버 위협으로부터 안전하지 않음을 시사합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Acquia 데이터 유출로 고객 자격증명 위험에 노출",
+      "summary": "콘텐츠 관리 플랫폼 기업인 Acquia가 사이버 공격의 피해를 입어 고객 자격증명이 위험에 처했습니다. 이번 데이터 유출 사건으로 인해 고객들의 민감한 인증 정보가 노출될 가능성이 있습니다. Acquia는 SecurityWeek을 통해 이 보안 사건에 대한 경고를 발표했으며, 영향을 받은 고객들에게 보안 조치를 취할 것을 권고하고 있습니다. 사용자들은 계정 비밀번호 변경 및 추가 보안 인증 활성화를 고려해야 합니다. 이 사건은 엔터프라이즈급 소프트웨어 서비스 제공자의 보안 위협이 얼마나 광범위한 영향을 미칠 수 있는지를 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "JetBrains TeamCity 취약점, 공개 1일 후 악용",
+      "summary": "JetBrains TeamCity의 보안 취약점이 공개된 지 단 하루 만에 공격자들에 의해 악용되기 시작했다. 이는 취약점 정보가 공개된 직후 빠르게 악의적으로 이용되는 추세를 보여준다. 조직들은 이러한 신규 취약점에 대해 긴급히 보안 패치를 적용할 필요가 있다. TeamCity는 개발 및 배포 자동화에 널리 사용되는 플랫폼으로, 이번 취약점 악용으로 인해 많은 기업의 CI/CD 파이프라인이 위험에 처할 수 있다. 보안 업체들은 기업들에게 즉시 업데이트를 권고하고 있다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "영국, 표적화된 랜섬웨어 신금 금지 추진",
+      "summary": "영국이 공공 기관과 주요 기반시설에 대한 랜섬웨어 신금 지불을 금지하고 대규모 기업들에 신금 지불을 보고하도록 하는 정책을 추진하고 있습니다. 이러한 규제는 랜섬웨어 공격의 증가 추세에 대응하기 위한 정부 차원의 노력입니다. 신금 금지 정책은 사이버 범죄자들의 자금 조달을 차단하고 랜섬웨어 공격의 동기를 감소시키기 위한 전략입니다. 영국은 이를 통해 국가 안보와 사이버 보안 태세를 강화하고자 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "F5, Zenity 인수로 AI 에이전트 보안에 7억 달러 투자",
+      "summary": "F5가 AI 에이전트 보안 솔루션을 개발하는 Zenity를 7억 달러에 인수하기로 결정했다. 이는 AI 기술의 확산에 따라 증가하는 AI 에이전트 관련 보안 위협에 대응하려는 F5의 전략적 투자이다. Zenity는 AI 에이전트 환경에서의 보안 모니터링 및 위험 관리 기술을 보유하고 있다. 이번 인수를 통해 F5는 자신의 보안 포트폴리오를 강화하고 AI 보안 시장에서의 입지를 확대할 계획이다. 이러한 대형 인수는 사이버보안 업계에서 AI 보안의 중요성이 얼마나 급속도로 높아지고 있는지를 보여준다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "또 다른 Acronis 백업 플러그인 제로데이 취약점이 공격에 악용됨",
+      "summary": "Acronis 백업 솔루션의 플러그인에서 새로운 제로데이 취약점이 발견되어 실제 공격에 악용되고 있습니다. 이는 Acronis 백업 제품군에서 발견된 또 다른 보안 결함으로, 공격자들이 이를 활용하여 시스템에 접근하고 악의적인 활동을 수행할 수 있습니다. SecurityWeek의 보도에 따르면 이 취약점은 현재 활발한 공격 캠페인에서 악용되고 있는 상태입니다. 사용자들은 긴급히 보안 패치를 적용하고 시스템을 업데이트할 것을 권장받고 있습니다. 이러한 공격은 기업의 백업 시스템을 목표로 하는 사이버 위협의 증가 추세를 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "토큰 가격이 내려가도 청구액은 오르는 이유, 4가지 해결 방법",
       "summary": "토큰 가격은 하락하고 있지만, 에이전트 AI는 훨씬 더 많은 토큰을 사용하기 때문에 파일럿이 확대되면서 AI 청구액은 계속 증가하고 있습니다. 가장 큰 문제는 운영상의 어려움으로, 누가 얼마나 사용하는지 파악이 어렵고 팀 간 접근 제어가 복잡하며 GPU 활용도가 최적화되지 못하고 있습니다. Dell의 AI 관리 서비스는 GPU와 토큰 소비에 대한 FinOps 가시성 통합, 프로젝트 수준의 예산 제어, 승인 및 감시 기능, GPU 활용도 최적화를 포함한 입증된 운영 모델로부터 시작합니다.",
       "category": "서버",
@@ -288,6 +378,24 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
       "date": "2026-12-02"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Dell 14S (DS14260) vs. Dell 14S (DS14270): 어떤 모델이 당신에게 맞을까요?",
+      "summary": "Dell 14S DS14260은 Intel Core Ultra 프로세서, 선택적 Intel Arc 그래픽스, 55W 버스트 성능으로 창의적인 작업과 집약적인 멀티태스킹에 최적화된 성능 중심 모델입니다. Dell 14S DS14270은 4가지 색상 옵션, 일상적인 AI 기능, 효율적인 Intel Core Series 3 프로세싱으로 이동 중인 학생과 전문가를 위한 개성 중심 모델입니다. 두 모델 모두 동일한 알루미늄 구조와 MIL-STD-810H 내구성 테스트를 갖추고 있어 어느 선택이든 Dell의 뛰어난 빌드 품질을 제공합니다. 사양 및 성능 정보는 2026년 4월 내부 랩 테스팅 기준이며, 구매 전에 Dell 담당자에게 현재 사양과 가용성을 확인하시기 바랍니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/dell-14s-ds14260-vs-dell-14s-ds14270-which-one-is-right-for-you-",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "단일 서버 DU 설계가 Cloud RAN 확장에 도움이 되는 방법 학습",
+      "summary": "단일 서버 분산 유닛(DU) 설계는 각 사이트에서 운영자가 관리해야 하는 장치, 종속성 및 의사결정의 수를 줄여 Cloud RAN의 확장을 지원할 수 있습니다. 실제 가입자 트래픽은 사이트당 16~24개의 프론트홀 및 백홀 포트가 필요하므로 Cloud RAN DU 설계는 실험실 조건뿐만 아니라 대표적인 조건에서 검증되어야 합니다. 지원되는 구성에서 Dell PowerEdge XR8720t는 Cloud RAN 처리를 단일의 견고한 2U 시스템으로 통합하며 서버당 최대 48개의 포트를 제공합니다. Cloud RAN은 개념 증명 단계를 넘어섰으며, 이제 운영 비용과 위험을 추가하지 않고 운영 사이트 전체에 걸쳐 확장할 수 있는지가 핵심 질문입니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/learn-how-single-server-du-design-can-help-cloud-ran-scale",
+      "date": "2026-12-01"
     },
     {
       "id": "aHR0cHM6Ly93d3cu",
@@ -5853,9 +5961,9 @@
     }
   ],
   "sources": {
-    "Dell": 156,
+    "Dell": 160,
+    "SecurityWeek": 433,
     "HPE": 36,
-    "VAST Data": 33,
-    "SecurityWeek": 425
+    "VAST Data": 33
   }
 }
