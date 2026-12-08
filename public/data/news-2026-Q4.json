@@ -3,6 +3,132 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "DoorDash 데이터 유출로 2억 7400만 개 이메일 주소 노출",
+      "summary": "음식 배달 플랫폼 DoorDash에서 대규모 데이터 유출 사건이 발생하여 2억 7400만 개의 이메일 주소가 잠재적으로 영향을 받았습니다. 이번 보안 침해는 DoorDash의 고객 및 사용자 정보 보호에 심각한 위협이 되고 있습니다. 유출된 이메일 주소는 추가적인 사이버 공격이나 피싱 활동에 악용될 가능성이 높습니다. DoorDash는 사건에 대한 조사를 진행 중이며 영향받은 사용자들에게 주의를 당부하고 있습니다. 이번 사건은 대규모 온라인 플랫폼의 데이터 보안의 중요성을 다시 한번 강조하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "하이브리드 인텔리전스가 Ignite 2026의 중심 무대에",
+      "summary": "Microsoft Ignite 2026에서 Dell Technologies와 Microsoft는 기기, 인프라, 클라우드, 소프트웨어, 사이버 복원력 및 서비스로 구성된 하나의 통합 포트폴리오가 조직들이 AI를 파일럿 단계에서 본격 운영 단계로 옮기는 데 어떻게 도움이 될 수 있는지 보여주었습니다. Dell Technologies는 Ignite 2026에서 Dell Private Cloud를 위한 새로운 AI 솔루션, 에이전트형 AI를 위한 하이브리드 인텔리전스, 그리고 Microsoft AI를 위한 Dell 서비스 등을 발표했습니다. Dell Technologies의 방송과 breakout 세션들은 녹화되었으므로 조직들은 행사 이후에도 필요시 온디맨드로 시청할 수 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/hybrid-intelligence-takes-center-stage-at-ignite-2026",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Fogsphere와 Dell로 안전성, 보안 및 운영 인텔리전스 향상",
+      "summary": "Fogsphere의 AI 기반 솔루션을 통해 실시간 영상 및 센서 데이터를 실행 가능한 운영 인텔리전스로 변환하여 조직이 안전, 보안 및 운영 이벤트를 감지, 해석 및 대응할 수 있도록 지원합니다. NVIDIA와의 Dell AI Factory 및 Dell AI 에코시스템 프로그램을 활용하여 검증된 인프라와 테스트된 파트너 솔루션으로 AI 배포를 가속화할 수 있습니다. Dell 자동화 플랫폼 블루프린트를 통해 일관된 배포, 운영 효율성 및 엔터프라이즈급 보안 제어를 가능하게 하여 구현을 단순화합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/advancing-safety-security-and-operational-intelligence-with-fogsphere-and-dell",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "연방 기관이 고려해야 할 클라이언트 디바이스 경제성 논의",
+      "summary": "가장 저렴한 디바이스가 배포, 관리, 보안 및 다운타임을 고려할 때 반드시 가장 저렴한 엔드포인트는 아닙니다. 연방 기관 지도자들은 단순 구매 가격이 아닌 임무 달성 비용을 기준으로 클라이언트 디바이스를 평가해야 합니다. 현대적 관리성, 보안 및 AI 준비 상태는 운영 부담을 줄이고 장기적 차원의 플릿 경제성을 개선할 수 있습니다. 디바이스 가격만이 아닌 임무 성과를 측정하는 것이 중요하며, 이를 위해서는 CIO, CFO, CISO, IT 운영팀, 임무 담당자 등 모든 이해관계자가 동일한 경제성 기준으로 평가해야 합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/the-client-device-economics-conversation-federal-agencies-need",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "에이전틱 AI와 당신: 에이전트 실행 비용",
+      "summary": "에이전틱 AI는 챗봇보다 훨씬 더 많은 토큰을 사용하기 때문에 클라우드 비용이 급증할 수 있습니다. 에이전트는 계획 수립, 도구 호출, 결과 읽기, 작업 확인, 반복 등의 과정을 거치므로 같은 양의 입력에 대해 챗봇은 1.5배 정도의 토큰을 반환하지만 에이전트는 15배 이상을 반환할 수 있습니다. 각 단계마다 에이전트는 지시사항, 도구 결과, 이전 단계까지의 모든 정보를 다시 읽어야 하므로 단순한 질문도 수십 개의 모델 호출로 변환될 수 있습니다. 최고 성능의 프론티어 모델을 모든 작업에 사용하면 단순한 업무에도 최고 가격을 지불하게 되므로, 작업에 맞는 적절한 모델을 선택하고 클라우드와 로컬 실행의 균형을 고려하여 비용을 효율적으로 관리할 필요가 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/agentic-ai-and-you-what-agents-cost-to-run",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "데이터 부족 GPU라는 신화",
+      "summary": "VAST Data의 블로그 기사는 AI GPU가 데이터 부족으로 인한 성능 저하를 겪는다는 일반적인 가정을 도전합니다. 실제 프로덕션 텔레메트리 데이터를 분석한 결과, AI GPU들은 데이터 읽기 작업에서 예상만큼 병목 현상을 겪지 않는 것으로 나타났습니다. 대신 연구팀은 GPU 성능을 제약하는 실제 병목은 체크포인트 쓰기 작업에 있음을 발견했습니다. 이는 기업들이 스토리지 대역폭을 과도하게 프로비저닝할 필요가 없다는 중요한 시사점을 제공합니다. 따라서 AI 스토리지를 설계할 때는 읽기 성능보다는 체크포인트 쓰기 성능에 초점을 맞춰야 합니다. 이 연구 결과는 AI 인프라 최적화에 대한 기존의 통념을 재검토하고 보다 효율적인 스토리지 전략 수립에 도움이 될 수 있습니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/the-myth-of-the-data-starved-gpu",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Method Security, 1억 4천만 달러 시리즈 B 펀딩으로 14억 달러 기업가치 달성",
+      "summary": "사이버보안 스타트업 Method Security가 1억 4천만 달러 규모의 시리즈 B 펀딩을 완료하며 14억 달러의 기업가치에 도달했습니다. 이번 투자 라운드는 회사의 AI 기반 보안 솔루션에 대한 시장의 강한 수요를 반영하고 있습니다. Method Security는 클라우드 환경과 애플리케이션 보안 분야에서 혁신적인 기술을 제공하고 있으며, 이번 자금을 통해 제품 개발과 시장 확대를 가속화할 계획입니다. 이는 사이버보안 산업에 대한 지속적인 투자 관심을 보여주는 사례로 평가됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미 법무부, 기업의 AI 보안조치 평가 방법 공개",
+      "summary": "미국 법무부(DOJ)가 AI 관련 사건을 기소할 때 기업의 인공지능 안전장치를 어떻게 평가할 것인지에 대한 지침을 발표했습니다. 이 지침은 검사들이 AI 기술을 사용하는 기업들의 보안 및 안전 조치를 일관되게 평가할 수 있도록 돕기 위해 마련되었습니다. DOJ의 새로운 가이드라인은 기업들이 AI 시스템에 적절한 보안 통제와 감시 체계를 구축하도록 장려하는 역할을 할 것으로 예상됩니다. 이는 AI 기술의 안전한 개발과 배포에 대한 정부 차원의 규제 강화를 의미합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미국 전력회사 대형 NRG, 고객 데이터 유출 공개",
+      "summary": "미국의 주요 전력 회사인 NRG Energy가 고객 데이터 도용을 공개했습니다. LockBit 랜섬웨어 그룹이 대량의 고객 데이터를 탈취했다고 주장하고 있으며, 이는 중요 인프라 부문에 대한 사이버 위협이 계속되고 있음을 보여줍니다. 해당 사건은 데이터 유출과 랜섬웨어 공격의 복합적인 위협으로 분류되고 있습니다. NRG는 영향을 받은 고객들에게 공식 통보를 진행 중이며, 보안 당국과 협력하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "믹스패널, 사이버공격에 대응하여 자격증명 초기화",
+      "summary": "분석 플랫폼 기업인 믹스패널이 사이버공격에 대응하여 모든 사용자의 자격증명을 초기화했습니다. 이번 사건은 데이터 유출 사고와 관련된 보안 위협으로, 사용자들이 강제로 로그아웃되고 새로운 인증 정보를 설정해야 합니다. 해당 공격으로 인해 고객 데이터가 손상되거나 유출될 수 있는 위험이 발생했습니다. 믹스패널은 사용자 보호를 위해 즉각적인 조치를 취했으며, 고객들에게 보안 주의를 당부하고 있습니다. 이 사건은 클라우드 기반 분석 서비스의 보안 취약점이 얼마나 광범위한 영향을 미칠 수 있는지를 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "CISA, 악용된 Azure API Management 취약점을 KEV 목록에 추가",
+      "summary": "미국 사이버보안기반시설보안청(CISA)이 Microsoft Azure API Management의 악용되고 있는 취약점을 Known Exploited Vulnerabilities(KEV) 카탈로그에 추가했습니다. 이 취약점은 현재 실제 공격에 활용되고 있으며, Azure 클라우드 환경을 사용하는 조직들에 심각한 위협을 나타냅니다. KEV 목록에 추가됨으로써 연방 기관과 중요 기반시설 운영자들은 해당 취약점을 우선적으로 패치할 것을 권고받고 있습니다. Microsoft는 이미 보안 업데이트를 배포했으나, 많은 조직들이 아직 패치를 적용하지 않은 상태로 추정되고 있습니다. 이번 추가는 클라우드 기반 API 관리 서비스의 보안 중요성을 다시 한번 강조하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "PingIDM의 심각한 취약점들이 실제 공격에 악용되고 있음",
+      "summary": "Ping Identity의 PingIDM 제품에서 발견된 심각한 수준의 취약점들이 실제 사이버 공격에 악용되고 있는 것으로 보도되었습니다. 미국 사이버보안 기관(CISA)의 알려진 취약점 목록(KEV)에 이 취약점들이 등재되었으며, 공격자들이 이미 이를 이용한 공격을 감행하고 있습니다. PingIDM은 기업의 신원 관리 시스템으로 광범위하게 사용되고 있어 이번 취약점 악용으로 인한 피해 범위가 상당할 것으로 예상됩니다. 보안 전문가들은 영향을 받는 조직들에게 즉시 패치를 적용할 것을 권고하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "OpenAI, Anthropic, 암호화 결함 확인 - 브라우저들이 P-256에서 이동",
+      "summary": "OpenAI와 Anthropic이 P-256 암호화 방식의 결함을 확인했습니다. 주요 웹 브라우저들이 이러한 취약점으로 인해 P-256 암호화 표준에서 벗어나고 있는 추세를 보이고 있습니다. 이는 AI 기업들과 브라우저 개발사들이 양자 컴퓨팅 시대에 대비한 더 강력한 암호화 방식(PQC)으로의 전환을 가속화하고 있음을 의미합니다. 현재 많은 디지털 통신과 데이터 보호에 사용되는 P-256의 보안 약점이 대두되면서 업계 전반에서 대체 암호화 기술 도입이 시급한 상황입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "마이크로소프트, 악용되고 있는 Exchange 제로데이 취약점 경고",
+      "summary": "마이크로소프트가 CVE-2026-145693이라는 Exchange 제로데이 취약점에 대해 경고했습니다. 이 취약점은 현재 활발하게 악용되고 있으며, 공격자들이 피해자의 이메일을 읽을 수 있도록 허용합니다. 이는 Exchange 사용자들의 개인정보 유출과 정보 탈취로 이어질 수 있는 심각한 보안 위협입니다. 마이크로소프트는 모든 Exchange 사용자들에게 즉시 보안 업데이트를 적용할 것을 권고하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "영국 정보부장, AI의 '치명적 위험'과 사이버 혼란 경고",
       "summary": "영국의 정보부장이 인공지능(AI)을 둘러싼 '잠재적으로 치명적인 위험'에 대해 경고했습니다. 그는 세계가 '광범위하고 복잡한 사이버 혼란'에 대비해야 한다고 강조했습니다. 이 경고는 AI 기술의 급속한 발전으로 인한 보안 위협이 증가하고 있음을 나타냅니다. 영국 정보 당국은 AI가 대규모 사이버 공격과 디지털 인프라 붕괴를 초래할 수 있는 위험성을 지적했습니다. 국제 사회는 이러한 AI 관련 사이버 위협에 대한 대비책 마련이 시급한 상황입니다.",
       "category": "보안",
@@ -5970,9 +6096,9 @@
     }
   ],
   "sources": {
-    "SecurityWeek": 434,
-    "Dell": 160,
-    "HPE": 36,
-    "VAST Data": 33
+    "SecurityWeek": 443,
+    "Dell": 164,
+    "VAST Data": 34,
+    "HPE": 36
   }
 }
