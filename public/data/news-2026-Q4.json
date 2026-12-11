@@ -3,6 +3,132 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "ICYMI: 연구 발전 및 디지털 기회 확대",
+      "summary": "Dell Technologies는 교육, 공공 서비스, 비영리 단체 분야에서 연구 발전, 디지털 기술 습득, 책임감 있는 AI 도입을 촉진하기 위한 다양한 협력을 추진하고 있습니다. 이러한 협력 사례들은 기술 혁신을 통해 사회 전반의 디지털 기회를 확대하는 데 중점을 두고 있습니다. Dell은 학계, 정부, 비영리 기관들과의 파트너십을 통해 더욱 포용적이고 지속 가능한 디지털 생태계 구축을 목표로 하고 있습니다. 이러한 이니셔티브는 기술 접근성 격차를 줄이고 미래 세대의 디지털 역량을 강화하는 데 기여하고 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/icymi-advancing-research-and-digital-opportunity",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "깃허브, 5월 사이버공격에서 고객 데이터 탈취 확인",
+      "summary": "깃허브가 5월에 발생한 사이버공격으로 인해 고객 데이터가 탈취되었음을 공식 확인했습니다. 보안 뉴스 매체인 SecurityWeek에 따르면 깃허브는 엔터프라이즈 고객들에게 데이터 유출 사실을 통지했습니다. 이번 사건은 주요 소프트웨어 개발 플랫폼의 보안 위협 심각성을 드러내는 사례입니다. 깃허브는 영향을 받은 고객들과 협력하여 사건을 조사하고 있으며, 향후 유사 사건 방지를 위한 대책을 추진할 예정입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "당국, 카오스 랜섬웨어 인프라 무력화",
+      "summary": "보안 당국이 카오스(Chaos) 랜섬웨어 조직의 인프라를 성공적으로 적발하고 무력화했습니다. 독일을 포함한 국제 법 집행기관이 협력하여 이 작전을 수행했으며, 카오스 랜섬웨어 그룹의 운영 체계를 차단했습니다. 이번 적발은 사이버범죄 단속과 랜섬웨어 대응 활동의 중요한 성과로 평가되고 있습니다. 해당 그룹은 과거 여러 조직을 대상으로 랜섬웨어 공격을 감행한 것으로 알려져 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "온라인 대출업체 Avant, 약 1,100만 명의 개인정보 유출",
+      "summary": "온라인 대출업체 Avant가 약 1,100만 명의 개인정보가 포함된 대규모 데이터 유출 사건을 공개했습니다. 이번 보안 침해로 인해 고객들의 개인 정보가 노출되었으며, 회사는 피해자들에게 통보하고 필요한 조치를 취하고 있습니다. SecurityWeek에 따르면 이는 금융 부문에서 발생한 주목할 만한 보안 사건 중 하나입니다. 영향을 받은 개인들은 신원 도용 및 사기 위험에 주의해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "팔로알토 방화벽, 새로 패치된 SAML 취약점을 통해 공격 대상",
+      "summary": "팔로알토 네트웍스의 PAN-OS 방화벽이 SAML(보안 주장 마크업 언어) 취약점을 통해 공격 대상이 되고 있습니다. 해당 취약점은 최근 패치가 출시되었으나, 공격자들이 이를 악용하여 방화벽 시스템에 접근을 시도하고 있습니다. 이 취약점은 인증 메커니즘의 약점을 이용하는 것으로 알려져 있습니다. 조직들은 즉시 패치를 적용하여 자신의 팔로알토 방화벽을 보호할 것을 권고받고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "인텔의 에더스케이프(Etherscape) 공격, 네트워크 카드를 VM 탈출 경로로 악용",
+      "summary": "인텔이 에더스케이프(Etherscape)라고 불리는 새로운 VM(가상머신) 탈출 공격을 공개했습니다. 이 공격은 네트워크 카드의 취약점을 이용하여 가상화된 환경에서 호스트 시스템으로 탈출할 수 있는 경로를 제공합니다. 클라우드 환경에서 가상머신 격리 메커니즘을 우회할 수 있어 클라우드 보안에 심각한 위협이 될 수 있습니다. 이 취약점은 특히 쿠버네티스 등 컨테이너 오케스트레이션 플랫폼을 사용하는 클라우드 인프라에 영향을 미칠 수 있습니다. 인텔과 보안 커뮤니티는 해당 취약점에 대한 패치 및 완화 방안을 개발하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "마이크로소프트, 악용 중인 IIS 취약점에 대한 긴급 패치 배포",
+      "summary": "마이크로소프트가 현재 악용되고 있는 IIS(인터넷 정보 서비스) 취약점에 대해 정기 업데이트 주기를 벗어난 긴급 패치를 배포했습니다. 해당 취약점은 공격자들에게 이미 적극적으로 활용되고 있는 것으로 보고되었습니다. 이 긴급 패치는 마이크로소프트의 표준 월간 보안 업데이트 일정과 별도로 즉시 출시되었습니다. 사용자들은 가능한 빨리 해당 보안 업데이트를 적용하여 자신의 시스템을 보호해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "FBI 채용 포털 해킹으로 최소 10만 명 이상의 개인정보 유출",
+      "summary": "FBI 채용 포털이 해킹당해 최소 10만 명 이상의 개인정보가 유출된 것으로 확인되었습니다. 이는 미 의원이 공개한 정보에 따른 것으로, FBI 직원 채용을 지원했던 개인들의 민감한 정보가 침해되었습니다. 이번 데이터 유출 사건은 연방 기관의 사이버보안 체계의 취약성을 드러내는 심각한 보안 사고입니다. 피해자들의 개인정보는 신원 도용이나 기타 악의적 용도로 악용될 가능성이 있습니다. FBI는 사건에 대한 조사를 진행 중이며 영향을 받은 개인들에게 알림을 제공하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 문해력을 향하여 나아가기",
+      "summary": "관망하는 태도를 유지하는 교육청은 학생과 교육자들이 AI를 접하는 속도를 따라가지 못할 위험이 있습니다. 지구 의도와 교실 현장의 영향 사이의 가장 흔한 격차는 전문 학습입니다. 실행 후가 아닌 실행 전에 교사들을 의사결정에 참여시키는 것이 성공하는 이니셔티브와 그렇지 않은 것을 구분하는 요소입니다. AI는 이미 여기 있으며, 관망만 하고 있다면 학생과 교사들에게 불이익을 주는 것입니다. 진전을 이루는 교육청들은 의도를 가지고 움직이며, 정책 지침을 개발하고, 교사와 학생들이 AI 문해력을 위해 필요로 하는 전문성 개발을 추구하고 있습니다. AI 문해력 작업을 미루는 것은 접근성의 기존 격차를 더욱 확대할 수 있으며, 특히 여학생들의 STEM 관심도 증진에 부정적 영향을 미칠 수 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/moving-forward-with-ai-literacy",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "양자 내성 암호화의 현실적 접근: 하이브리드 인텔리전스 시대를 위한 신뢰 구축",
+      "summary": "양자 내성 암호화(PQC)는 데이터 기밀성과 플랫폼 무결성을 모두 보호하며, 펌웨어부터 클라우드 서비스까지 IT 환경의 모든 계층에서 중요합니다. Dell은 엔드포인트 수준에서 업데이트된 임베디드 컨트롤러, EC 및 BIOS 서명, 호스트 외부 BIOS 무결성 검증을 포함한 양자 내성 기능을 도입했습니다. Microsoft는 Windows 11, Windows Server 2025, .NET 10에서 ML-KEM과 ML-DSA를 일반 공급함으로써 조직이 암호화 현대화를 추진할 수 있는 플랫폼 수준의 도구를 제공했습니다. Dell과 Microsoft는 업계 파트너들과 함께 하드웨어, 펌웨어, 운영 체제, 애플리케이션, ID, 인증서, 통신, 클라우드 서비스에 걸쳐 PC 스택 전체의 신뢰를 강화하고 있으며, 이러한 연결된 접근 방식은 조직이 오늘날 기기 신뢰를 개선하면서 양자 후 전환에 필요한 가시성과 암호화 민첩성을 구축하도록 지원합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/pqc-without-the-panic-building-trust-for-the-hybrid-intelligence-era",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "자신의 작업 환경에 맞는 올바른 도킹 스테이션 선택하는 방법",
+      "summary": "올바른 도킹 솔루션 선택은 필요한 디스플레이 개수, 노트북에 필요한 전력, Thunderbolt 대역폭이 작업 흐름에 도움이 되는지, 그리고 원격 도킹 스테이션 관리가 운영에 도움이 될지 등 네 가지 요소에 따라 결정됩니다. Dell Pro WD Dock 라인업은 일상적인 생산성 작업을 위한 WD25부터 고전력 시스템과 고요구 다중 디스플레이 작업을 위한 WD25TB5까지 다양한 전력 및 디스플레이 요구사항에 맞춘 USB-C 및 Thunderbolt 옵션을 제공합니다. Dell Pro Smart Docks는 클라우드 기반 Dell Device Management Console을 통해 원격 펌웨어 업데이트 및 도킹 스테이션 관리를 지원하며, 업데이트 중에 PC가 도킹 스테이션에 연결될 필요가 없습니다. USB-C와 Thunderbolt 도킹 스테이션, Smart Docks, 내장 허브를 갖춘 모니터 등 다양한 선택지 중에서 올바른 도킹 솔루션은 사용자들의 현재 작업 방식과 IT 팀이 지원해야 할 요구사항에 따라 결정됩니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/how-to-choose-the-right-dock-for-your-setup",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Ipsotek와 Dell을 통한 엔터프라이즈 멀티사이트 배포를 위한 엔드투엔드 컴퓨터 비전",
+      "summary": "엔드투엔드 컴퓨터 비전 솔루션은 비디오 분석, AI 인프라, 배포 자동화 및 지원 서비스를 결합하여 조직이 고립된 파일럿을 넘어 엔터프라이즈 전사적 배포로 나아갈 수 있도록 합니다. Ipsotek VISuite on Dell AI Factory with NVIDIA는 실시간 비디오를 처리하여 안전, 보안 및 운영 사용 사례에 대한 실시간 경보 및 운영 인텔리전스를 제공하며, 비디오 캡처 지점 근처의 엣지에서 처리합니다. Dell Automation Platform과 Dell AI Ecosystem Program은 솔루션 검증부터 배포까지의 반복 가능한 경로를 제공하여 조직이 여러 사이트에서 일관되게 솔루션을 구현하고 확장할 수 있도록 지원합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/end-to-end-computer-vision-for-enterprise-multi-site-deployments-with-ipsotek-and-dell",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "NemesIIS .NET 프레임워크 취약점 악용 급증",
+      "summary": "NemesIIS의 .NET 프레임워크 취약점에 대한 악용 사례가 급증하고 있습니다. 이 취약점은 코드 실행을 가능하게 하는 보안 결함으로, 대규모 악용이 진행 중입니다. SecurityWeek이 보도한 이번 사건은 .NET 환경을 사용하는 조직들에 심각한 위협이 될 수 있습니다. 보안 전문가들은 이 취약점에 대한 신속한 패치 적용과 시스템 점검을 권고하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "리눅스 커널 결함, LLM 지원 공격에서 악용되어 CISA KEV 목록에 추가",
+      "summary": "리눅스 커널 취약점 CVE-2026-52910이 LLM(대규모 언어 모델) 지원 공격에 의해 악용되고 있으며, 미국 사이버보안 및 기반시설 보안청(CISA)의 알려진 악용 취약점(KEV) 목록에 추가되었습니다. 이 취약점은 실제 공격 환경에서 활발하게 악용되고 있으며, 인공지능 기술을 활용한 고도화된 공격 방식에 활용되고 있습니다. 보안 전문가들은 영향을 받는 리눅스 시스템에 대한 긴급한 패치 적용을 권고하고 있습니다. 이번 사건은 AI 기술이 사이버 보안 위협을 증폭시킬 수 있음을 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "네슬레, 해커의 직원 및 소비자 데이터 접근 확인",
       "summary": "글로벌 식품 기업 네슬레가 해커들이 직원과 소비자의 개인정보에 접근했음을 공식 확인했습니다. 이번 데이터 유출 사건은 랜섬웨어 공격과 관련된 것으로 보이며, 직원 정보와 소비자 데이터가 모두 영향을 받은 것으로 나타났습니다. 네슬레는 SecurityWeek을 통해 사건의 세부 사항을 공개했으며, 현재 피해 규모와 영향 범위를 파악하고 있습니다. 이 사건은 대규모 기업이라도 사이버 위협으로부터 안전하지 않음을 보여주는 사례입니다.",
       "category": "보안",
@@ -6339,9 +6465,9 @@
     }
   ],
   "sources": {
-    "SecurityWeek": 463,
+    "Dell": 170,
+    "SecurityWeek": 472,
     "VAST Data": 37,
-    "HPE": 39,
-    "Dell": 165
+    "HPE": 39
   }
 }
