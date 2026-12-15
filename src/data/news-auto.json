@@ -4606,9 +4606,219 @@
     "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
     "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
     "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
-    "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
+    "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+    "https://www.dell.com/en-us/blog/bringing-ai-enabled-medical-support-to-the-mission-edge",
+    "https://www.dell.com/en-us/blog/from-data-to-discovery-the-ai-foundation-for-healthcare-research",
+    "https://www.dell.com/en-us/blog/the-hands-ai-can-t-replace",
+    "https://www.dell.com/en-us/blog/how-utah-gets-ai-in-state-government-right",
+    "https://www.dell.com/en-us/blog/built-from-the-factory-floor-engineering-innovation-in-d-",
+    "https://www.dell.com/en-us/blog/why-data-science-starts-with-questions-not-tools",
+    "https://www.dell.com/en-us/blog/one-console-your-endpoints-fully-unified-",
+    "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/the-three-questions-every-leader-should-ask-before-making-a-major-ai-investment.html",
+    "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/when-watts-become-a-boardroom-issue-five-questions-boards-should-ask-about-ai-power.html",
+    "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/how-the-dallas-cowboys-are-winning-the-tokenomics-game-with-hpe-private-cloud-ai.html",
+    "https://www.vastdata.com/blog/how-the-vast-database-helped-a-ciso-team-solve-log-analytics-at-scale",
+    "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+    "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+    "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+    "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+    "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+    "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+    "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+    "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+    "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+    "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 기반 의료 지원을 미션 엣지로 가져오기",
+      "summary": "Dell의 AI 인프라는 텍사스, 앨라배마, 조지아, 테네시 등 다양한 주에서 과학적 발견, 공공 안전 및 경제 발전을 촉진하고 있습니다. Dell은 비영리 및 교육 이니셔티브를 통해 학생, 근로자 및 비영리 단체가 기술에 접근하고 AI 기반 미래를 위한 기술을 구축할 수 있도록 지원하고 있습니다. Dell은 신뢰할 수 있는 파트너십과 안전한 인프라를 통해 책임감 있는 AI 도입을 지원하고 있습니다. NASA는 현재 우주비행사를 위해 슈퍼인텔리전스 기반 의료 보조 시스템인 CMO-DA(승무원 의료관 디지털 어시스턴트)를 테스트하고 있으며, 이는 지구와의 통신이 지연되거나 불가능한 환경에서 승무원들이 독립적으로 운영할 수 있도록 설계되었습니다. CMO-DA는 음성 및 텍스트 상호작용을 통해 슈퍼인텔리전스 기반 분석을 데이터 수집 지점으로 가져와 승무원들이 실시간으로 정보에 입각한 결정을 내릴 수 있게 돕습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/bringing-ai-enabled-medical-support-to-the-mission-edge",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "데이터에서 발견으로: 의료 연구를 위한 AI 기초",
+      "summary": "의료 연구에서 AI의 성공은 모델의 가용성이 아닌 데이터 준비도에 달려 있습니다. 스토리지, 데이터 엔진, 제어 평면이 함께 작동하여 페타바이트 규모의 의료 이미징 및 임상 데이터를 연구 통찰력으로 전환합니다. 모든 계층에 내장된 보안 및 거버넌스는 민감한 환자 데이터를 보호하고 사용자의 통제 하에 유지합니다. 세 개의 계층이 함께 작동하며 각 계층에 보안과 거버넌스가 내장되어 페타바이트의 데이터를 연구 성과로 전환합니다. Dell AI 데이터 플랫폼은 이 세 계층을 하나의 개방형, 안전하고 모듈식 플랫폼으로 통합합니다. 조직이 생성하는 데이터의 90%는 비정형 데이터이며, 병원과 보건 시스템의 경우 함께 작동하도록 설계되지 않은 시스템에 걸쳐 페타바이트의 의료 이미징 보관소, PACS 데이터, 병리 슬라이드, 유전체학, 임상 기록, 파형 및 기기 텔레메트리가 분산되어 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/from-data-to-discovery-the-ai-foundation-for-healthcare-research",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI가 대체할 수 없는 손기술",
+      "summary": "Royal College of Art는 AI를 활용하여 자수 장인들의 손 움직임을 포함한 인간의 기술을 기록하고 있습니다. 이는 책임감 있는 AI의 실제 사례로, 인간을 인간답게 만드는 것을 보존하는 기술이 189년간 인간의 창의성에 헌신해온 기관에 의해 활용되고 있습니다. Neo-Couture 프로젝트는 컴퓨터 비전으로 자수 장인들의 정확한 손 움직임을 포착하여 보관소를 만들고 있으며, Dell은 이를 가능하게 하는 인프라를 제공합니다. AI는 \"우리가 잃을 수 있는 것이 무엇이며 그것을 어떻게 지킬 것인가\"와 같이 의미 있고 중요한 질문에 의해 주도될 때 그 가치를 발휘합니다. RCA는 AI를 인간의 기술을 대체하는 것이 아니라 확장하고, 보존하며, 그렇지 않으면 접할 수 없을 사람과 공동체에게 접근 가능하게 만드는 방식으로 활용하고 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/the-hands-ai-can-t-replace",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "유타주가 주(State) 정부의 AI를 올바르게 추진하는 방법",
+      "summary": "유타주의 인간 중심 AI 접근 방식은 안전과 혁신이 상충 관계가 아니며, 인력 교육, 시민 대면 의사결정에 대한 인간의 검토, 그리고 초기 책임 계획을 결합할 수 있음을 보여줍니다. 모든 기관이 취할 수 있는 교훈은 먼저 기본을 올바르게 실행하고(문서화된 프로세스, 정제된 데이터, 실제 문제에서 시작하는 파일럿), 변화 관리를 중심에 두는 것입니다. 유타주의 접근 방식은 규제와 혁신의 균형을 맞추면서 인간을 전략의 중심에 두고, 모든 단계에서 사람들에게 책임을 부여합니다. 주(State) 정부에서 안전과 혁신 중 선택하는 것은 거짓된 선택지이며, 유타주는 AI로 인한 고용 감소 우려에 대해 직원들을 재교육하고 역량을 강화하는 방식으로 대응하고 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/how-utah-gets-ai-in-state-government-right",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "공장에서 시작된 혁신: 우치의 엔지니어링 혁신",
+      "summary": "델 테크놀로지스의 우치 공장에서는 2007년 공장 현장에서 시작한 커리어가 엔지니어링 리더십으로 성장하는 하향식 리더십 문화를 추구합니다. 네 가지 연결된 엔지니어링 핵심 요소가 생산을 안정적으로 유지하며, 에이전트 AI 기술을 통해 공장이 단순 상태 보고에서 주도적인 의사결정 지원으로 진화하고 있습니다. 신뢰성은 고객에게 도달하기 전 모든 시스템에 미리 구축되어 반응적 대응보다 예방에 중점을 두고 있습니다. 심리적 안전성과 진정한 책임감이 엔지니어의 성장과 혁신을 돕고, 모든 직무 요건을 충족하는 것보다 호기심과 학습 의욕이 경력 발전의 더 중요한 요소입니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/built-from-the-factory-floor-engineering-innovation-in-d-",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "주요 AI 투자를 결정하기 전에 모든 리더가 물어봐야 할 세 가지 질문",
+      "summary": "일부 비즈니스 리더들은 AI에서 가장 큰 위험이 너무 천천히 움직이는 것이라고 생각하지만, 너무 빨리 움직이는 것도 고유한 위험을 가져온다. 특히 기업들이 AI를 도입하려는 서두름 속에서 경쟁력을 만드는 요소들을 포기할 경우 더욱 그렇다. CFO로서 필자는 오늘 내리는 결정이 내일 어떤 경로로 이어질 수 있을지에 대해 많이 생각한다. 점점 더 중요해지는 질문은 AI 배포를 가속화하면서 동시에 적응 능력을 손상시키지 않으려면 어떻게 해야 하는가 하는 것이다. 주권(Sovereignty)이 이 기술 논의에서 더욱 중요한 주제로 부상하고 있다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/the-three-questions-every-leader-should-ask-before-making-a-major-ai-investment.html",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "VAST 데이터베이스가 CISO 팀의 대규모 로그 분석 문제를 어떻게 해결했는가",
+      "summary": "죄송하지만 제공하신 내용은 CSS 코드와 웹 레이아웃 스타일시트로만 구성되어 있으며, 실제 기사의 본문 내용이 포함되어 있지 않습니다. 제시된 텍스트는 반응형 그리드 시스템, 카드 레이아웃, 미디어 쿼리 등 웹사이트의 디자인 요소만 담고 있어 블로그 기사의 핵심 내용을 파악하기 어렵습니다. VAST 데이터베이스와 로그 분석에 관련된 실제 기사 본문을 제공해 주시면 정확하고 자세한 한국어 번역을 제공해드릴 수 있습니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/how-the-vast-database-helped-a-ciso-team-solve-log-analytics-at-scale",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "도펠(Doppel), 시리즈 D 펀딩라운드에서 1.25억 달러 조성하며 12.5억 달러 기업가치 달성",
+      "summary": "사이버보안 기업 도펠이 1.5억 달러 규모의 시리즈 D 펀딩라운드를 성공적으로 완료하여 기업가치를 12.5억 달러로 평가받았습니다. 이번 투자유치는 도펠의 인공지능 기반 보안 솔루션에 대한 시장의 높은 평가를 반영하고 있습니다. 도펠은 이 자금을 통해 기술 개발과 시장 확장을 가속화할 계획입니다. 최근 AI와 사이버보안 분야의 성장세를 감안할 때 도펠의 투자유치는 업계 내 주목할만한 사건입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "오라스케이프, B시리즈 펀딩으로 5,500만 달러 조달",
+      "summary": "사이버보안 기업 오라스케이프(Aurascape)가 B시리즈 펀딩 라운드에서 5,500만 달러를 성공적으로 조달했습니다. 이번 자금은 회사의 영업 조직 확대, 채널 파트너십 확장, 그리고 제품 개발에 투자될 예정입니다. 이러한 투자는 오라스케이프가 사이버보안 시장에서의 입지를 강화하고 글로벌 확장을 추진하려는 의도를 보여줍니다. 본 펀딩은 기업의 성장 전략과 시장 경쟁력 강화를 위한 중요한 이정표가 될 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "호주 울워스 마트 사이버공격으로 매장 품절 사태 및 온라인 쇼핑 중단",
+      "summary": "호주 최대 규모 식료품 체인인 울워스(Woolworths)가 사이버공격으로부터 1주일이 지난 후 매장 진열대가 비어있는 상황이 발생했습니다. 이번 공격으로 인해 온라인 쇼핑 서비스도 중단되었으며, 호주 소비자들이 심각한 불편을 겪고 있습니다. 울워스는 사이버 위협에 대응하기 위해 복구 작업을 진행 중이지만, 공급망 시스템의 광범위한 영향으로 인해 복구에 상당한 시간이 소요되고 있습니다. 이번 사건은 대규모 소매 체인의 중요한 인프라가 사이버공격에 얼마나 취약한지를 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "EU, 슈퍼마켓 냉장고 공격을 한 이란 해커들에 제재 부과",
+      "summary": "유럽연합(EU)이 슈퍼마켓의 냉장고를 대상으로 한 사이버 공격을 감행한 이란 해커들에 대해 제재를 발표했습니다. 이 공격은 주요 사회기반시설인 소매점의 냉장 시스템을 목표로 하여 식품 보관 및 유통에 심각한 피해를 입혔습니다. EU는 이러한 중요 인프라에 대한 사이버 위협에 강경한 태도를 취하며 이란 관련 해킹 그룹에 대한 경제 제재를 단행했습니다. 이번 사건은 국가 차원의 사이버 공격이 단순한 정보 탈취를 넘어 물리적 피해와 경제적 손실을 야기할 수 있음을 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "엔진 제조업체 공급망 공격으로 수백 개 조직 피해",
+      "summary": "독일 엔진 제조업체 Deutz가 공급망 공격의 대상이 되어 수백 개 조직에 영향을 미쳤습니다. 이번 공격은 말웨어를 통해 Deutz의 소프트웨어나 업데이트를 배포 경로로 악용한 것으로 보입니다. 공급망 공격은 대상 기업과 그 고객사들을 광범위하게 위협하는 고위험 사이버 보안 위협입니다. 이 사건은 엔터프라이즈 소프트웨어 및 부품 공급업체에 대한 보안 강화의 중요성을 다시 한번 부각시킵니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Chrome에서 악용된 취약점을 포함해 Apple이 347개 수정",
+      "summary": "Apple이 iOS, macOS 등의 운영체제에서 347개의 취약점을 수정했으며, 이 중에는 Chrome에서 실제로 악용되고 있는 취약점이 포함되어 있습니다. 이번 패치는 모바일과 데스크톱 플랫폼에 걸친 광범위한 보안 업데이트를 제공합니다. Apple 기기 사용자들은 즉시 최신 보안 패치를 설치하여 악용 중인 취약점으로부터 보호받을 것을 권장받습니다. 이는 사이버 보안 위협이 점점 더 증가하고 있으며, 정기적인 보안 업데이트의 중요성을 강조합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "웨비나 오늘 개최: AI 에이전트의 테스트 및 검증",
+      "summary": "SecurityWeek에서 AI 에이전트의 테스트 및 검증에 관한 웨비나를 개최합니다. 이 웨비나는 자율형 AI를 구축하거나 민감한 데이터를 처리할 벤더를 평가하는 조직을 대상으로 합니다. 신뢰할 수 있는 AI의 모습이 무엇인지에 대한 청사진을 제공하는 것이 목표입니다. 웨비나는 인공지능과 컴플라이언스 분야에 초점을 맞추고 있으며, 2026년 12월 15일에 진행됩니다. 이는 조직이 AI 시스템의 안정성과 보안성을 검증하는 방법을 이해하는 데 도움이 될 것입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미국 보안업체, 프레데터 스파이웨어 제작사에 제로데이 공급 혐의",
+      "summary": "미국의 한 보안업체가 프레데터(Predator) 스파이웨어 제작사인 인텔렉사(Intellexa)에 제로데이 취약점을 공급했다는 의혹이 제기되었습니다. 해당 보안업체는 안드로이드와 iOS 플랫폼의 제로데이 익스플로잇을 스파이웨어 개발자에게 제공한 혐의를 받고 있습니다. 프레데터는 정부 기관과 법 집행기관에 의해 사용되는 고도의 감시 도구로 알려져 있습니다. 이번 사건은 보안 업체가 악의적 목적으로 사용될 수 있는 취약점을 판매하는 것에 대한 우려를 다시 불러일으켰습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "아키라 랜섬웨어 무력화, 불릿프루프 호스팅 제공자 체포",
+      "summary": "법 집행 기관이 아키라 랜섬웨어 작동을 중단시키는 데 성공했습니다. 이 작전의 일환으로 해당 랜섬웨어를 지원하던 불릿프루프 호스팅 서비스 제공자가 체포되었습니다. 불릿프루프 호스팅은 불법적인 활동을 감시 및 단속으로부터 보호하기 위해 설계된 서비스로, 사이버범죄자들에게 광범위하게 악용되어 왔습니다. 이번 단속은 국제적 법 집행 협력의 결과로, 아키라 랜섬웨어 갱단의 인프라를 붕괴시키는 중요한 타격이 될 것으로 예상됩니다. 해당 사건은 사이버범죄와의 전쟁에서 법 집행 기관의 지속적인 노력을 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "해커 대화: 알론 노이 - 이스라엘을 위한 해커 세대 육성",
+      "summary": "SecurityWeek의 '해커 대화' 시리즈에서 Astelia의 알론 노이(Alon Noy)와의 인터뷰를 다루고 있습니다. 이 인터뷰는 이스라엘의 사이버보안 인재 양성 및 해커 커뮤니티 발전에 대한 주제를 중심으로 진행됩니다. 알론 노이는 차세대 해킹 전문가들을 육성하기 위한 노력과 전략에 대해 논의합니다. 이스라엘의 사이버보안 분야의 성장과 국가 차원의 해커 육성 정책이 주요 내용입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "데이터 과학은 도구가 아닌 질문에서 시작된다",
+      "summary": "Dell Technologies 파나마 사무소의 데이터 과학 분석가 레이너 아길라르는 AI 도구를 활용하여 데이터 탐색을 지원하고 반복적인 작업을 줄이며 코딩과 문서화 속도를 높입니다. 그러나 그의 견해에 따르면 AI는 비즈니스 우선순위, 조직 맥락, 이해관계자의 필요사항을 완전히 이해할 수 없기 때문에 인간의 판단이 필수적입니다. 데이터 전문가를 꿈꾸는 사람들을 위한 그의 가장 중요한 조언은 기술을 선택하기 전에 먼저 문제를 이해하는 것입니다. 질문으로 시작한 후 도구를 선택하는 것이 올바른 접근 방식입니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/why-data-science-starts-with-questions-not-tools",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "하나의 콘솔. 엔드포인트 완전 통합.",
+      "summary": "Dell Device Management Console은 IT팀이 PC와 디스플레이, 도킹 스테이션, 헤드셋 등의 클라이언트 주변기기를 하나의 클라우드 기반 콘솔에서 관리할 수 있게 해줍니다. 2026년 12월 14일부터 Dell Device Management Console은 기기, 정책, 소프트웨어, 업데이트 및 보고서를 하나의 통합 보기로 제공합니다. 단일 엔드포인트 보기는 플릿 인벤토리, 규정 준수 상태 및 보다 일관된 정책을 지원하며, IT팀이 Microsoft Intune과 함께 PC를 관리하면서 동시에 클라이언트 주변기기도 관리할 수 있습니다. 이를 통해 산재된 도구와 보기를 단일 콘솔로 통합하여 관리 감시를 단순화하고 행정 업무를 효율화할 수 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/one-console-your-endpoints-fully-unified-",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "와트가 임원진 의제가 될 때: AI 전력에 대해 임원진이 물어봐야 할 5가지 질문",
+      "summary": "수십 년간 IT 에너지 소비는 데이터센터, 시설 관리, 지속가능성 팀의 영역으로 남아있었지만, AI의 등장으로 이 상황이 급변하고 있습니다. 과거에는 필요한 컴퓨팅 용량을 요청하는 것으로 논의가 시작되었다면, 현재는 고객들이 먼저 접근 가능한 전력량을 파악한 후 역으로 구축할 수 있는 컴퓨팅 용량을 결정하는 추세입니다. 이러한 역전된 접근 방식은 AI 뒤에 숨은 전력이 임원진 차원의 중요한 이슈로 부상하고 있는 이유를 보여줍니다. 전력과 컴퓨팅 용량의 균형이 더 이상 기술 부서만의 문제가 아니라 기업의 성장 전략을 결정짓는 핵심 요소가 되었습니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/when-watts-become-a-boardroom-issue-five-questions-boards-should-ask-about-ai-power.html",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "댈러스 카우보이스, HPE Private Cloud AI로 토큰이코노믹스 게임 승리",
+      "summary": "AI 토큰 비용의 급증에 대한 산업 보고서로 우려하던 댈러스 카우보이스의 경영진이 CIO 매트 메식에게 AI 토큰 지출액을 묻자, '0'이라는 답변을 받았다. 이러한 결과는 우연이 아니었으며, 세계에서 가장 가치 있는 스포츠 프랜차이즈로 평가받는 카우보이스와 블루스타 오퍼레이션 서비스는 프리스코의 더 스타 본사와 80,000석 규모의 AT&T 스타디움 등 두 개의 주요 캠퍼스에서 운영되고 있다. HPE Private Cloud AI를 도입함으로써 카우보이스는 AI 인프라 비용을 효과적으로 관리하고 토큰이코노믹스 게임에서 성공적으로 대응하고 있다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/how-the-dallas-cowboys-are-winning-the-tokenomics-game-with-hpe-private-cloud-ai.html",
+      "date": "2026-12-14"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "미국 사회보장청, 사이버 공격으로 인해 주(State)와의 일부 컴퓨터 연결 차단",
@@ -13419,197 +13629,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/vmware-workstation-and-fusion-updates-patch-critical-vulnerability/",
       "date": "2026-09-04"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "구글, 2026년 6번째 크롬 제로데이 패치",
-      "summary": "구글이 Chrome 152 보안 업데이트를 통해 12개의 취약점을 해결했습니다. 이 중에서 V8 엔진의 타입 혼동 결함(CVE-2026-85046)이 높은 심각도로 분류되었습니다. 이번 패치는 2026년 동안 구글이 해결한 6번째 크롬 제로데이 취약점입니다. 사용자들은 브라우저를 최신 버전으로 업데이트하여 이러한 보안 위협으로부터 보호받을 것을 권장받고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/google-patches-6th-chrome-zero-day-of-2026/",
-      "date": "2026-09-04"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "엔비디아, AI 플랫폼 허깅페이스를 130억 달러에 인수",
-      "summary": "칩 제조업체 엔비디아가 AI 플랫폼 허깅페이스를 130억 달러에 인수하기로 합의했습니다. 이 인수는 엔비디아의 AI 생태계 확장 전략의 일환으로, 머신러닝 모델과 데이터셋을 공유하는 주요 플랫폼인 허깅페이스를 통합하려는 움직입니다. 허깅페이스는 개발자들 사이에서 인공지능 모델 개발과 배포에 필수적인 오픈소스 플랫폼으로 널리 사용되고 있습니다. 이 거래는 AI 산업의 주요 자산 통합으로, 엔비디아의 AI 플랫폼 통제력을 강화할 것으로 예상됩니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/nvidia-is-buying-ai-platform-hugging-face-for-13-billion/",
-      "date": "2026-09-04"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "당신의 비디오 아카이브가 어두운 것이 아닙니다. 단지 관리되지 않을 뿐입니다.",
-      "summary": "엔터프라이즈 비디오의 가치는 저장된 영상을 찾는 것이 아니라 지속적인 피드백을 통해 신뢰할 수 있는 다중 모달 통찰력을 의사결정으로 조율하는 데 있습니다. 비디오 데이터가 제대로 활용되지 않는 것은 기술의 부족이 아니라 관리와 오케스트레이션의 부족 때문입니다. 조직은 비디오 아카이브에서 실질적인 인사이트를 추출하기 위해 체계적인 접근 방식이 필요합니다. 다양한 데이터 소스를 통합하여 의사결정 과정을 지원하는 것이 핵심입니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/your-video-archive-is-not-dark-it-is-just-unattended/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "PDF를 편집하고 입력하는 방법: 실용적인 가이드",
-      "summary": "PDF 파일에 텍스트를 입력하고, 편집하며, 주석을 추가하고, 변환하고, 안전하게 서명하는 방법을 명확한 단계와 함께 배울 수 있습니다. 이 가이드는 PDF 문서 작업 시 필요한 기본적인 기술들을 포괄적으로 다루고 있습니다. PDF 편집 도구의 올바른 사용법을 이해하면 업무 효율성을 크게 향상시킬 수 있습니다. 또한 PDF의 보안성을 유지하면서 필요한 수정사항을 안전하게 처리하는 방법을 제시합니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/how-to-edit-and-type-on-a-pdf-a-practical-guide/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "HPE, 네트워킹 투자자 설명회 온라인 중계",
-      "summary": "HPE는 2026년 9월 30일 캘리포니아 선니베일에서 네트워킹 투자자 설명회를 개최한다. 네트워킹 사업 담당 전무이사인 라미 라힘이 HPE 네트워킹 사업에 대한 심층 발표를 진행하고, 추가 네트워킹 임원진들도 참석하여 라이브 패널 토론에 참여한다. 이번 행사에서는 HPE 네트워킹의 전략, 포트폴리오 차별성, 성장 기회를 중심으로 진행되며 실시간 질의응답 세션이 포함된다. 온라인 중계를 통해 참석할 수 있다.",
-      "category": "HPC·서버",
-      "source": "HPE",
-      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/09/hpe-to-webcast-networking-investor-day-event.html",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Kubernetes 원격 저장소에서 AI를 사용하는 경우",
-      "summary": "죄송하지만, 제공하신 콘텐츠에서 실제 기사의 본문을 찾을 수 없습니다. 제공된 텍스트는 Google Analytics 추적 코드와 쿠키 동의 관리 스크립트로만 구성되어 있으며, VAST Data 블로그 기사의 실제 내용이 포함되어 있지 않습니다. Kubernetes 원격 저장소에서 AI를 활용하는 것에 대한 구체적인 핵심 내용을 번역해드리려면, 기사의 본문 텍스트를 제공해주시기 바랍니다. 제목만으로는 'Kubernetes 환경에서 원격 저장소를 활용한 AI 구축'이라는 주제로 예상되지만, 정확한 번역을 위해서는 실제 기사 내용이 필요합니다.",
-      "category": "스토리지",
-      "source": "VAST Data",
-      "sourceUrl": "https://www.vastdata.com/blog/the-case-for-ai-on-kubernetes-remote-storage",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "맨체스터 공항 그룹, 몸값 거부 후 880만 명의 개인정보 유출",
-      "summary": "맨체스터 공항 그룹(Manchester Airports Group)이 사이버 공격으로 인해 880만 명의 개인정보가 유출되었습니다. 이 사건은 공격자들이 요구한 몸값을 거부한 후에 발생했으며, 공격자들이 보복으로 탈취한 데이터를 공개한 것으로 알려졌습니다. 유출된 정보에는 공항 이용객과 직원 등 광범위한 개인정보가 포함되어 있습니다. 이번 사건은 주요 기반시설 시설을 대상으로 한 랜섬웨어 공격의 심각성을 보여주는 사례입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/manchester-airports-group-data-on-8-8-million-people-leaked-after-ransom-refusal/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "캡슐 시큐리티, 악의적 AI 에이전트 차단을 위한 'AI 서킷 브레이커' 출시",
-      "summary": "캡슐 시큐리티(Capsule Security)가 악의적 또는 오작동하는 AI 에이전트를 차단하기 위한 'AI 서킷 브레이커' 기술을 출시했습니다. 이 솔루션은 대규모 언어 모델(LLM) 기반의 AI 에이전트가 비정상적으로 작동하거나 악의적인 행동을 할 때 이를 감지하고 즉시 차단하는 보안 메커니즘입니다. AI 기술의 확산에 따라 자동화된 AI 에이전트의 보안 위협이 증가하고 있는 상황에서, 이 기술은 기업의 시스템을 보호하는 중요한 방어 수단으로 평가받고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/capsule-security-launches-ai-circuit-breaker-to-stop-rogue-agents/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "HiddenLayer, AI 런타임 보안을 위해 1억 달러 투자 유치",
-      "summary": "AI 보안 기업 HiddenLayer가 시리즈 B 펀딩으로 1억 달러를 투자받았습니다. 이 자금은 기업 플랫폼의 런타임 보안 기능을 확대하는 데 사용될 예정입니다. HiddenLayer는 AI 모델과 시스템의 실행 단계에서의 보안 위협으로부터 보호하는 솔루션을 제공합니다. 이번 투자는 AI 보안의 중요성이 증대되는 가운데 이루어진 것으로, 기업들의 AI 시스템 보안에 대한 관심이 높아지고 있음을 보여줍니다. 이 자금 조달은 HiddenLayer의 기술 개발과 시장 확대를 가속화할 것으로 예상됩니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/hiddenlayer-raises-100-million-for-ai-runtime-security/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "AI 에이전트 방화벽 스타트업 AIR Security, 5천만 달러 펀딩으로 베일을 벗다",
-      "summary": "AI 에이전트 보안에 특화된 방화벽 솔루션을 개발하는 스타트업 AIR Security가 5천만 달러의 초기 펀딩을 확보하며 공식 출시를 알렸다. 이 회사는 AI 에이전트 기반 시스템의 고유한 보안 위협에 대응하기 위해 설계된 새로운 클래스의 방화벽 기술을 제공한다. AIR Security의 등장은 AI 기술이 확산되면서 기존 보안 솔루션의 한계를 보완하려는 산업의 노력을 보여준다. 이번 펀딩은 AI 보안 분야의 높은 투자 관심과 성장성을 반영하고 있다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/ai-agent-firewall-startup-air-security-emerges-from-stealth-with-50-million/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "1억 5,300만 건의 운전면허증 이미지가 다크웹에서 판매 중",
-      "summary": "FBI가 1억 5,300만 건에 달하는 운전면허증 이미지가 다크웹에서 판매되고 있다는 사건을 조사 중입니다. 이는 대규모 데이터 유출 사건으로, 개인의 신원 정보와 사진이 포함된 민감한 신원 증명 서류들이 범죄자들에게 판매되고 있음을 의미합니다. 이러한 운전면허증 이미지는 신원 도용, 사기 범죄, 불법 활동에 악용될 수 있어 심각한 보안 위협입니다. 현재 FBI는 데이터의 출처와 유출 경로를 파악하기 위해 적극적인 수사를 진행 중입니다. 광범위한 개인정보 노출로 인해 영향을 받은 사람들의 신원 도용 위험이 매우 높은 상태입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/153-million-driver-license-images-offered-on-dark-web/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "300만 개 이상의 워드프레스 사이트가 마이그레이션 플러그인 취약점의 영향을 받음",
-      "summary": "300만 개 이상의 워드프레스 사이트가 마이그레이션 플러그인의 보안 취약점(CVE-2026-19949)으로 인해 영향을 받고 있습니다. 이 취약점은 워드프레스 사이트를 다른 호스팅으로 옮기는 데 사용되는 플러그인에서 발견되었습니다. 공격자들이 이 취약점을 악용하여 광범위한 사이트에 접근할 수 있는 위험성이 있습니다. SecurityWeek의 보도에 따르면 이는 상당히 심각한 규모의 보안 위협입니다. 워드프레스 관리자들은 즉시 해당 플러그인을 업데이트하거나 제거하는 것이 권장됩니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/over-3-million-wordpress-sites-affected-by-migration-plugin-vulnerability/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "시스코, 패치되지 않은 보안 이메일 결함 경고, 중요 스위치 취약점 패치",
-      "summary": "시스코가 자사의 보안 이메일 제품에서 현재 패치되지 않은 보안 결함들에 대해 경고했습니다. 동시에 시스코는 네트워크 스위치의 중요 취약점들(CVE-2026-20354, CVE-2026-20355 포함)에 대한 보안 패치를 배포했습니다. 이번 취약점들은 네트워크 보안에 심각한 위협이 될 수 있어 사용자들의 즉각적인 주의가 필요합니다. 시스코는 이메일 보안 결함에 대해서는 추가 업데이트를 예정 중이며, 사용자들에게 조속한 패치 적용을 권장하고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/cisco-warns-of-unpatched-secure-email-flaws-patches-critical-switch-vulnerabilities/",
-      "date": "2026-09-03"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "복합적 이점을 반영한 기록적 성과",
-      "summary": "Dell Technologies는 단순한 성장을 넘어 수익성 있는 성장을 달성했습니다. 매출 증가보다 이익이 더욱 빠르게 증가하는 성과를 보였습니다. 이는 효율적인 비용 관리와 운영 최적화를 통해 달성된 결과입니다. 회사의 전략적 투자와 시장 선도 기술력이 수익성 개선에 기여했습니다. 이러한 기록적 성과는 지속적인 경쟁력 강화와 주주 가치 창출을 의미합니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/record-results-reflect-compounding-advantages/",
-      "date": "2026-09-02"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "전체 PC 플릿에 걸친 BIOS 구성의 확장",
-      "summary": "Dell Command Secure BIOS Configuration과 Microsoft Intune을 활용하여 클라우드에서 전체 Dell PC 플릿의 BIOS 설정을 보안할 수 있습니다. 이 솔루션은 조직 전체의 BIOS 구성을 중앙에서 관리하고 통제할 수 있는 효율적인 방법을 제공합니다. 클라우드 기반 접근 방식으로 원격지에 있는 장치들도 쉽게 관리할 수 있습니다. 이를 통해 보안 표준 준수를 유지하면서 IT 운영 비용을 절감할 수 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/bios-configuration-scaled-across-your-entire-fleet/",
-      "date": "2026-09-02"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "스타일, 배터리 수명, 가성비: 최고의 저가형 대학생 노트북의 조건",
-      "summary": "새로운 Dell 14S는 프리미엄 디자인과 종일 배터리 수명을 제공하여 대학생들의 요구를 충족시킵니다. 이 노트북은 네 가지 표현력 있는 색상 옵션으로 개인의 스타일을 반영할 수 있습니다. 합리적인 가격대에도 불구하고 고급스러운 디자인 품질을 갖추고 있어 가성비가 우수합니다. 종일 사용 가능한 배터리 수명으로 캠퍼스에서도 충전 걱정 없이 사용할 수 있습니다. 스타일, 실용성, 가격의 완벽한 균형을 원하는 학생들에게 이상적인 선택입니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/style-battery-life-and-value-what-makes-the-best-affordable-college-laptop/",
-      "date": "2026-09-02"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "SMB를 위한 백업은 단지 시작점일 뿐",
-      "summary": "SMB의 사이버 복원력은 백업을 넘어서 중요 업무를 더 빠르게 복구하고 비즈니스 연속성을 유지하는 데 초점을 맞춰야 합니다. 단순한 백업만으로는 사이버 공격이나 장애 상황에서 완벽한 보호를 보장할 수 없습니다. 포괄적인 사이버 복원력 전략은 데이터 보호뿐만 아니라 빠른 복구 시간과 비즈니스 운영의 연속성을 확보하는 것이 중요합니다. SMB들은 백업, 재해복구, 그리고 사이버 보안을 통합한 종합적인 솔루션을 고려해야 합니다. 이를 통해 예상치 못한 상황에서도 비즈니스 영향을 최소화하고 신속하게 정상 운영으로 복귀할 수 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/why-backup-is-just-the-starting-point-for-smbs/",
-      "date": "2026-09-02"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "HPE, 2026 회계연도 3분기 실적 발표",
-      "summary": "HPE는 2026년 7월 31일 마감 3분기 재무실적을 발표했다. CEO 안토니오 네리는 기업의 전략이 입증되고 있으며, 포트폴리오 전반에 걸친 고객 수요 급증으로 인해 사상 최고의 매출, 수주, 수익성을 달성했다고 밝혔다. HPE는 인공지능(AI)이 다년간의 성장 동력이 될 것으로 예상하고 있으며, 차별화된 포트폴리오가 이 기회를 대규모로 포착할 수 있게 위치시켜 준다고 설명했다. 회사의 뛰어난 매출 성과와 이익 확대는 지속적인 성장 모멘텀을 보여주고 있다.",
-      "category": "HPC·서버",
-      "source": "HPE",
-      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/09/hpe-reports-fiscal-2026-third-quarter-results.html",
-      "date": "2026-09-02"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "HPE와 오라클, 기가와트급 AI 인프라 가속화를 위한 네트워킹 협력 심화",
-      "summary": "HPE는 오라클의 글로벌 AI 인프라 확장을 지원하기 위해 오라클의 AI 데이터센터에 HPE 주니퍼 네트워킹을 배포하는 협력을 확대했다. 이번 확대된 협력은 오라클과 주니퍼 네트웍스 간 10년 이상의 엔지니어링 작업을 기반으로 하며, 네트워킹 지원 서비스와 금융 지원 기능을 포함한다. HPE 주니퍼 네트워킹의 라우팅 및 스위칭 플랫폼은 오라클 클라우드 인프라(OCI)의 데이터센터 및 에지 네트워크의 핵심 요소를 지원하며, 대규모 확장성과 성능, 가용성을 제공한다.",
-      "category": "HPC·서버",
-      "source": "HPE",
-      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/09/hpe-and-oracle-deepen-networking-collaboration-to-accelerate-gigawatt-scale-ai-infrastructure.html",
-      "date": "2026-09-02"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "토트넘 핫스퍼와 HPE, 디지털 팬 경험 및 스타디움 운영 혁신",
-      "summary": "HPE와 토트넘 핫스퍼 풋볼 클럽은 오랜 파트너십을 확대하기로 발표했습니다. HPE는 공식 하이브리드 클라우드 및 IT 엔터프라이즈 네트워킹 파트너로서 스퍼스 스타디움의 기술 환경을 현대화할 예정입니다. 이번 변화는 티켓 없이 입장하기, 비접촉 결제, 모바일 애플리케이션, 디지털 길 안내, 고밀도 연결성 등을 포함하여 팬의 전체 여정에 걸친 모든 디지털 상호작용을 지원할 것입니다. 이를 통해 클럽은 신규 서비스와 팬 경험을 빠르게 도입할 수 있게 됩니다.",
-      "category": "HPC·서버",
-      "source": "HPE",
-      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/09/tottenham-hotspur-and-hpe-transform-digital-fan-experience-and-stadium-operations.html",
-      "date": "2026-09-02"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "실패는 하나의 발견 - 컴퓨팅 산업의 가장 큰 도박 뒤의 어려운 교훈들",
-      "summary": "본 기사는 기술 산업에서 큰 기대를 모았던 프로젝트들이 실패한 사례들을 분석하고, 그로부터 얻을 수 있는 교훈을 제시합니다. 컴퓨팅 분야의 역사 속에서 많은 기업과 개발자들이 혁신적인 기술이나 솔루션에 막대한 투자와 노력을 기울였지만, 시장의 현실과 기술적 한계로 인해 실패한 경험들이 있습니다. 이러한 실패들은 단순한 좌절이 아니라 업계 전체가 배워야 할 중요한 발견이자 지표입니다. VAST Data는 이러한 사례들을 통해 기술 도입 시 현실적인 평가, 시장 수요의 정확한 파악, 그리고 장기적인 관점에서의 계획 수립의 중요성을 강조합니다. 성공적인 혁신을 위해서는 과거의 실패로부터 교훈을 얻고, 더욱 신중하고 데이터 기반의 의사결정 과정이 필요하다는 점을 제시합니다.",
-      "category": "스토리지",
-      "source": "VAST Data",
-      "sourceUrl": "https://www.vastdata.com/blog/failure-is-a-finding-the-hard-lessons-behind-computings-biggest-bets",
-      "date": "2026-09-02"
     }
   ],
-  "totalItems": 4607,
+  "totalItems": 4628,
   "hasArchive": true
 }
