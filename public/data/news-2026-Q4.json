@@ -3,6 +3,123 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "고객을 위해 AI의 첫 답변에 베팅하시겠습니까?",
+      "summary": "엔터프라이즈 AI 어시스턴트를 평가할 때는 속도 외에도 세 가지를 반드시 테스트해야 합니다: 올바른 정보를 찾는지 여부, 그 정보가 최신 정보인지 여부, 그리고 사용 권한이 있는지 여부입니다. 빠른 응답만으로는 실제 비즈니스 성과를 보장할 수 없으며, 잘못된 버전의 솔루션이나 오래된 정보를 제공하면 추가 비용과 고객 만족도 저하로 이어질 수 있습니다. Dell AI Data Platform은 하이브리드 검색, 데이터 준비 및 통제된 접근을 결합하여 에이전트가 관련성 있고 승인된 데이터를 사용할 수 있도록 지원합니다. 레이턴시 벤치마크만으로는 볼 수 없는 실제 성능을 평가하려면 정보의 정확성, 현재성, 그리고 사용 권한을 모두 검증해야 합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/would-you-bet-a-customer-on-ai-s-first-answer-",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Dell PowerStore 양자내성암호(PQC) 로드맵: 지금 데이터를 보호하고, 현장에서 업그레이드하세요",
+      "summary": "Dell PowerStore 플랫폼은 소프트웨어와 하드웨어 전반에 걸쳐 완전한 양자내성 보호를 제공하도록 설계되었습니다. 소프트웨어 보호는 PowerStoreOS 업데이트를 통해 제공되며, PowerStoreOS 5.1부터 사용 가능한 기능부터 시작합니다. 하드웨어 양자내성암호(PQC)는 2027년에 새로운 PQC 준비 모델과 기존 Gen 3 모델에 대한 모듈식 업그레이드를 통해 도입될 예정입니다. 오늘 구매한 스토리지는 양자내성 규정이 발효될 때까지도 계속 운영될 수 있습니다. Dell PowerStore의 로드맵은 지금 투자하고 스토리지 배열을 교체하지 않으면서도 PowerStoreOS 업데이트와 모듈식의 무중단 하드웨어 업그레이드를 통해 양자내성암호 준비 상태로 나아갈 수 있도록 설계되었습니다. Dell PowerStore는 2027년 말까지 완전한 PQC 준비 상태 달성을 목표로 하고 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/dell-powerstore-post-quantum-cryptography-roadmap-protect-data-now-upgrade-in-place",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "모든 Vault이 사이버 복구 Vault는 아닙니다",
+      "summary": "공격자들은 백업을 최우선 대상으로 삼고 있으며, AI는 그들의 활동을 더욱 빠르게 만들고 있습니다. 프로덕션 내부의 강화된 백업 스토리지는 완전히 격리된 사이버 복구 Vault와는 다릅니다. 진정한 Vault는 프로덕션 자격 증명으로 접근할 수 없어야 하며, 독립적인 네트워크에 위치하고, 보존 기간을 단축할 수 없으며, 복구 전에 보안을 확인해야 합니다. CISA는 오프라인 백업을 권장합니다. PowerProtect Data Domain과 PowerProtect Cyber Recovery는 오랫동안 이러한 기능들을 제공해왔습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/not-every-vault-is-a-cyber-recovery-vault",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "당신의 CISO를 AI 성장의 파트너로 만드세요",
+      "summary": "AI를 성공적으로 확대하는 조직들은 최고정보책임자(CIO), 최고AI책임자(CAIO), 최고정보보안책임자(CISO)가 공동으로 추진하며, 보안을 처음부터 도입하여 AI 아키텍처 설계에 참여시킵니다. AI에서 ID, 데이터 경계, 런타임, 복구에 관한 보안 결정들이 아키텍처 자체를 형성하므로, 배포 후 이를 변경하면 보통 재설계가 필요하거나 계획되지 않은 위험을 감수해야 합니다. AI 보안의 약 75%는 조직이 이미 운영 중인 기존 통제를 확장하는 것이므로, 초기 CISO 협력은 팀이 기존 도구에서 더 많은 가치를 얻고 새로운 투자를 AI 특화 격차에 집중하도록 도와줍니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/make-your-ciso-your-ai-growth-partner",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Dell Pro Rugged 견고성 설명",
+      "summary": "Dell Pro Rugged 시스템은 IP 등급 보호, 낙하 저항성 및 MIL-STD-810H 테스트를 통해 현장 작업용으로 설계되었습니다. 포트폴리오에는 준견고형 노트북과 완전견고형 태블릿 및 노트북이 포함되어 있으며, 더 극한의 조건을 위한 제품도 있습니다. 구매자는 자신의 실제 업무 환경에 맞게 보호 수준, 인증 및 서비스성 필요성을 고려하여 선택해야 합니다. Dell의 견고형 포트폴리오는 공공 안전, 유틸리티, 운송, 제조, 국방 및 산업 작업에 이르기까지 다양한 현장 환경에서 조직의 생산성을 유지하는 데 도움이 되도록 설계되었습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/dell-pro-rugged-durability-explained",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "I-NET Corp., HPE Morpheus 소프트웨어 도입으로 차세대 클라우드 서비스 및 가상화 플랫폼 구축",
+      "summary": "일본의 ICT 서비스 및 클라우드 제공업체인 I-NET Corp.가 HPE Morpheus 소프트웨어를 도입하여 새로운 EASY Cloud® 3.0 관리형 클라우드 서비스 플랫폼을 구축했다. 프로젝트 시작 약 3개월 후에 성공적으로 출시된 이 플랫폼으로 I-NET Corp.는 기존 환경에서 수천 개의 가상 머신(VM)을 새로운 플랫폼으로 이전하고 있다. I-NET Corp.는 대규모 데이터센터를 운영하며 시스템 설계, 개발, 운영부터 비즈니스 프로세스 아웃소싱까지 엔드투엔드 ICT 서비스를 제공하는 기업이다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/i-net-corp-adopts-hpe-morpheus-software-to-build-next-generation-cloud-services-and-virtualization-platform.html",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 규모에서의 벡터 데이터베이스 확장",
+      "summary": "본 기사는 AI 규모에서 벡터 데이터베이스의 확장성 문제를 다룹니다. 기존의 샤딩된 벡터 데이터베이스들이 AI 규모에서 한계에 도달하고 있는 상황을 설명합니다. VAST 데이터는 계층적 검색과 통합 거버넌스를 활용한 DASE 아키텍처를 제시하여 이러한 문제를 해결하는 방안을 제안합니다. 이 아키텍처는 대규모 AI 시스템에서 발생하는 아키텍처 문제들을 효과적으로 극복할 수 있도록 설계되었습니다. 기사는 벡터 데이터베이스의 성능 최적화와 확장성 개선에 초점을 맞추고 있습니다. Nicole Hemsoth Prickett과 Vaughn Stewart에 의해 작성된 본 콘텐츠는 AI 인프라 구축에 관심 있는 기술 리더들을 위한 중요한 통찰을 제공합니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/scaling-vector-databases-ai",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "최근 패치된 FortiWeb 취약점이 공격 대상이 되고 있음",
+      "summary": "Fortinet의 웹 애플리케이션 방화벽 제품인 FortiWeb의 최근 패치된 취약점이 활발한 공격을 받고 있습니다. 이 취약점은 패치가 공개된 직후 위협 행위자들의 관심을 받아 실제 공격에 악용되고 있는 것으로 보고되었습니다. 조직들은 FortiWeb 시스템을 운영 중인 경우 긴급히 최신 패치를 적용할 필요가 있습니다. 이러한 공격 추세는 패치 공개 후 빠르게 발생하는 '0-day 후속 공격'의 위험성을 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "오라클, 2026년 12월 CSPU로 797개 취약점 패치",
+      "summary": "오라클이 2026년 12월 보안 패치로 총 797개의 취약점을 해결했습니다. 이번 패치는 오라클의 정기적인 중요 보안 업데이트 프로그램(CSPU)의 일환으로 배포되었습니다. 해당 취약점들은 오라클의 다양한 제품과 서비스에 존재하고 있었으며, 보안 위협으로부터의 보호를 위해 사용자들의 즉시 적용이 권장됩니다. 조직들은 이번 패치를 통해 시스템의 보안 태세를 강화할 수 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "사이버라(Cyera), 10억 달러 펀딩으로 기업가치 200억 달러 달성",
+      "summary": "데이터 보안 회사인 사이버라가 10억 달러 규모의 펀딩 라운드를 완료하여 기업가치가 200억 달러에 도달했습니다. 이번 펀딩은 클라우드 환경에서의 데이터 보안 위협이 증가하면서 관련 솔루션에 대한 수요가 높아지고 있음을 반영하고 있습니다. 사이버라는 AI 기반의 데이터 보안 플랫폼을 제공하여 기업들의 민감한 데이터를 보호하는 데 중점을 두고 있습니다. 이 거대한 펀딩은 글로벌 사이버보안 시장에서 데이터 보호 솔루션의 중요성이 얼마나 커지고 있는지를 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "트렌드 마이크로, NemesIIS 취약점을 통해 해킹당함",
+      "summary": "보안 업체 트렌드 마이크로가 NemesIIS 취약점을 악용한 해킹 공격의 대상이 되었습니다. 이 취약점은 서버 보안에 심각한 위협을 초래할 수 있는 것으로 알려져 있습니다. 공격자들이 이를 통해 트렌드 마이크로의 시스템에 접근했으며, 세부 피해 규모와 영향 범위는 현재 조사 중입니다. 이번 사건은 대규모 보안 업체도 새로운 취약점에 취약할 수 있음을 시사합니다. 트렌드 마이크로는 사건에 대응하고 패치를 배포할 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미국 보험사들 사이버공격 피해 잇따라 - MetLife, Athene, Allstate 피해 공개",
+      "summary": "MetLife, Athene, Allstate 등 주요 미국 보험사들이 최근 사이버공격 피해를 잇따라 공개하고 있습니다. 이번 공격은 미국 보험 산업을 겨냥한 광범위한 사이버공격 파동의 일부로 보여집니다. 피해를 입은 보험사들은 고객 정보 유출과 시스템 장애 등의 피해를 보고 있으며, 사건 대응 및 조사를 진행 중입니다. 이 사건은 금융 및 보험 부문이 주요 사이버 위협 대상이 되고 있음을 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "최고 심각도 SAP NetWeaver 취약점이 공격에 악용 중",
+      "summary": "SAP NetWeaver에서 최고 심각도 수준의 취약점이 발견되어 실제 공격에 악용되고 있습니다. 이 취약점은 공격자들이 시스템에 무단으로 접근하고 중요한 데이터를 탈취할 수 있게 합니다. SAP NetWeaver는 많은 기업들이 핵심 비즈니스 운영에 사용하는 중요한 엔터프라이즈 플랫폼입니다. 보안 전문가들은 영향받는 조직들에게 즉시 패치를 적용할 것을 권고하고 있습니다. 이 취약점의 적극적인 악용으로 인해 금융, 제조, 공공 부문 등 다양한 산업의 조직들이 위험에 처해 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "미주리주와 버지니아주 지사, 실업급여 시스템 사이버공격에 대한 대응 조치 발표",
       "summary": "미주리주와 버지니아주의 지사들이 각각의 실업급여 시스템을 대상으로 한 사이버공격에 대응하기 위한 조치를 발표했습니다. 이번 공격으로 인해 주(State) 정부의 중요 행정 시스템이 침해받았으며, 실업 수당을 신청하고 관리하는 주민들의 개인정보가 위험에 노출되었을 가능성이 있습니다. 양 주 지사는 사이버보안 체계 강화 및 피해 주민 보호를 위한 즉시 조치를 취하고 있습니다. 이번 사건은 미국 주(State) 정부 기관을 겨냥한 사이버공격 위협이 증가하고 있음을 보여주는 사례입니다.",
       "category": "보안",
@@ -6807,9 +6924,9 @@
     }
   ],
   "sources": {
-    "SecurityWeek": 495,
-    "Dell": 180,
-    "HPE": 43,
-    "VAST Data": 38
+    "Dell": 185,
+    "HPE": 44,
+    "VAST Data": 39,
+    "SecurityWeek": 501
   }
 }
