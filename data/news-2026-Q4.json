@@ -3,6 +3,168 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "귀사의 서버는 양자 이후 암호화(PQC)를 위해 준비되어 있습니까?",
+      "summary": "IT 및 보안 리더는 양자 이후 암호화(PQC)를 단계적 전환으로 준비할 수 있습니다. 먼저 현재 운영 중인 서버의 위험도를 파악한 후, 가능한 경우 기존 시스템을 업그레이드하거나 PQC 준비가 완료된 새로운 서버를 선택하는 것으로 시작됩니다. Dell PowerEdge는 고전 암호화 알고리즘과 PQC 알고리즘이 함께 실행되는 단계적 PQC 전환을 지원하며, 현재 17세대 및 18세대 PowerEdge 서버의 BIOS 및 iDRAC 이미지는 이중 서명되어 있습니다. PQC 서버 프로젝트는 발견, 우선순위 지정, 하드웨어 새로고침, 펌웨어 및 소프트웨어 업데이트, 에코시스템 정렬의 5단계를 따릅니다. Dell은 각 단계에서 PQC 준비 완료 제품 및 서비스로 귀사의 전환 여정을 지원할 준비가 되어 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/are-your-servers-ready-for-post-quantum-cryptography-",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Dell의 파일 및 객체 스토리지를 위한 양자 내성 암호화 지원 방법",
+      "summary": "양자 컴퓨팅은 키 교환 및 디지털 서명에 사용되는 공개키 암호화를 위협할 수 있으므로, 수년 동안 데이터 기밀성을 유지해야 하는 모든 조직에 양자 내성 암호화(PQC)가 중요합니다. 현재 Dell PowerScale은 데이터 복제 및 클라우드 계층화를 포함한 선택된 연결에서 하이브리드 양자 내성 키 교환(ML-KEM)을 제공하고 있으며, Dell ObjectScale은 TLS 1.3을 지원합니다. 2027년 Q1을 목표로 하는 OneFS 9.17에서는 하이브리드 PQC를 기본값으로 설정하고 NSA의 CNSA 2.0 표준에 따른 순수 ML-KEM-1024 키 교환 및 ML-DSA-87 인증서를 추가할 계획입니다. 향후에는 외부 키 관리자와의 PQC 통합, OneFS 소프트웨어 업데이트의 PQC 서명 및 PQC 하드웨어 기반 구축이 예정되어 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/how-dell-supports-post-quantum-cryptography-for-file-object-storage",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "에이전틱 AI를 위한 통합 플랫폼",
+      "summary": "AI 에이전트는 단순히 질문에 답하는 것을 넘어 다단계 작업을 실행하고 도구를 사용하며 실제 비즈니스 시스템에 접근합니다. 각 에이전트가 자체적으로 연결을 구성할 때 중복된 작업, 흩어진 인증 정보, 그리고 에이전트 활동을 추적할 단일 지점의 부재로 이어집니다. Dell AI 데이터 플랫폼의 에이전틱 데이터 게이트웨이는 모든 에이전트에게 승인된 모델, 데이터 및 도구에 대한 하나의 통제된 진입점을 제공합니다. 엔터프라이즈 에이전트는 이를 지원하기 위해 구축된 인프라보다 빠르게 증가하고 있습니다. 기존 애플리케이션과 달리 에이전트는 단순한 거래가 아닌 작업을 수행하며, 여러 소스에서 정보를 수집하고 도구를 호출하고 다른 에이전트에 작업을 위임할 수 있습니다. 수백 개 또는 수천 개의 에이전트가 회사 전체에서 동시에 실행될 때, 핵심 질문은 모든 에이전트가 무엇에 접근할 수 있는지, 그리고 무엇을 하고 있는지 누가 추적하는지에 대한 것입니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/a-unified-plane-for-agentic-ai",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "양자 컴퓨팅 시대를 대비한 백업 보안 전략",
+      "summary": "백업 및 복제 데이터는 완전한 복사본을 보유하고, 여러 경로로 전송되며, 수년간 저장되기 때문에 양자 내성 암호화(PQC) 계획의 실질적인 출발점입니다. Dell의 PowerProtect 솔루션들은 현재 AES-256으로 저장된 백업 데이터를 암호화하고 있으며, 2027년까지 데이터 이동, 키 관리, 소프트웨어 신뢰도를 위한 완전한 PQC 대응을 목표로 하고 있습니다. '지금 수집, 나중에 복호화'라는 위협으로부터 보호하기 위해 백업은 완전한 데이터 복사본을 포함하므로 양자 컴퓨터 공격의 주요 표적이 될 수 있습니다. Dell은 소프트웨어, 펌웨어, 차세대 하드웨어를 통해 인프라 전반에 걸쳐 PQC를 발전시키고 있으며, 암호화 유연성을 통해 단계적이고 점진적인 전환을 지원합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/why-post-quantum-protection-should-start-with-your-backups",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "양자 암호화: 데이터 센터를 양자 위협으로부터 보호하는 방법",
+      "summary": "양자 컴퓨터는 모든 암호화를 파괴하지는 않지만, 데이터 센터가 키 교환 및 업데이트 검증에 사용하는 공개키 암호화를 위협합니다. 양자 후 암호화(PQC)는 미국 국립표준기술연구소(NIST)의 새로운 표준으로 이를 대체합니다. 양자 컴퓨팅은 키 교환 및 디지털 서명을 담당하는 공개키 암호화를 위협하지만, 휴지 상태의 데이터를 보호하는 대칭 암호화는 위협하지 않습니다. NIST는 양자 후 암호화 표준을 발표했으며, 미국 및 해외 정부 기관들이 더 빠른 전환을 촉구하고 있습니다. PQC로의 전환은 실리콘부터 소프트웨어까지 포괄적이므로, 하드웨어, 펌웨어, 소프트웨어 및 서버, 스토리지, 데이터 보호 전반에 걸쳐 조율되어야 합니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/post-quantum-cryptography-how-to-protect-your-data-center-from-quantum-threats",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "만약 AI가 데이터를 활용한다면?",
+      "summary": "AI 에이전트는 주문 시스템, 창고 데이터베이스, 서명된 계약서에 이미 접근할 수 있다면 누락된 배송이 어떤 주문에 영향을 미치는지 같은 긴급 운영 질문에 팀이 빠르게 답할 수 있도록 도와줄 수 있습니다. 엔터프라이즈 데이터를 AI에 활용 가능하게 만드는 것이 항상 대규모 마이그레이션으로 시작되지는 않습니다. AI는 레코드가 이미 존재하는 지원되는 주문 및 인벤토리 시스템을 쿼리할 수 있지만, 스캔된 계약서는 여전히 텍스트 추출 및 인덱싱이 필요할 수 있습니다. 엔터프라이즈 파일 및 객체 스토리지를 평가하는 조직은 깨끗한 데모 데이터셋 대신 하나의 실제 비즈니스 문제로 공급업체를 테스트할 수 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/what-if-ai-came-to-the-data-",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI가 먼저 취약점을 발견할 때",
+      "summary": "공격자들은 이제 최첨단 AI 모델과 에이전틱 프레임워크를 결합하여 머신 속도로 취약한 시스템을 발견하고 악용하고 있으며, 사건 대응 역량이 병목이 되고 있습니다. 이는 사건 발생 시 사건 대응 파트너를 찾기 어렵게 만들므로 미리 계획을 수립하고 유지 계약을 체결하는 것이 필수입니다. 이러한 격차를 해소하기 위해 세 가지 목표가 필요합니다: 사이버 위생 관리를 강화하고 AI 시대에 맞게 취약점 관리를 재고하며, 탐지 및 대응을 자동화하고, 필요하기 전에 사건 복구 유지 계약을 체결하는 것입니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/when-ai-finds-the-exploit-first",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "브라질의 AI 미래는 모두 사람에 관한 것",
+      "summary": "브라질 workforce를 AI 기반 경제에 대비시키기 위해서는 기술 skills만으로는 충분하지 않으며, 비판적 사고, 창의성, 그리고 학제 간 협업이 필수적입니다. 가장 효과적인 스킬링 프로그램은 견고한 이론적 기초와 실제 프로젝트에 대한 실무 경험을 결합하여 신입 전문가들의 기술적 성숙도를 가속화합니다. 디지털 포용성과 성별 다양성은 AI workforce 개발의 전제 조건입니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/brazil-s-ai-future-is-all-about-people",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "노트북을 교체하기 전에 얼마나 오래 사용할 수 있을까",
+      "summary": "노트북의 수명은 나이보다는 성능, 배터리 건강도, 소프트웨어 호환성, 수리 비용 등의 요소에 따라 결정됩니다. 많은 노트북이 일상적인 사용으로 약 3~5년 동안 실용적으로 사용 가능하지만, 교체 시기는 현재 일상 업무를 얼마나 잘 지원하는지에 따라 달라집니다. 느린 성능, 빈번한 충돌, 빠른 배터리 소모, 하드웨어 고장 등은 노트북이 수명의 끝에 가까워졌다는 일반적인 신호입니다. RAM이나 저장소 업그레이드, 소프트웨어 업데이트 유지, 배터리 건강 관리 등을 통해 노트북의 수명을 연장할 수 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/how-long-should-a-laptop-last-before-replacing-it",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "기능 목록이 운영 위험을 예측하지 못합니다. 아키텍처가 예측합니다.",
+      "summary": "Prowess Consulting의 연구 결과에 따르면 AI 데이터 플랫폼의 실제 비용은 기능 목록이 아닌 운영 위험에 의해 결정됩니다. 데이터가 사용되기 전에 어디로 이동해야 하는지가 하드웨어 사이클마다 변하는 헤드라인 벤치마크보다 더 오래 지속되는 평가 기준입니다. 제품 문서의 5가지 조달 질문에 답하면 IT 팀이 피칭 자료에 제시된 아키텍처와 실제 구매하는 아키텍처를 구분할 수 있습니다. 네 가지 AI 데이터 플랫폼 모두 벤더의 언어는 유사하지만(개방형, 통합형, 비집중형, 종속성 없음), 실제 아키텍처는 크게 다릅니다. 핵심 발견은 아키텍처 평가 방식을 바꿔야 한다는 것입니다: 아키텍처 주장과 실제 제품에서 사용 가능한 기능 간에 큰 차이가 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/feature-lists-don-t-predict-operational-risk-architectures-do-",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HPE, 미국 풀스택 AI 컨소시엄 3개 주도",
+      "summary": "미국 상무부가 안전한 풀스택 AI 기술을 세계적으로 제공하기 위한 American SI Exports Program의 첫 번째 컨소시엄 멤버를 발표했으며, HPE가 3개 컨소시엄의 앵커 멤버 및 주도자로 선정되었습니다. 이 지정은 HPE에 대한 평가보다는 다음 단계의 AI는 보안을 유지하면서 대규모로 배포하고 진정한 파트너십을 구축할 수 있는 기업들이 주도할 것임을 시사합니다. 미국은 세계에서 가장 첨단 AI 기술 개발을 주도할 뿐만 아니라 그러한 기술을 전 세계적으로 배포할 수 있는 기회를 갖고 있습니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/hpe-to-lead-three-american-full-stack-ai-consortia.html",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "PHP 보안 업데이트, 심각한 코드 실행 취약점 해결",
+      "summary": "PHP의 최신 보안 업데이트가 릴리스되어 심각한 코드 실행 취약점들을 해결했습니다. 이 취약점들은 공격자가 악의적인 코드를 원격으로 실행할 수 있게 하는 위험한 결함이었습니다. PHP 사용자들은 가능한 한 빨리 최신 보안 패치를 적용하여 시스템을 보호해야 합니다. 웹 애플리케이션 개발자들은 특히 주의깊게 이번 업데이트를 검토하고 배포할 필요가 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Redis 개발 시스템 해킹, 고객 데이터 유출",
+      "summary": "Redis의 개발 시스템이 해킹당하여 고객 데이터가 노출되었습니다. 공격자가 개발 환경에 접근하여 민감한 정보를 탈취한 것으로 파악됩니다. 이번 사건은 조직의 개발 인프라 보안이 얼마나 중요한지를 보여주는 사례입니다. Redis는 영향받은 고객들에게 즉시 통보하고 대응 조치를 진행 중입니다. 보안 전문가들은 개발 시스템에 대한 접근 제어 강화를 권고하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미국 사법부, NemesIIS 취약점을 통해 해킹당한 것으로 보도",
+      "summary": "미국 사법부가 NemesIIS 취약점을 악용한 해킹 공격의 대상이 되었다고 보도되었습니다. 이 취약점은 광범위하게 악용될 수 있는 심각한 보안 결함으로 알려져 있습니다. 해당 사건은 정부 기관의 주요 정보통신 인프라 보안에 대한 우려를 야기하고 있습니다. NemesIIS 취약점을 통한 공격은 국가 차원의 보안 위협으로 평가되고 있으며, 관련 기관들의 긴급 대응이 진행되고 있는 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "마이크로소프트, IIS2Bleed 취약점의 실제 악용 사례 확인",
+      "summary": "마이크로소프트가 IIS2Bleed 취약점이 실제 환경에서 악용되고 있음을 확인했습니다. 이 취약점은 인터넷 정보 서비스(IIS) 웹 서버에 영향을 미치며, 공격자들이 이를 통해 민감한 정보에 접근할 수 있습니다. 마이크로소프트는 해당 취약점에 대한 패치 및 완화 방안을 제시하고 있습니다. 영향을 받는 조직들은 즉시 보안 업데이트를 적용할 것을 권장받고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Abbott 데이터 유출 사건, 1,450만 명에게 영향을 미친 것으로 보고됨",
+      "summary": "의료기기 제조업체 Abbott이 대규모 데이터 유출 사건에 노출되었으며, 약 1,450만 명의 개인 정보가 영향을 받은 것으로 알려졌습니다. 이 유출 사건은 환자 데이터와 기타 민감한 정보를 포함하고 있으며, 의료 보안에 대한 심각한 위협을 나타냅니다. Abbott은 사건에 대한 조사와 대응을 진행 중이며, 영향을 받은 개인들에게 알림을 발송할 예정입니다. 이번 사건은 의료 산업의 사이버보안 강화의 필요성을 다시 한번 부각시키고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "시스코 방화벽의 코드 실행 취약점, 실제 공격에 악용 중",
+      "summary": "시스코 방화벽 제품에서 발견된 코드 실행 취약점이 실제 공격에 악용되고 있습니다. 이 취약점을 통해 공격자들이 영향을 받는 시스템에서 임의의 코드를 실행할 수 있게 됩니다. 시스코는 해당 취약점에 대해 보안 패치를 발표하였으며, 사용자들은 긴급히 업데이트를 적용해야 합니다. 방화벽은 네트워크 보안의 첫 번째 방어선이므로, 이러한 취약점의 악용은 조직 전체의 보안에 심각한 위협이 될 수 있습니다. 보안 전문가들은 감염 여부를 확인하고 즉시 대응 조치를 취할 것을 권장하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Irregular Bags, 15억 달러 기업가치로 2억 달러 투자 유치",
+      "summary": "보안 관련 뉴스를 제공하는 Irregular Bags가 최근 2억 달러 규모의 투자를 유치하며 기업가치 15억 달러를 평가받았습니다. 이번 펀딩은 사이버보안 분야에서의 성장과 시장 확대를 반영하고 있습니다. 해당 기업은 글로벌 사이버보안 위협과 취약점 정보를 제공하는 주요 플레이어로 인정받고 있습니다. 이러한 투자는 사이버보안 정보 제공 서비스에 대한 수요 증가를 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "고객을 위해 AI의 첫 답변에 베팅하시겠습니까?",
       "summary": "엔터프라이즈 AI 어시스턴트를 평가할 때는 속도 외에도 세 가지를 반드시 테스트해야 합니다: 올바른 정보를 찾는지 여부, 그 정보가 최신 정보인지 여부, 그리고 사용 권한이 있는지 여부입니다. 빠른 응답만으로는 실제 비즈니스 성과를 보장할 수 없으며, 잘못된 버전의 솔루션이나 오래된 정보를 제공하면 추가 비용과 고객 만족도 저하로 이어질 수 있습니다. Dell AI Data Platform은 하이브리드 검색, 데이터 준비 및 통제된 접근을 결합하여 에이전트가 관련성 있고 승인된 데이터를 사용할 수 있도록 지원합니다. 레이턴시 벤치마크만으로는 볼 수 없는 실제 성능을 평가하려면 정보의 정확성, 현재성, 그리고 사용 권한을 모두 검증해야 합니다.",
       "category": "서버",
@@ -6924,9 +7086,9 @@
     }
   ],
   "sources": {
-    "Dell": 185,
-    "HPE": 44,
-    "VAST Data": 39,
-    "SecurityWeek": 501
+    "Dell": 195,
+    "HPE": 45,
+    "SecurityWeek": 508,
+    "VAST Data": 39
   }
 }
