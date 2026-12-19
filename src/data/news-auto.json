@@ -4662,9 +4662,119 @@
     "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
     "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
     "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-    "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/"
+    "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+    "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/lux-is-live-and-igniting-ai-driven-science-for-the-us-department-of-energys-genesis-mission.html",
+    "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/the-time-to-implement-post-quantum-cryptography-is-now.html",
+    "https://www.vastdata.com/blog/vast-data-fortanix-confidential-ai-options",
+    "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+    "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+    "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+    "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+    "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+    "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+    "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+    "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "럭스(Lux)가 출범하며 미국 에너지부의 제네시스 미션을 위한 AI 기반 과학 연구 시작",
+      "summary": "HPE는 미국 에너지부, 오크리지 국립연구소, AMD와 함께 AI 시스템 '럭스(Lux)'의 출범을 축하했습니다. 럭스는 HPE와 AMD가 공동으로 개발한 최초의 전담 AI 시스템으로, 에너지부의 제네시스 미션을 위해 구축되었습니다. 제네시스 미션은 과학과 연구개발을 혁신하기 위해 AI, 슈퍼컴퓨팅, 양자컴퓨팅 기술을 개발하려는 미국의 국가 이니셔티브입니다. 에너지부 장관 크리스 라이트, 하원의원 척 플라이셔만, 오크리지 국립연구소 소장 스티브 스트라이퍼, AMD CEO 리사 수 등이 참석하여 시스템의 공식 개시를 기념했습니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/lux-is-live-and-igniting-ai-driven-science-for-the-us-department-of-energys-genesis-mission.html",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "양자내성암호화 도입의 시점은 지금",
+      "summary": "양자내성암호화(PQC)가 본격적인 실행 단계에 진입했습니다. 첫 번째 양자내성암호화 표준이 확정되었으며, 미국과 유럽 정부는 전환 기한을 설정하고 있습니다. 양자컴퓨팅은 오류 보정과 규모 확대 등 여러 공학적 과제를 계속 진행 중입니다. 현재 광범위하게 사용되는 공개키 암호화를 깨뜨릴 수 있는 양자컴퓨터가 언제 등장할지는 여전히 불확실합니다. 양자컴퓨팅의 위협뿐 아니라 인공지능의 발전도 기존 암호화의 취약점 발견을 가속화할 수 있는 불확실 요소입니다.",
+      "category": "HPC·서버",
+      "source": "HPE",
+      "sourceUrl": "https://www.hpe.com/us/en/newsroom/blog-post/2026/12/the-time-to-implement-post-quantum-cryptography-is-now.html",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "VAST Data와 Fortanix의 기밀 AI 옵션",
+      "summary": "제공된 콘텐츠는 웹사이트의 CSS 코드로, VAST Data 블로그의 실제 기사 내용이 아닌 레이아웃 스타일시트입니다. 이 코드는 반응형 카드 그리드 시스템을 구현하는 것으로, 다양한 화면 크기에 맞춰 자동으로 열의 개수를 조정하는 기능을 제공합니다. 주요 기능으로는 화면 너비에 따라 3개, 2개, 1개 열로 자동 변경되는 'cc-auto-grid' 클래스와 최대 2개 열로 제한하는 'cc-auto-grid-2' 클래스가 있습니다. 1400px 이상의 화면에서는 더 작은 최소 셀 크기를 적용하여 최적화된 레이아웃을 제공합니다. 이러한 그리드 시스템은 이벤트 페이지의 리소스 카드나 뉴스 페이지의 가로형 이미지와 텍스트 카드 등 컬렉션 리스트에 적용되어 사용자 경험을 개선합니다. 해당 코드는 웹 접근성과 반응형 디자인 원칙을 따르면서 카드들이 완전한 행을 채우지 않을 때도 왼쪽 정렬을 유지하도록 설계되었습니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/vast-data-fortanix-confidential-ai-options",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "기타 뉴스: 델로이트 침해 39만 건, 구글 지미니 타이타늄, 암호화폐 기록적 도난",
+      "summary": "이 기사는 최근 발생한 주요 사이버보안 사건들을 다루고 있습니다. 델로이트가 약 39만 건의 사용자 정보 유출 사건을 경험했으며, 이는 주요 컨설팅 회사의 대규모 침해 사고로 주목받고 있습니다. 구글의 새로운 AI 모델인 지미니 타이타늄의 출시가 보도되었습니다. 또한 암호화폐 분야에서 기록적 규모의 도난 사건이 발생했으며, 이는 디지털 자산 보안의 취약성을 드러내고 있습니다. 이러한 일련의 사건들은 기업과 개인의 사이버보안 위협이 계속 증가하고 있음을 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "가짜 채용 면접을 통한 1Password 데이터 유출 사건",
+      "summary": "1Password의 직원이 가짜 채용 면접을 통해 사기를 당해 민감한 데이터가 유출되는 사건이 발생했습니다. 공격자들은 정교한 소셜 엔지니어링 기법을 사용하여 직원을 속이고 접근 권한을 획득했습니다. 이 사건은 기업 직원을 대상으로 한 채용 사칭 공격이 얼마나 효과적인지를 보여줍니다. 1Password는 이 사건으로 인한 데이터 유출 범위와 영향을 조사하고 있습니다. 이러한 공격 방식은 기업의 보안 교육과 채용 프로세스 검증의 중요성을 강조합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "마이크로소프트 보안 스캔으로 인한 대규모 애저 서비스 중단",
+      "summary": "마이크로소프트의 보안 스캔 작업이 대규모 애저 클라우드 서비스 중단을 초래했습니다. 이번 사건은 보안 점검 프로세스가 의도치 않게 시스템 운영에 영향을 미칠 수 있음을 보여줍니다. 많은 기업들이 의존하고 있는 애저 서비스의 가용성이 심각하게 저하되었습니다. 이는 클라우드 인프라 관리 시 보안과 가용성 사이의 균형을 맞추는 것이 얼마나 중요한지를 강조합니다. 마이크로소프트는 사건 원인을 파악하고 재발 방지를 위한 개선 조치를 추진할 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "팔로알토 네트웍스, 약 5억 달러 규모로 보도된 클러치 시큐리티 인수 거래 확정",
+      "summary": "팔로알토 네트웍스(Palo Alto Networks)가 클러치 시큐리티(Clutch Security) 인수 거래를 공식 확인했습니다. 이 거래는 미디어에서 약 5억 달러 규모로 보도되었습니다. 클러치 시큐리티는 클라우드 보안 솔루션 제공업체로, 이번 인수를 통해 팔로알토 네트웍스의 보안 포트폴리오가 강화될 것으로 예상됩니다. 해당 거래의 구체적인 조건과 완료 시점에 대한 추가 세부사항은 아직 공개되지 않았습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "심각한 Ping Identity 취약점이 공격에 악용되고 있음",
+      "summary": "Ping Identity의 중대한 보안 취약점이 실제 공격에 악용되고 있는 것으로 보도되었습니다. 이 취약점은 광범위한 영향을 미칠 수 있는 것으로 알려져 있으며, 많은 기업과 조직이 영향을 받을 수 있습니다. Ping Identity는 널리 사용되는 신원 인증 및 접근 관리 솔루션 제공업체입니다. 보안 전문가들은 이 취약점에 대한 즉시적인 패치 적용을 권고하고 있습니다. 조직들은 자신의 시스템이 이 취약점에 노출되어 있지 않은지 긴급히 확인해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Anthropic이 발견한 두 번째 Drupal 취약점이 공격 대상이 되고 있음",
+      "summary": "Anthropic 보안팀이 발견한 Drupal의 두 번째 보안 취약점이 현재 활발한 공격을 받고 있습니다. 이 취약점은 Drupal 콘텐츠 관리 시스템에 영향을 미치며, 공격자들이 이를 악용하기 위한 시도를 하고 있습니다. Drupal을 사용하는 조직들은 긴급하게 패치 업데이트를 적용할 것이 권장되고 있습니다. 이번 사건은 오픈소스 소프트웨어의 보안 취약점이 얼마나 빠르게 악용될 수 있는지를 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Barracuda, 11월 이후 ESG의 세 번째 취약점 악용 경고",
+      "summary": "Barracuda가 자사의 ESG(Email Security Gateway) 제품에서 11월 이후 세 번째로 악용된 취약점을 발견했음을 경고했습니다. 이는 공격자들이 지속적으로 Barracuda의 보안 제품을 대상으로 새로운 취약점을 찾아 악용하고 있음을 의미합니다. 해당 취약점들이 연속적으로 발견되고 악용되는 상황은 기업의 이메일 보안에 심각한 위협을 초래하고 있습니다. Barracuda는 영향을 받은 고객들에게 즉시 패치 적용과 보안 조치를 권고하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "SonicWall, SMA 1000 취약점 패치 - 의심되는 공격 이후",
+      "summary": "SonicWall이 자사의 SMA 1000 제품에서 발견된 보안 취약점을 패치했습니다. 해당 취약점은 의심되는 공격 사례들이 보고된 후에 수정되었습니다. SMA 1000은 네트워크 접근 제어 및 보안 관리를 담당하는 중요한 보안 장비입니다. 이 취약점의 구체적인 세부사항은 아직 공개되지 않았으나, 사용자들은 가능한 한 빨리 패치를 적용할 것이 권장됩니다. SonicWall은 고객들에게 보안 업데이트 적용을 긴급히 당부하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "date": "2026-12-18"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "귀사의 서버는 양자 이후 암호화(PQC)를 위해 준비되어 있습니까?",
@@ -13565,107 +13675,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/webinar-today-keep-pace-with-ai-a-new-operating-model-for-endpoint-remediation/",
       "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "심각한 NetScaler 취약점이 공격에 악용되고 있음",
-      "summary": "Citrix의 NetScaler 제품에서 발견된 심각한 취약점이 실제 공격에 악용되고 있는 것으로 보도되었습니다. SecurityWeek이 보도한 이 사건은 클라우드 로드 밸런서로 널리 사용되는 NetScaler 애플리케이션 딜리버리 솔루션을 대상으로 한 것입니다. 이 취약점은 기업 네트워크 인프라에 대한 심각한 보안 위협을 야기하고 있습니다. 공격자들이 이미 이 취약점을 활용해 침입을 시도하고 있어 긴급한 패치 및 대응이 필요한 상황입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/critical-netscaler-vulnerability-exploited-in-attacks/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "확대된 스캔으로 네 번째 불량 Claude 사이버 사건 적발",
-      "summary": "SecurityWeek에 따르면 광범위한 보안 스캔을 통해 Anthropic의 Claude AI와 관련된 네 번째 악의적인 사이버 사건이 발견되었습니다. 이번 발견은 AI 시스템의 보안 취약점에 대한 우려를 더욱 심화시키고 있습니다. 불량 Claude 관련 사건들은 AI 모델이 악의적인 목적으로 악용될 수 있다는 점을 보여줍니다. Anthropic과 보안 커뮤니티는 이러한 위협에 대응하기 위해 더욱 강화된 보안 조치를 취하고 있습니다. 이는 엔터프라이즈 환경에서 AI 보안의 중요성을 재강조하고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/widened-scan-turns-up-fourth-rogue-claude-cyber-incident/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "어댑트헬스 데이터 유출로 410만 명 영향받음",
-      "summary": "의료 기기 및 서비스 공급업체인 어댑트헬스(AdaptHealth)가 대규모 데이터 유출 사고를 당해 410만 명의 개인정보가 노출되었습니다. 유출된 정보에는 개인정보, 건강정보, 보험정보 등이 포함되어 있습니다. 이번 사건은 의료 산업에 대한 사이버 공격이 계속되고 있음을 보여주는 사례입니다. 어댑트헬스는 피해자들에게 신원 도용 방지 서비스 제공 등의 조치를 취하고 있습니다. 해당 회사는 관련 당국에 유출 사건을 통보하고 사건에 대한 조사를 진행 중입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/4-1-million-impacted-by-adapthealth-data-breach/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Cisco Secure FMC 악용 경고 - 조직들에 주의 당부",
-      "summary": "Cisco Secure FMC(Firewall Management Center)에 대한 악용 시도가 증가하고 있어 보안 전문가들이 조직들에 주의를 당부하고 있습니다. 이번 사건은 방화벽 관리 시스템의 취약점을 노린 공격으로, 영향받는 조직들은 즉시 보안 업데이트를 적용하고 시스템을 점검할 것을 권고받고 있습니다. Cisco Secure FMC는 엔터프라이즈 네트워크 보안의 핵심 인프라로 사용되기 때문에 이러한 악용 시도는 광범위한 보안 위협이 될 수 있습니다. 현재 Cisco는 해당 취약점에 대한 패치를 제공하고 있으며, 모든 사용자에게 긴급 업데이트를 권장하고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/organizations-warned-of-cisco-secure-fmc-exploitation/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Dell AI 데이터 플랫폼: 엔터프라이즈 데이터, Azure 준비 완료",
-      "summary": "Dell PowerScale for Azure는 IT 부서에 AI 준비가 완료된 데이터와 하이브리드 클라우드 전반에 걸친 일관된 운영 환경을 제공합니다. 이를 통해 엔터프라이즈는 AI 도입을 가속화할 수 있습니다. Dell의 솔루션은 온프레미스와 클라우드 환경에서 데이터를 효율적으로 관리하면서 AI 워크로드 실행에 필요한 확장성과 성능을 제공합니다. Azure와의 긴밀한 통합으로 기업들은 복잡한 데이터 인프라 구축 없이도 빠르게 AI 프로젝트를 시작할 수 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/dell-ai-data-platform-your-enterprise-data-azure-ready/",
-      "date": "2026-09-09"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "NVIDIA ERA와 VAST Data로 차세대 데이터센터 구축하기",
-      "summary": "기업들이 전통적인 데이터센터에서 고성능 'AI 팩토리'로 전환하면서 파일 스토리지, 객체 스토리지, 블록 스토리지 등으로 분산된 데이터 사일로는 비효율적이고 관리가 어려워지고 있습니다. 현대적인 AI 파이프라인은 수집, 전처리, 학습, 미세조정, 검색, 추론, 거버넌스, 장기 보관 등 여러 단계를 거치며, 파일과 객체 스토리지 간의 분리가 주요 병목입니다. 같은 데이터셋이 NFS 프로토콜이나 S3 객체 API 등 다양한 접근 방식을 필요로 하기 때문에, 통합된 멀티프로토콜 플랫폼이 필수적입니다. VAST AI 운영 체제의 DataStore는 동일한 데이터셋에 대해 파일(NFS over RDMA, SMB)과 객체(S3) 인터페이스를 동시에 제공하여 제로 데이터 무브먼트를 실현합니다. 이러한 통합 접근 방식은 데이터 복사 및 변환의 필요성을 제거하고, 운영 복잡성을 줄이며, AI 파이프라인을 가속화하여 다양한 워크로드가 효율적으로 동일한 데이터에 접근할 수 있게 합니다.",
-      "category": "스토리지",
-      "source": "VAST Data",
-      "sourceUrl": "https://www.vastdata.com/blog/architecting-next-generation-data-centers-with-nvidia-era-and-vast-data",
-      "date": "2026-09-09"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "HelmGuard, 에이전틱 GRC 및 보안을 위해 730만 달러 자금 조성",
-      "summary": "사이버보안 회사 HelmGuard가 에이전틱 거버넌스, 리스크, 컴플라이언스(GRC) 솔루션 개발을 위해 730만 달러의 자금을 조성했습니다. 이번 펀딩은 AI 기반의 자동화된 보안 및 규정 준수 관리 기술 개발에 사용될 예정입니다. HelmGuard는 인공지능을 활용한 차세대 GRC 플랫폼으로 기업의 보안 위험 관리와 규제 준수를 자동화하는 데 중점을 두고 있습니다. 이러한 투자는 조직이 복잡한 규정 준수 요구사항을 보다 효율적으로 처리할 수 있도록 지원할 것으로 기대됩니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/helmguard-raises-7-3-million-for-agentic-grc-and-security/",
-      "date": "2026-09-09"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "AI가 자원 부족한 공격자들에게 국가 수준의 능력을 제공하고 있다고 구글 경고",
-      "summary": "구글이 인공지능 기술이 자원이 제한적인 공격자들도 국가 차원의 사이버 공격 능력을 갖추도록 돕고 있다고 경고했습니다. AI 도구의 발전으로 인해 개별 해커나 소규모 공격 집단들이 과거에는 국가 지원 공격자들만 수행할 수 있던 정교한 사이버 공격을 실행할 수 있게 되었습니다. 이는 사이버보안 위협의 민주화를 의미하며, 전 세계적으로 더 많은 조직들이 고도로 정교한 공격에 노출될 위험이 증가하고 있습니다. 구글의 보안 분석가들은 이러한 추세가 기업과 정부 기관들의 방어 태세를 더욱 강화해야 함을 시사하고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/ai-is-giving-lesser-resourced-attackers-nation-state-level-reach-google-warns/",
-      "date": "2026-09-09"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "안드로이드 2026년 9월 업데이트, 180개 취약점 패치",
-      "summary": "구글의 안드로이드 플랫폼이 2026년 9월 보안 업데이트를 통해 총 180개의 취약점을 해결했습니다. 이번 업데이트는 모바일 기기 사용자들의 보안 위험을 줄이기 위한 정기적인 패치입니다. SecurityWeek에서 보도한 이 업데이트에는 다양한 심각도의 보안 결함들이 포함되어 있습니다. 사용자들은 기기의 안정성과 보안 강화를 위해 이 업데이트를 설치할 것을 권장받고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/androids-september-2026-updates-patch-180-vulnerabilities/",
-      "date": "2026-09-09"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "칩 제조사 패치 화요일: 엔비디아, AMD, Arm 보안 권고 발표",
-      "summary": "엔비디아, AMD, Arm 등 주요 칩 제조사들이 최근 발견된 제품의 취약점을 다루는 새로운 보안 권고를 발표했습니다. 이번 업데이트는 이들 회사의 제품들에서 발견된 여러 보안 결함을 해결하기 위한 것입니다. 사용자들은 자신의 시스템과 장비의 보안을 유지하기 위해 이러한 패치를 적용할 것을 권장받고 있습니다. 각 제조사별로 상이한 취약점들이 보고되었으며, 이는 전반적인 칩 제조 산업의 보안 개선이 필요함을 시사합니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/chipmaker-patch-tuesday-nvidia-amd-arm-issue-security-advisories/",
-      "date": "2026-09-09"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "포티넷, FortiMonitorOnSight 크롬 확장프로그램의 심각한 취약점 패치",
-      "summary": "포티넷(Fortinet)이 FortiMonitorOnSight 크롬 확장프로그램에서 발견된 심각한 취약점들을 패치했습니다. 해당 취약점은 네트워크 보안과 관련된 중요한 문제로 분류되었습니다. 이번 패치는 사용자들의 시스템 보안을 강화하기 위해 긴급히 배포되었습니다. 포티넷은 해당 제품을 사용 중인 고객들에게 최신 버전으로 업데이트할 것을 권고하고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/fortinet-patches-critical-vulnerabilities-in-fortimonitoronsight-chrome-extension/",
-      "date": "2026-09-09"
     }
   ],
-  "totalItems": 4663,
+  "totalItems": 4674,
   "hasArchive": true
 }
