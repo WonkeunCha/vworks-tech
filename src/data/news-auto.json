@@ -4675,9 +4675,19 @@
     "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
     "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
     "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
-    "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
+    "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Mitel, MiCollab의 8가지 악용된 보안 결함 공개 - CISA 긴급 경보",
+      "summary": "Mitel이 자사의 MiCollab 협업 플랫폼에서 발견된 8개의 보안 취약점을 공개했습니다. 이 취약점들은 이미 악의적으로 악용되고 있으며, 미국 사이버보안 및 기반시설 보안청(CISA)이 긴급 경보를 발령했습니다. MiCollab은 기업의 통신 및 협업 환경에서 광범위하게 사용되고 있어 많은 조직이 영향을 받을 수 있습니다. 해당 취약점의 심각성으로 인해 Mitel은 긴급 패치를 배포했으며, 사용자들은 즉시 업데이트를 적용해야 합니다. 이 사건은 엔터프라이즈 커뮤니케이션 플랫폼에 대한 사이버 위협이 계속 증가하고 있음을 보여줍니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "date": "2026-12-20"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "새로운 Acronis cPanel 백업 플러그인 취약점이 공격에 악용되고 있음",
@@ -13668,17 +13678,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/anthropic-researcher-resigns-with-warning-about-the-dangers-of-ai-development/",
       "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "해커 대화: 공연자에서 링마스터로 변신한 빈니 류",
-      "summary": "SecurityWeek의 '해커 대화' 시리즈에서 빈니 류(Vinnie Liu)를 주제로 다루고 있습니다. 이 기사는 공연자 출신으로 보안 업계의 리더십 역할을 맡게 된 빈니 류의 경력 변화를 조명하고 있습니다. 해킹과 사이버보안 분야에서의 그의 영향력과 기여도를 탐구하며, 개인의 배경이 어떻게 보안 커뮤니티를 이끄는 역할로 발전했는지를 보여줍니다. 이 인터뷰는 사이버보안 전문가들의 다양한 경력 경로와 업계 내 리더십에 대한 통찰력을 제공합니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/hacker-conversations-vinnie-liu-performer-turned-ringmaster/",
-      "date": "2026-09-10"
     }
   ],
-  "totalItems": 4676,
+  "totalItems": 4677,
   "hasArchive": true
 }
