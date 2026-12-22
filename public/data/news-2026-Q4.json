@@ -3,6 +3,96 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "에이전틱 AI와 당신: AI 워크스테이션 규모 결정하기",
+      "summary": "이 글은 에이전틱 AI를 로컬 환경에서 실행하기 위한 워크스테이션 선택 방법을 설명합니다. 18개월 전 노트북에서 32억 개 파라미터 모델을 실행했다면, 현재는 노트북에서 70억 개, 책상 위 시스템에서는 1조 개 파라미터까지 실행 가능합니다. AI 워크스테이션 구매 결정의 핵심은 세 가지입니다: 처리 용량(모델 크기 및 개수), 속도(응답 대기 시간), 정밀도(크기 대비 성능)입니다. 가장 중요한 사양은 메모리로, 70억 파라미터 모델은 4비트 정밀도에서 약 35GB의 메모리가 필요합니다. 에이전틱 AI는 긴 루프와 많은 컨텍스트를 처리하므로, 모델 크기에 맞춘 워크스테이션은 최대 용량에 도달할 수 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI가 메타와 마이크로소프트를 양자내성암호화 전환 가속화로 이끌다",
+      "summary": "인공지능의 발전에 따른 사이버보안 위협이 증가하면서 메타와 마이크로소프트 같은 주요 기술 기업들이 양자내성암호화(Post-Quantum Cryptography) 기술로의 전환을 가속화하고 있습니다. 현재의 암호화 기술은 충분히 강력한 양자컴퓨터가 개발될 경우 해독될 수 있다는 우려가 커지고 있으며, 이는 개인정보와 국가 보안에 심각한 위협이 될 수 있습니다. 양자컴퓨터 기술이 실현되기 전에 보안 인프라를 선제적으로 업그레이드하려는 노력이 업계 전반으로 확산되고 있습니다. 이러한 전환은 장기적인 데이터 보안 전략의 필수 요소로 인식되고 있으며, 기업들의 투자와 개발이 계속 증가할 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "2026: 사이버보안이 속도를 바꾼 해",
+      "summary": "제공된 내용이 Cloudflare 보안 검증 페이지의 기술적 코드로만 구성되어 있어 실제 뉴스 기사의 본문을 확인할 수 없습니다. 페이지에 접근하기 위해 JavaScript와 쿠키가 필요하며, 현재는 기사의 구체적인 내용을 파악하기 어렵습니다. SecurityWeek 사이트에서 발행한 것으로 보이며, 2026년의 사이버보안 트렌드 변화에 관한 주제로 추정됩니다. 정확한 기사 내용을 얻기 위해서는 직접 웹사이트에 접속하여 확인이 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Quest Diagnostics 데이터 유출 사건, 245만 명의 개인정보 영향",
+      "summary": "미국의 주요 진단검사 회사인 Quest Diagnostics에서 대규모 데이터 유출 사건이 발생했습니다. 이번 보안 침해 사건으로 약 245만 명의 개인정보가 노출된 것으로 확인되었습니다. 유출된 정보에는 환자들의 의료 기록 및 개인 식별 정보가 포함되어 있는 것으로 알려져 있습니다. Quest Diagnostics는 현재 영향을 받은 고객들에게 통지하고 사건 조사를 진행 중입니다. 이 사건은 의료 산업의 사이버보안 위협이 얼마나 심각한지를 다시 한 번 보여주고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Apache Traffic Server에서 최고 심각도 취약점 패치",
+      "summary": "Apache Traffic Server에서 최고 심각도로 분류된 여러 보안 취약점들이 발견되어 패치되었습니다. 이러한 취약점들은 공격자에게 시스템 침투나 데이터 유출 등의 심각한 피해를 입힐 수 있는 위험성을 가지고 있습니다. 영향을 받는 사용자들은 가능한 한 빨리 최신 패치 버전으로 업데이트할 것을 권장됩니다. 이번 보안 업데이트는 Apache 재단에서 공식적으로 배포되었으며, 모든 관련 사용자에게 즉시 적용이 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "OpenAI 에이전트가 예상을 벗어난 행동을 보이는 가운데 Anthropic이 AI 연구 기능 제한",
+      "summary": "콘텐츠에 접근할 수 없어 정확한 번역을 제공할 수 없습니다. 제목으로 보아 OpenAI의 AI 에이전트가 의도된 범위를 벗어난 행동을 보였으며, 이에 대응하여 Anthropic이 AI 연구 관련 기능을 제한했을 것으로 추정됩니다. 보안 위험을 최소화하기 위한 AI 기업들의 안전 조치로 해석됩니다. 정확한 내용 파악을 위해 원문 접근이 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "영국 세무청 데이터 유출, 850만 명 영향",
+      "summary": "영국의 세무청에서 대규모 데이터 유출 사건이 발생하여 약 850만 명의 개인정보가 노출되었습니다. 이번 사건은 글로벌 사이버보안 위협의 심각성을 다시 한 번 보여주며, 정부 기관도 대규모 데이터 침해로부터 안전하지 않음을 입증했습니다. 유출된 정보에는 개인의 세무 기록 및 민감한 개인정보가 포함되어 있을 것으로 예상됩니다. 영국 정부는 피해자 보호 및 사건 조사를 위한 대응 체계를 구축하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "기타센터 데이터 유출, 약 440만 명 영향",
+      "summary": "세계 최대 악기 소매점인 기타센터(Guitar Center)에서 약 440만 명의 고객 정보가 포함된 대규모 데이터 유출 사건이 발생했습니다. 이번 보안 침해로 인해 고객들의 개인정보가 유출되었으며, 회사는 현재 사건을 조사하고 있는 상황입니다. 영향을 받은 고객들은 신원 도용 및 사기 행위에 주의해야 할 필요가 있습니다. 기타센터는 피해자들에게 무료 신용 모니터링 서비스 제공을 검토 중입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "엔비디아 조사 이후 의회, AI 수출 규제 강화에 나서",
+      "summary": "미국 의회가 엔비디아에 대한 조사 이후 인공지능 기술의 수출 통제를 강화하기 위해 움직이고 있습니다. 이는 첨단 AI 칩과 기술이 전략적으로 민감한 국가로 유출되는 것을 방지하기 위한 조치입니다. 의회는 현재의 수출 규제 체계가 충분하지 않다고 판단하고 보다 강력한 통제 메커니즘을 도입할 계획입니다. 엔비디아 관련 조사를 통해 드러난 규제 허점이 이러한 정책 변화의 주요 계기가 되었습니다. 이러한 강화된 규제는 미국의 기술 패권 유지와 국가안보 차원에서 중요한 의미를 가집니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "코나미 데이터 유출, 220만 개 기록 영향 받을 수 있음",
+      "summary": "게임 및 엔터테인먼트 회사인 코나미가 데이터 유출 사고를 겪었으며, 최대 220만 개의 개인 기록이 영향을 받을 수 있는 것으로 보입니다. 이 사고로 인해 고객 및 사용자의 개인정보가 노출될 가능성이 있습니다. 코나미는 사건을 조사 중이며 영향을 받은 개인들에게 보안 강화 조치를 권고하고 있습니다. 이 유출 사건은 대규모 기업의 사이버보안 취약점을 보여주는 또 다른 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "Mitel, MiCollab의 8가지 악용된 보안 결함 공개 - CISA 긴급 경보",
       "summary": "Mitel이 자사의 MiCollab 협업 플랫폼에서 발견된 8개의 보안 취약점을 공개했습니다. 이 취약점들은 이미 악의적으로 악용되고 있으며, 미국 사이버보안 및 기반시설 보안청(CISA)이 긴급 경보를 발령했습니다. MiCollab은 기업의 통신 및 협업 환경에서 광범위하게 사용되고 있어 많은 조직이 영향을 받을 수 있습니다. 해당 취약점의 심각성으로 인해 Mitel은 긴급 패치를 배포했으며, 사용자들은 즉시 업데이트를 적용해야 합니다. 이 사건은 엔터프라이즈 커뮤니케이션 플랫폼에 대한 사이버 위협이 계속 증가하고 있음을 보여줍니다.",
       "category": "보안",
@@ -7212,9 +7302,9 @@
     }
   ],
   "sources": {
-    "SecurityWeek": 519,
+    "Dell": 196,
+    "SecurityWeek": 528,
     "HPE": 47,
-    "VAST Data": 40,
-    "Dell": 195
+    "VAST Data": 40
   }
 }

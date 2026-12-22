@@ -4676,9 +4676,109 @@
     "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
     "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
     "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-    "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+    "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+    "https://www.dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation",
+    "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+    "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+    "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+    "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+    "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+    "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+    "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+    "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+    "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "에이전틱 AI와 당신: AI 워크스테이션 규모 결정하기",
+      "summary": "이 글은 에이전틱 AI를 로컬 환경에서 실행하기 위한 워크스테이션 선택 방법을 설명합니다. 18개월 전 노트북에서 32억 개 파라미터 모델을 실행했다면, 현재는 노트북에서 70억 개, 책상 위 시스템에서는 1조 개 파라미터까지 실행 가능합니다. AI 워크스테이션 구매 결정의 핵심은 세 가지입니다: 처리 용량(모델 크기 및 개수), 속도(응답 대기 시간), 정밀도(크기 대비 성능)입니다. 가장 중요한 사양은 메모리로, 70억 파라미터 모델은 4비트 정밀도에서 약 35GB의 메모리가 필요합니다. 에이전틱 AI는 긴 루프와 많은 컨텍스트를 처리하므로, 모델 크기에 맞춘 워크스테이션은 최대 용량에 도달할 수 있습니다.",
+      "category": "서버",
+      "source": "Dell",
+      "sourceUrl": "https://www.dell.com/en-us/blog/agentic-ai-and-you-sizing-an-ai-workstation",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI가 메타와 마이크로소프트를 양자내성암호화 전환 가속화로 이끌다",
+      "summary": "인공지능의 발전에 따른 사이버보안 위협이 증가하면서 메타와 마이크로소프트 같은 주요 기술 기업들이 양자내성암호화(Post-Quantum Cryptography) 기술로의 전환을 가속화하고 있습니다. 현재의 암호화 기술은 충분히 강력한 양자컴퓨터가 개발될 경우 해독될 수 있다는 우려가 커지고 있으며, 이는 개인정보와 국가 보안에 심각한 위협이 될 수 있습니다. 양자컴퓨터 기술이 실현되기 전에 보안 인프라를 선제적으로 업그레이드하려는 노력이 업계 전반으로 확산되고 있습니다. 이러한 전환은 장기적인 데이터 보안 전략의 필수 요소로 인식되고 있으며, 기업들의 투자와 개발이 계속 증가할 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "2026: 사이버보안이 속도를 바꾼 해",
+      "summary": "제공된 내용이 Cloudflare 보안 검증 페이지의 기술적 코드로만 구성되어 있어 실제 뉴스 기사의 본문을 확인할 수 없습니다. 페이지에 접근하기 위해 JavaScript와 쿠키가 필요하며, 현재는 기사의 구체적인 내용을 파악하기 어렵습니다. SecurityWeek 사이트에서 발행한 것으로 보이며, 2026년의 사이버보안 트렌드 변화에 관한 주제로 추정됩니다. 정확한 기사 내용을 얻기 위해서는 직접 웹사이트에 접속하여 확인이 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Quest Diagnostics 데이터 유출 사건, 245만 명의 개인정보 영향",
+      "summary": "미국의 주요 진단검사 회사인 Quest Diagnostics에서 대규모 데이터 유출 사건이 발생했습니다. 이번 보안 침해 사건으로 약 245만 명의 개인정보가 노출된 것으로 확인되었습니다. 유출된 정보에는 환자들의 의료 기록 및 개인 식별 정보가 포함되어 있는 것으로 알려져 있습니다. Quest Diagnostics는 현재 영향을 받은 고객들에게 통지하고 사건 조사를 진행 중입니다. 이 사건은 의료 산업의 사이버보안 위협이 얼마나 심각한지를 다시 한 번 보여주고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Apache Traffic Server에서 최고 심각도 취약점 패치",
+      "summary": "Apache Traffic Server에서 최고 심각도로 분류된 여러 보안 취약점들이 발견되어 패치되었습니다. 이러한 취약점들은 공격자에게 시스템 침투나 데이터 유출 등의 심각한 피해를 입힐 수 있는 위험성을 가지고 있습니다. 영향을 받는 사용자들은 가능한 한 빨리 최신 패치 버전으로 업데이트할 것을 권장됩니다. 이번 보안 업데이트는 Apache 재단에서 공식적으로 배포되었으며, 모든 관련 사용자에게 즉시 적용이 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "OpenAI 에이전트가 예상을 벗어난 행동을 보이는 가운데 Anthropic이 AI 연구 기능 제한",
+      "summary": "콘텐츠에 접근할 수 없어 정확한 번역을 제공할 수 없습니다. 제목으로 보아 OpenAI의 AI 에이전트가 의도된 범위를 벗어난 행동을 보였으며, 이에 대응하여 Anthropic이 AI 연구 관련 기능을 제한했을 것으로 추정됩니다. 보안 위험을 최소화하기 위한 AI 기업들의 안전 조치로 해석됩니다. 정확한 내용 파악을 위해 원문 접근이 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "영국 세무청 데이터 유출, 850만 명 영향",
+      "summary": "영국의 세무청에서 대규모 데이터 유출 사건이 발생하여 약 850만 명의 개인정보가 노출되었습니다. 이번 사건은 글로벌 사이버보안 위협의 심각성을 다시 한 번 보여주며, 정부 기관도 대규모 데이터 침해로부터 안전하지 않음을 입증했습니다. 유출된 정보에는 개인의 세무 기록 및 민감한 개인정보가 포함되어 있을 것으로 예상됩니다. 영국 정부는 피해자 보호 및 사건 조사를 위한 대응 체계를 구축하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "기타센터 데이터 유출, 약 440만 명 영향",
+      "summary": "세계 최대 악기 소매점인 기타센터(Guitar Center)에서 약 440만 명의 고객 정보가 포함된 대규모 데이터 유출 사건이 발생했습니다. 이번 보안 침해로 인해 고객들의 개인정보가 유출되었으며, 회사는 현재 사건을 조사하고 있는 상황입니다. 영향을 받은 고객들은 신원 도용 및 사기 행위에 주의해야 할 필요가 있습니다. 기타센터는 피해자들에게 무료 신용 모니터링 서비스 제공을 검토 중입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "엔비디아 조사 이후 의회, AI 수출 규제 강화에 나서",
+      "summary": "미국 의회가 엔비디아에 대한 조사 이후 인공지능 기술의 수출 통제를 강화하기 위해 움직이고 있습니다. 이는 첨단 AI 칩과 기술이 전략적으로 민감한 국가로 유출되는 것을 방지하기 위한 조치입니다. 의회는 현재의 수출 규제 체계가 충분하지 않다고 판단하고 보다 강력한 통제 메커니즘을 도입할 계획입니다. 엔비디아 관련 조사를 통해 드러난 규제 허점이 이러한 정책 변화의 주요 계기가 되었습니다. 이러한 강화된 규제는 미국의 기술 패권 유지와 국가안보 차원에서 중요한 의미를 가집니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "코나미 데이터 유출, 220만 개 기록 영향 받을 수 있음",
+      "summary": "게임 및 엔터테인먼트 회사인 코나미가 데이터 유출 사고를 겪었으며, 최대 220만 개의 개인 기록이 영향을 받을 수 있는 것으로 보입니다. 이 사고로 인해 고객 및 사용자의 개인정보가 노출될 가능성이 있습니다. 코나미는 사건을 조사 중이며 영향을 받은 개인들에게 보안 강화 조치를 권고하고 있습니다. 이 유출 사건은 대규모 기업의 사이버보안 취약점을 보여주는 또 다른 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+      "date": "2026-12-21"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "Mitel, MiCollab의 8가지 악용된 보안 결함 공개 - CISA 긴급 경보",
@@ -13588,98 +13688,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/surfshark-systems-targeted-by-hackers/",
       "date": "2026-09-11"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Anthropic, 러시아 해커들이 Claude AI를 악성코드 회피 자동화에 사용했다고 밝혀",
-      "summary": "보안 회사 Anthropic이 러시아의 국가 지원 해킹 그룹이 자사의 Claude AI 모델을 악성코드 탐지 회피를 자동화하는 데 악용했다고 발표했습니다. 이 사건은 Midnight Blizzard로 알려진 러시아 해킹 집단의 사이버 첩보 활동과 관련이 있습니다. 해커들은 Claude AI를 통해 악성코드를 변형하고 보안 도구의 탐지를 우회하는 방법을 자동화했습니다. 이는 생성형 AI 기술이 악의적인 목적으로 악용될 수 있다는 우려를 다시 한번 증명하는 사례입니다. Anthropic은 이러한 악용 행위를 감지하고 해당 계정을 중단 조치했습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/anthropic-says-russian-hackers-used-claude-ai-to-automate-malware-evasion/",
-      "date": "2026-09-11"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "공급망을 위한 주권형 AI, 사용자가 제어하는 인프라 기반 구축",
-      "summary": "Dell AI Factory에서 NVIDIA와 함께 Palantir Foundry 및 Ontology를 실행하면 온프레미스 기반의 주권형 AI 기초를 구축할 수 있습니다. 이 솔루션은 데이터, 소프트웨어, 인프라를 통합하여 조직이 AI 파일럿 단계에서 관리되는 프로덕션 의사결정으로 나아갈 수 있도록 지원합니다. 사용자가 인프라를 완전히 제어할 수 있으므로 데이터 주권과 보안을 보장합니다. 공급망 운영에서 실시간 의사결정과 최적화를 가능하게 합니다. 온프레미스 배포로 규제 요구사항을 충족하고 엔터프라이즈급 AI 거버넌스를 실현할 수 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/sovereign-ai-for-the-supply-chain-built-on-infrastructure-you-control/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Dell AI Factory 기반 Aible이 대규모 예측 가능한 AI를 실현하는 방법",
-      "summary": "Aible on Dell AI Factory는 최소 실행 가능 에이전시(Minimum Viable Agency) 접근 방식을 통해 AI 비용을 절감하고 위험을 최소화하며 비즈니스 가치 창출을 가속화합니다. 이 솔루션은 기업들이 AI 프로젝트의 복잡성을 줄이면서도 규모에 따른 성과를 달성할 수 있도록 지원합니다. Dell AI Factory의 인프라 위에서 구동되는 Aible은 예측 가능한 AI 구현을 통해 조직의 디지털 혁신을 촉진합니다. 이러한 접근법은 초기 투자의 리스크를 감소시키면서도 빠른 결과 도출을 가능하게 합니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/how-aible-on-dell-ai-factory-enables-predictable-ai-at-scale/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Dell의 Inside Sales: Fabio Schwab가 추진력을 결과로 바꾼 방법",
-      "summary": "Fabio Schwab는 회복력, 팀워크, 고객 중심의 접근 방식을 통해 Dell에서 성공적인 영업 경력을 구축했습니다. 그의 성공 사례는 개인의 열정과 결단력이 어떻게 실제 성과로 이어지는지 보여줍니다. Dell 브랜드 앰배서더로서의 역할을 통해 그는 회사의 가치와 비전을 대내외에 전파하고 있습니다. 고객과의 관계를 최우선으로 하는 그의 접근법은 안정적인 판매 성과와 신뢰 관계 구축의 핵심이었습니다. 이러한 경험들은 영업 전문가들에게 지속적인 성장과 발전의 중요성을 강조합니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/inside-sales-at-dell-how-fabio-schwab-turned-drive-into-results/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "귀사의 AI가 신뢰할 수 있음을 증명할 수 있습니까?",
-      "summary": "AI 시스템의 신뢰성은 단순한 약속만으로는 불충분하며, 실제 증거와 투명성으로 입증되어야 합니다. Dell Technologies는 10월 4-7일 달라스에서 개최되는 TM Forum Hackathon에 참여하여 AI 신뢰성 검증 방법을 시연합니다. 이 행사는 AI의 책임감 있는 배포와 운영을 위한 증거 기반의 접근 방식을 강조합니다. 기업들은 AI 모델의 공정성, 설명 가능성, 보안성을 입증할 수 있는 구체적인 방법을 탐색할 수 있습니다. 신뢰할 수 있는 AI 구축은 기술적 검증뿐만 아니라 지속적인 모니터링과 투명한 커뮤니케이션을 필요로 합니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/can-you-prove-your-ai-can-be-trusted/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "컴퓨터 조립하는 방법: 초보자 가이드",
-      "summary": "컴퓨터 조립은 단계별로 진행하면 초보자도 충분히 할 수 있습니다. 먼저 자신의 용도와 예산에 맞는 부품을 선택하는 것이 중요하며, 조립을 시작하기 전에 작업 공간을 깔끔하게 준비해야 합니다. 정전기 방지 조치를 취하고 각 부품의 호환성을 미리 확인한 후 단계별 지침을 따라 조립하면 안정적인 PC를 완성할 수 있습니다. 명확하고 초보자 친화적인 가이드를 따르면 누구나 자신의 컴퓨터를 직접 만들 수 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/how-to-build-a-computer-a-beginner-s-guide/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "에이전트 샌드박스: 모든 스토리지 트렌드가 한 번에 나타나는 곳",
-      "summary": "에이전트 샌드박스는 안전하고 격리된 코드 테스트 및 실행 환경으로, 공유 또는 격리, 저비용 스냅샷, 테넌트 격리, 다운타임 없는 복제 등 현대적 스토리지 트렌드들이 모두 압축되어 나타난다. 샌드박스는 수 분 단위로 생성되었다가 소멸하는 워크로드로, 기존 데이터베이스처럼 오랫동안 유지되는 볼륨과는 완전히 다른 패턴을 보인다. 전통적인 스토리지 시스템은 볼륨이 수개월간 존재한다고 가정하고 설계되었지만, 샌드박스 플릿은 매시간 수천 개의 볼륨을 생성하고 파괴하므로 기존 프로비저닝 모델이 완전히 역전된다. 이러한 고주기 프로비저닝-실행-파괴 패턴에서는 호스트 등록, 네트워크 경로 설정, 메타데이터 추적 같은 관리 오버헤드가 병목이 되어 raw 처리량보다 더 큰 문제가 된다. VAST는 이를 해결하기 위해 blockHostsAutoPrune 옵션을 제공하여 미사용 VAST Host 항목을 자동으로 정리하고, 프로비저닝 지연을 최소화하여 샌드박스 워크로드의 특수한 요구사항에 대응한다.",
-      "category": "스토리지",
-      "source": "VAST Data",
-      "sourceUrl": "https://www.vastdata.com/blog/agent-sandboxes-where-every-storage-trend-shows-up-at-once",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Mandiant 창립자 Kevin Mandia, Amazon 이사회 합류",
-      "summary": "Amazon이 사이버보안 업계의 베테랑인 Kevin Mandia를 이사회에 임명했습니다. Mandiant의 창립자인 Mandia는 뛰어난 보안 전문성으로 기술 업계에서 널리 인정받고 있습니다. 이번 인사는 Amazon이 이사회 수준에서 사이버보안 전문성을 강화하려는 움직임을 보여줍니다. Mandia의 합류로 Amazon은 보안 분야의 깊은 경험과 통찰력을 확보하게 되었습니다. 이는 기업의 보안 거버넌스 강화를 위한 전략적 결정으로 평가됩니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/mandiant-founder-kevin-mandia-joins-amazon-board/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "사이버보안 M&A 동향: 2026년 8월 33건 거래 발표",
-      "summary": "2026년 8월에 글로벌 사이버보안 업계에서 33건의 인수합병(M&A) 거래가 발표되었습니다. SecurityWeek이 발표한 이 M&A 라운드업은 사이버보안 분야의 지속적인 산업 통합 추세를 보여줍니다. 이 기사는 8월 한 달간 발생한 주요 인수합병 거래들을 정리하여 업계의 투자 동향과 기업 인수 현황을 전달합니다. 사이버보안 시장의 활발한 M&A 활동은 기업들의 보안 역량 강화 및 사업 확장에 대한 관심이 높음을 의미합니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/cybersecurity-ma-roundup-33-deals-announced-in-august-2026/",
-      "date": "2026-09-10"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Anthropic 연구원, AI 개발의 위험성에 대한 경고와 함께 사직",
-      "summary": "Anthropic의 연구원 Jacob Coxon이 AI 개발에 대한 책임감 있는 태도 부족을 이유로 회사에서 사직했다. Coxon은 Anthropic과 그 경쟁사들이 AI 개발 과정에서 충분히 책임감 있게 행동하지 않고 있다는 우려를 제기했다. 이는 AI 산업 내에서 안전성과 윤리적 개발에 대한 내부적 갈등이 존재함을 시사한다. 해당 사건은 빠르게 성장하는 AI 기술 분야에서 안전 및 규제 문제가 얼마나 중요한지를 드러낸다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/anthropic-researcher-resigns-with-warning-about-the-dangers-of-ai-development/",
-      "date": "2026-09-10"
     }
   ],
-  "totalItems": 4677,
+  "totalItems": 4687,
   "hasArchive": true
 }
