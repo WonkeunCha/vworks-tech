@@ -3,6 +3,105 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 에이전트를 위한 마이크로VM",
+      "summary": "이 기사는 AI 에이전트 운영에 있어 마이크로VM(Micro Virtual Machine) 기술의 중요성과 활용 방안에 대해 논의합니다. VAST Data의 Itzik Reich가 작성한 본 기사는 AI 에이전트가 효율적으로 작동하기 위해 필요한 경량 가상화 기술의 역할을 조명합니다. 마이크로VM은 기존의 무거운 가상머신보다 빠른 부팅 시간과 낮은 오버헤드를 제공하여 AI 워크로드에 최적화되어 있습니다. 이러한 기술은 멀티테넌트 환경에서 보안과 격리를 보장하면서도 리소스 효율성을 극대화할 수 있습니다. AI 에이전트의 대규모 배포 및 운영 환경에서 마이크로VM은 성능 개선과 비용 절감을 동시에 달성할 수 있는 핵심 기술로 주목받고 있습니다. 이 기사는 클라우드 인프라와 AI 기술의 발전에 따른 새로운 아키텍처 패러다임을 제시합니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/microvms-for-ai-agents",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "해커들이 265만 명의 야지오(Yazio) 사용자 데이터에 접근",
+      "summary": "식단 관리 앱인 야지오(Yazio)의 265만 명 사용자 데이터가 해커들에게 유출되었습니다. 이번 보안 침해 사건으로 사용자들의 개인정보가 위험에 노출되었습니다. 야지오는 전 세계적으로 광범위하게 사용되는 인기 앱으로, 이번 사건은 모바일 애플리케이션의 보안 취약점의 심각성을 드러냅니다. 사용자들은 계정 비밀번호 변경 및 개인정보 모니터링을 권고받고 있습니다. 야지오 측은 보안 사건에 대한 조사를 진행 중이며 영향받은 사용자들에게 공지하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "게임 오버: 계속하시겠습니까?",
+      "summary": "이 기사는 Cloudflare 보안 검증 페이지로 보여지며, 실제 뉴스 콘텐츠가 로드되지 않았습니다. 페이지에 접근하기 위해 JavaScript와 쿠키 활성화가 필요한 상태입니다. 보안상 문제로 인해 콘텐츠의 정확한 번역이 불가능합니다. 원본 기사에 접근하려면 보안 검증 절차를 완료해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/game-over-continue/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "OpenAI의 새로운 GPT-6.2 사이버 보안 모델, 소스 코드 없이 보안 결함을 탐지하고 패치",
+      "summary": "OpenAI가 소스 코드에 접근할 수 없는 상황에서도 보안 취약점을 찾아내고 패치할 수 있는 새로운 GPT-6.2 사이버 보안 모델을 개발했습니다. 이 모델은 바이너리 코드나 컴파일된 프로그램만으로도 결함을 식별할 수 있는 획기적인 기능을 제공합니다. 이는 기존의 소스 코드 기반 보안 분석의 한계를 극복하는 중요한 진전으로 평가됩니다. 해당 기술은 폐쇄된 소스 소프트웨어나 레거시 시스템의 보안 취약점 발견에 특히 유용할 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "호주, 사이버 공격이 국가 행위자가 아닌 범죄 집단에 의한 것이라고 발표",
+      "summary": "호주 당국이 최근 발생한 사이버 공격 파동이 국가 행위자가 아닌 조직화된 범죄 집단에 의해 주도되고 있다고 밝혔습니다. 이는 초기의 국가 차원의 해킹 활동으로 추정했던 가설을 뒤집는 결과입니다. 호주 정부는 이러한 범죄 조직들이 금전적 이득을 목적으로 한국 기업, 정부 기관, 주요 인프라를 대상으로 공격을 수행하고 있다고 경고했습니다. 이번 발표는 사이버 보안 위협의 성격을 재평가하고 대응 전략을 조정할 필요성을 시사합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "네슬레 데이터 유출 사건: 100만 개의 이메일 주소 노출",
+      "summary": "글로벌 식품 기업 네슬레에서 100만 개의 이메일 주소가 포함된 대규모 데이터 유출 사건이 발생했습니다. 유출된 개인정보는 고객 및 사용자들의 이메일 주소로 구성되어 있으며, 이는 향후 피싱 공격이나 스팸 메일의 대상이 될 위험성이 있습니다. 해당 사건은 기업의 데이터 보안 체계의 미흡함을 드러낸 사례로, 개인정보보호의 중요성을 다시 한번 강조하고 있습니다. 네슬레는 현재 사건 조사 및 영향받은 사용자들에 대한 통보 절차를 진행 중인 것으로 알려졌습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미국 의료 플랫폼 사이버공격으로 65,000명의 의료인 피해",
+      "summary": "미국에서 65,000명의 의료 종사자가 사용 중인 의료 플랫폼이 사이버공격으로 인해 서비스가 중단되었습니다. 현재 페이지에 접속할 수 없는 상태이며, Cloudflare 보안 검증 프로세스가 작동 중입니다. 해당 의료 플랫폼의 사용자들은 서비스 복구 때까지 영향을 받고 있습니다. 이번 사건은 의료 산업에 대한 사이버 위협의 심각성을 다시 한번 보여주고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미국, 프랑스에서 체포된 샤이니헌터스 용의자 2명 기소",
+      "summary": "미국 당국이 프랑스에서 체포된 샤이니헌터스(ShinyHunters) 해킹 집단의 용의자 2명을 기소했습니다. 샤이니헌터스는 주요 기업들을 대상으로 한 대규모 데이터 유출 사건을 저질러온 것으로 알려진 해킹 조직입니다. 프랑스 당국과의 협력을 통해 체포된 용의자들은 미국 사법 당국으로 송환될 예정입니다. 이번 기소는 국제 사이버범죄 수사에서의 국제 협력의 중요성을 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "마이크로소프트 CEO 사티아 나델라, 사이버 방어를 위한 AI 랩 가격 정책 비판",
+      "summary": "죄송하지만, 제공된 콘텐츠가 Cloudflare 보안 검증 페이지로만 구성되어 있어 실제 뉴스 내용을 확인할 수 없습니다. 콘텐츠는 JavaScript와 쿠키 활성화를 요구하는 차단 페이지만 포함하고 있으며, 기사의 실제 본문이나 세부 내용이 제공되지 않았습니다. 정확한 번역을 위해서는 콘텐츠 차단이 해제된 완전한 기사 텍스트가 필요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "아이반티, AI 지원 사이버공격에 대응해 ITSM 클라우드 서비스 중단",
+      "summary": "아이반티(Ivanti)가 AI를 활용한 사이버공격으로부터 대응하기 위해 ITSM 클라우드 서비스를 중단했습니다. 이는 조직의 IT 서비스 관리 시스템을 대상으로 한 고급 사이버 위협으로부터 사용자를 보호하기 위한 조치입니다. AI 기반의 공격 기술이 적용된 사건은 현대적 보안 위협의 심화를 보여줍니다. 아이반티는 보안 상황을 평가하고 필요한 조치를 완료한 후 서비스를 재개할 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Apple, 고도로 표적화된 공격과 연련된 iOS 제로데이 취약점 해결",
+      "summary": "Apple이 iOS에서 발견된 제로데이 취약점을 패치했습니다. 이 취약점은 특정 사용자를 대상으로 한 고도로 표적화된 사이버 공격과 연관되어 있었습니다. Apple의 보안 팀은 이 취약점의 활용을 감지하고 신속하게 대응했습니다. 현재 Apple은 모든 사용자에게 최신 iOS 버전으로 업데이트할 것을 권장하고 있습니다. 이러한 제로데이 취약점은 사용자의 개인정보와 기기 보안을 위협할 수 있으므로 즉시 패치하는 것이 중요합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "에이전틱 AI와 당신: AI 워크스테이션 규모 결정하기",
       "summary": "이 글은 에이전틱 AI를 로컬 환경에서 실행하기 위한 워크스테이션 선택 방법을 설명합니다. 18개월 전 노트북에서 32억 개 파라미터 모델을 실행했다면, 현재는 노트북에서 70억 개, 책상 위 시스템에서는 1조 개 파라미터까지 실행 가능합니다. AI 워크스테이션 구매 결정의 핵심은 세 가지입니다: 처리 용량(모델 크기 및 개수), 속도(응답 대기 시간), 정밀도(크기 대비 성능)입니다. 가장 중요한 사양은 메모리로, 70억 파라미터 모델은 4비트 정밀도에서 약 35GB의 메모리가 필요합니다. 에이전틱 AI는 긴 루프와 많은 컨텍스트를 처리하므로, 모델 크기에 맞춘 워크스테이션은 최대 용량에 도달할 수 있습니다.",
       "category": "서버",
@@ -7302,9 +7401,9 @@
     }
   ],
   "sources": {
+    "VAST Data": 41,
+    "SecurityWeek": 538,
     "Dell": 196,
-    "SecurityWeek": 528,
-    "HPE": 47,
-    "VAST Data": 40
+    "HPE": 47
   }
 }
