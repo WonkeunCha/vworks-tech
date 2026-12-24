@@ -4697,9 +4697,69 @@
     "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
     "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
     "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-    "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
+    "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+    "https://www.vastdata.com/blog/when-ai-agents-become-the-new-users-of-supercomputers",
+    "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+    "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+    "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+    "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 에이전트가 슈퍼컴퓨터의 새로운 사용자가 되다",
+      "summary": "VAST Data의 최신 블로그 기사는 AI 에이전트가 슈퍼컴퓨터 사용의 미래를 어떻게 변화시킬 것인지에 대한 관점을 제시합니다. 전통적으로 슈퍼컴퓨터는 과학자와 연구원들이 복잡한 계산 작업을 수행하기 위해 사용해왔습니다. 그러나 AI 기술의 발전으로 인해 AI 에이전트가 독립적으로 슈퍼컴퓨팅 자원을 활용하는 새로운 패러다임이 등장하고 있습니다. 이러한 변화는 고성능 컴퓨팅 인프라에 대한 접근 방식과 활용 패턴을 근본적으로 재정의할 것으로 예상됩니다. AI 에이전트의 자동화된 의사결정 능력과 처리 속도는 과학 연구, 데이터 분석, 복잡한 시뮬레이션 등 다양한 분야에서 혁신을 가져올 것입니다. 이 기사는 미래의 컴퓨팅 환경에서 인간과 AI 에이전트가 슈퍼컴퓨팅 자원을 공유하는 새로운 협력 모델을 제안합니다.",
+      "category": "스토리지",
+      "source": "VAST Data",
+      "sourceUrl": "https://www.vastdata.com/blog/when-ai-agents-become-the-new-users-of-supercomputers",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "AI 기술을 활용한 캠페인이 미국 및 유럽의 항공우주 및 방위산업 기업들을 표적으로 삼다",
+      "summary": "죄송하지만, 제공된 콘텐츠가 Cloudflare 보안 검증 페이지로 인해 실제 뉴스 내용을 확인할 수 없습니다. 페이지에 접근 제한이 걸려 있어 AI 기반 캠페인의 구체적인 세부사항, 공격 방식, 영향받은 기업의 규모 등 핵심 내용을 파악할 수 없는 상태입니다. 뉴스의 전체 내용을 직접 확인할 수 있는 원본 링크나 텍스트 형식의 기사 내용을 제공해주시면 더 정확한 번역과 요약을 제공해드릴 수 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "벤더 침해로 소포 보험사 2,757만 건의 레코드 위험 노출",
+      "summary": "소포 보험사의 외부 벤더가 보안 침해를 당해 최대 2,757만 건의 고객 레코드가 위험에 노출되었습니다. 이번 사건은 공급망을 통한 간접적인 보안 위협의 사례로, 대규모의 민감한 개인정보가 유출될 수 있음을 시사합니다. 소포 보험사는 피해 고객들에게 통지하고 사건을 조사 중인 것으로 알려졌습니다. 이는 기업들이 자신의 보안뿐 아니라 협력 벤더의 보안도 철저히 관리해야 함을 강조하는 사건입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "CISA, ServiceNow 제로데이 취약점 긴급 패치 촉구",
+      "summary": "미국 사이버보안기반시설보안청(CISA)이 제로데이 공격으로 악용되고 있는 ServiceNow의 보안 취약점에 대해 긴급 패치를 권고했습니다. 해당 취약점은 현재 실제 공격에 활용되고 있으며, ServiceNow 사용 기관들이 즉시 조치를 취할 것을 촉구하고 있습니다. 이 취약점이 악용될 경우 시스템에 대한 무단 접근 및 데이터 유출 등의 심각한 보안 위협이 발생할 수 있습니다. 조직들은 CISA의 권고에 따라 최대한 빨리 보안 업데이트를 적용해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "보야 파이낸셜(Voya Financial), 수천 명에게 영향을 미치는 데이터 유출 사건 공개",
+      "summary": "보야 파이낸셜(Voya Financial)이 수천 명의 고객에게 영향을 미치는 데이터 유출 사건을 공개했습니다. 현재 제공된 정보는 제한적이지만, 이 사건은 금융 서비스 업계의 사이버보안 위협을 다시 한번 부각시키고 있습니다. 보야 파이낸셜은 영향을 받은 고객들에게 통보하고 필요한 대응 조치를 취하고 있는 것으로 알려져 있습니다. 이 유출 사건은 금융 기관들이 고객 데이터 보호에 더욱 강화된 보안 조치를 취해야 함을 시사합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Trellix의 심각한 취약점이 제로데이 공격과 연관",
+      "summary": "보안 업체 Trellix의 제품에서 발견된 심각한 취약점들이 제로데이 공격과 연결되어 있습니다. 이러한 취약점들은 공격자들에게 악용될 가능성이 높으며, 사용자 시스템에 심각한 위협을 초래할 수 있습니다. Trellix는 해당 취약점에 대한 패치를 긴급히 배포하고 있으며, 모든 사용자에게 즉시 업데이트를 권고하고 있습니다. 이 공격은 이미 현실에서 활발히 악용되고 있는 것으로 보고되었습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "date": "2026-12-23"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "AI 에이전트를 위한 마이크로VM",
@@ -13645,62 +13705,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/chinese-hackers-exploit-critical-tencent-software-flaw-for-one-click-code-execution/",
       "date": "2026-09-14"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "CISO들, AI 에이전트의 가치를 훼손하지 않으면서 통제하기 위해 경쟁 중",
-      "summary": "Chief Information Security Officers(CISO)들이 AI 에이전트 기술의 이점을 유지하면서 동시에 보안 위협을 관리하는 균형을 맞추기 위해 노력하고 있습니다. AI 에이전트의 자동화 능력과 효율성은 업무 생산성을 크게 향상시킬 수 있지만, 통제되지 않은 운영은 보안 취약점을 야기할 수 있습니다. 이에 따라 조직들은 AI 에이전트를 안전하게 배포하고 관리할 수 있는 거버넌스 및 정책 프레임워크를 개발하고 있습니다. CISO들은 AI 기술의 혁신적 이점을 활용하면서도 사이버보안 리스크를 최소화하는 전략을 수립하는 데 주력하고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/cisos-race-to-control-ai-agents-without-destroying-their-value/",
-      "date": "2026-09-14"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Telus, 고객 계정 해킹 피해 경고",
-      "summary": "캐나다 통신사 Telus가 일부 고객의 계정이 해킹되어 정보가 유출되었음을 알렸습니다. 이번 사건은 계정 탈취(account takeover) 공격으로 인한 데이터 유출 사건으로 분류됩니다. 영향받은 고객들의 개인정보가 침해된 것으로 확인되었습니다. Telus는 피해 고객들에게 이 사실을 공식 통보하고 있으며, 추가적인 보안 조치를 권고하고 있습니다. 이번 사건은 통신업계의 보안 위협이 증가하고 있음을 보여주는 사례입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/telus-warns-customers-of-account-breaches/",
-      "date": "2026-09-14"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "JFrog Artifactory의 세 가지 취약점, 백도어 배포에 악용",
-      "summary": "JFrog Artifactory에서 발견된 세 가지 보안 취약점들이 악의적인 목적으로 악용되고 있습니다. 공격자들은 이 취약점들을 통해 시스템에 백도어를 설치하여 무단 접근을 획득할 수 있습니다. Artifactory는 소프트웨어 개발 및 배포 과정에서 광범위하게 사용되는 저장소 관리 플랫폼으로, 이번 취약점 악용은 공급망 공격의 위험성을 높입니다. 해당 취약점에 영향을 받는 조직들은 즉시 패치 적용 및 보안 점검을 실시해야 합니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/three-jfrog-artifactory-flaws-exploited-for-backdoor-deployment/",
-      "date": "2026-09-14"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "ConnectWise, ScreenConnect 취약점 패치 - 웜처럼 확산되는 공격에 악용 중",
-      "summary": "ConnectWise가 ScreenConnect의 보안 취약점에 대한 패치를 릴리스했습니다. 해당 취약점은 현재 웜과 유사한 특성을 가진 공격에 활발히 악용되고 있는 상황입니다. 이러한 웜 형태의 공격은 시스템에서 시스템으로 자동으로 확산되어 광범위한 피해를 야기할 수 있습니다. 사용자들은 즉시 최신 패치를 적용하여 시스템을 보호할 것을 권장받고 있습니다. 이 취약점의 악용은 원격 접속 소프트웨어인 ScreenConnect의 보안에 심각한 위험을 초래하고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/connectwise-patches-screenconnect-vulnerability-exploited-in-worm-like-attacks/",
-      "date": "2026-09-14"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Anthropic CEO 다리오 아모데이, AI 산업이 안전 조치 발전에 시간을 줄 필요가 있다고 주장",
-      "summary": "Anthropic의 CEO 다리오 아모데이는 AI 산업이 안전 조치가 기술 발전을 따라잡을 수 있도록 충분한 시간을 제공해야 한다고 강조했습니다. 그는 AI 기술의 급속한 발전 속도와 이에 따른 보안 및 안전 문제 사이의 불균형을 지적하고 있습니다. 업계는 새로운 AI 모델 배포 시 보안 평가와 안전 검증 절차를 더 신중하게 진행해야 한다는 의견입니다. 이러한 접근 방식은 AI 기술의 잠재적 위험을 최소화하고 신뢰성을 높이는 데 중요하다고 언급되었습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/anthropic-ceo-dario-amodei-says-ai-industry-needs-to-give-safety-measures-time-to-catch-up/",
-      "date": "2026-09-13"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "블루문 익스플로잇 키트, 최근 크롬과 윈도우 제로데이 취약점 연쇄 활용",
-      "summary": "블루문 익스플로잇 키트가 최근 발견된 구글 크롬과 마이크로소프트 윈도우의 제로데이 취약점을 연쇄적으로 악용하고 있습니다. 이 익스플로잇 키트는 정보 수집을 목표로 하는 첩보 조직들에 의해 사용되고 있는 것으로 확인되었습니다. 해당 제로데이 취약점들은 공개된 지 얼마 되지 않아 많은 사용자들이 여전히 취약한 상태입니다. 공격자들은 이러한 취약점을 이용해 시스템에 무단으로 접근하고 민감한 정보를 탈취할 수 있습니다. 보안 전문가들은 즉시 보안 업데이트를 적용할 것을 권장하고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/bluemoon-exploit-kit-chains-recent-chrome-windows-zero-days/",
-      "date": "2026-09-12"
     }
   ],
-  "totalItems": 4698,
+  "totalItems": 4704,
   "hasArchive": true
 }
