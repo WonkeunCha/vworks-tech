@@ -4710,9 +4710,69 @@
     "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
     "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
     "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "미스트랄 AI, Vibe 사용자에게 영향을 미친 보안 침해 공개",
+      "summary": "미스트랄 AI가 자사의 Vibe 플랫폼 사용자들에게 영향을 미친 보안 침해 사건을 공개했습니다. 현재 제공된 정보는 제한적이지만, 이 침해로 인해 사용자 데이터가 손상되었을 가능성이 있습니다. 미스트랄 AI는 사건에 대한 조사를 진행 중이며 영향받은 사용자들에게 추가 정보를 제공할 예정입니다. 사용자들은 계정 보안을 강화하고 의심스러운 활동을 모니터링할 것을 권장받고 있습니다. 이번 사건은 AI 기업들도 사이버 공격의 위험에서 자유롭지 않음을 시사합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "영국 통신사 보다폰, 사이버공격으로 디지털 비즈니스 피해",
+      "summary": "영국의 주요 통신사 보다폰이 사이버공격으로 인해 디지털 비즈니스 부문에 피해를 입었습니다. 본 공격으로 인해 회사의 온라인 서비스와 디지털 운영 체계가 영향을 받은 것으로 보도되고 있습니다. 보다폰은 현재 상황에 대응하고 있으며, 피해 규모와 복구 과정에 대한 추가 정보를 제공할 예정입니다. 이 사건은 주요 인프라를 담당하는 통신사에 대한 사이버 위협의 심각성을 다시 한번 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "블랙보드 해킹으로 글로벌 학습 플랫폼 중단",
+      "summary": "교육용 학습관리시스템인 블랙보드(Blackboard)가 보안 침해 사고로 인해 전 세계적으로 서비스 중단 사태를 겪었습니다. 이번 해킹으로 인해 많은 교육 기관의 온라인 학습 플랫폼이 영향을 받았으며, 사용자들이 시스템에 접근할 수 없는 상황이 발생했습니다. 블랙보드는 전 세계 수천 개의 대학과 교육 기관에서 사용하는 주요 플랫폼으로, 이번 사건은 교육 분야에 심각한 혼란을 초래했습니다. 보안 전문가들은 대규모 사용자 데이터가 유출되었을 가능성을 지적하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "네덜란드 법원, 개인정보보호 우려로 메타 안경경 판매 금지",
+      "summary": "네덜란드 법원이 개인정보보호 우려를 이유로 메타의 스마트 안경경(Ray-Ban Meta) 판매를 금지하는 판결을 내렸습니다. 이는 메타의 안경경에 탑재된 카메라가 사용자 동의 없이 주변 사람들을 촬영할 수 있다는 개인정보보호 문제를 반영한 것입니다. 네덜란드 당국은 현재의 개인정보보호 규정으로는 이 기술의 사용을 적절히 규제할 수 없다고 판단했습니다. 이 판결은 메타가 유럽에서 직면한 프라이버시 규제 강화의 사례로 평가되고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "PaperCut NG/MF 제로데이 취약점, AI 지원 공격에 악용",
+      "summary": "PaperCut NG 및 MF 제품의 제로데이 취약점이 AI 기술을 활용한 공격에 악용되고 있습니다. 이러한 취약점들은 공격자들이 자동화되고 지능형 공격을 수행할 수 있도록 하여 조직의 보안을 심각하게 위협하고 있습니다. 영향받는 사용자들은 긴급히 패치를 적용하고 시스템을 업데이트해야 합니다. AI를 활용한 공격 기법의 등장으로 사이버보안 위협이 더욱 고도화되고 있는 추세입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "캐나다 통신 대기업 Rogers, 2026년 두 번째 데이터 유출 사건 공개",
+      "summary": "캐나다의 주요 통신사 Rogers가 2026년 들어 두 번째 데이터 유출 사건을 공개했습니다. 이번 사건은 고객 정보의 보안이 심각하게 침해되었음을 나타냅니다. 같은 해 반복되는 유출 사건은 회사의 보안 체계에 대한 우려를 가중시키고 있습니다. Rogers는 영향을 받은 고객들에게 통지하고 사건에 대한 조사를 진행 중입니다. 이는 대형 통신사의 보안 인프라 강화의 필요성을 다시 한번 입증하는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "date": "2026-12-28"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "기타 뉴스: RSA 양자 연구, 폴란드 에너지 기업 해킹, 패치되지 않은 Windows SMB 취약점",
@@ -13658,62 +13718,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/texas-utility-centerpoint-energy-confirms-breach-after-hacker-leaks-data/",
       "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "태국 광대역 통신사, 포티넷 취약점을 통해 해킹당함",
-      "summary": "태국의 주요 광대역 인터넷 통신사인 3BB가 포티넷(Fortinet) 보안 제품의 취약점을 악용한 해킹 공격의 피해를 입었습니다. 공격자들이 포티넷 시스템의 보안 결함을 이용하여 통신사 네트워크에 무단으로 접근했습니다. 이 사건은 중요 인프라 업체들의 보안 시스템이 얼마나 취약할 수 있는지를 보여주는 사례입니다. 포티넷은 전 세계적으로 널리 사용되는 네트워크 보안 솔루션 제공업체입니다. 이번 해킹으로 인해 다른 포티넷 사용자들도 동일한 취약점에 대한 우려가 제기되고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/thai-broadband-provider-hacked-via-fortinet-vulnerability/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "OpenAI, AI 에이전트와 RubyGems 공격 연결 보도 조사",
-      "summary": "OpenAI가 자사의 AI 에이전트가 RubyGems 공격과 연관되었다는 보도를 조사하고 있습니다. RubyGems는 루비 프로그래밍 언어용 패키지 관리 시스템으로, 이 플랫폼에 대한 공격이 발생했으며 OpenAI의 AI 기술이 연루되었을 가능성이 제기되었습니다. OpenAI는 이 의혹에 대해 본격적인 조사를 시작했으며, 사실 관계를 파악하기 위해 노력하고 있습니다. 이 사건은 AI 기술의 악용 가능성과 보안 위협에 대한 우려를 다시 한 번 부각시키고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/openai-investigates-report-linking-ai-agents-to-rubygems-attack/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "일본 디지털청 24만 명 개인정보 유출 사건",
-      "summary": "일본의 디지털 관련 정부 기관에서 약 24만 명의 개인정보가 유출되는 데이터 침해 사고가 발생했습니다. 해커들이 VPN의 보안 취약점을 악용하여 침입한 것으로 파악됩니다. 이번 사건은 일본 정부의 주요 디지털 인프라에 대한 심각한 보안 위협을 드러냈습니다. VPN 보안 결함의 악용은 정부 기관의 네트워크 보안 강화의 필요성을 강조하고 있습니다. 현재 피해 범위와 유출된 정보의 구체적인 내용에 대한 조사가 진행 중입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/240000-hit-by-data-breach-at-japans-digital-agency/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "애플, iOS 27과 macOS Golden Gate 27 출시로 200개 취약점 패치",
-      "summary": "애플이 새로운 iOS 27과 macOS Golden Gate 27 릴리스를 통해 총 200개의 보안 취약점을 패치했습니다. 이번 업데이트는 아이폰, 아이패드, 맥 사용자들의 기기 보안을 강화하기 위한 대규모 보안 패치입니다. SecurityWeek의 기사에 따르면 이 패치들은 다양한 보안 위협으로부터 사용자를 보호하기 위해 설계되었습니다. 애플 사용자들은 최신 버전으로 업그레이드하여 이러한 취약점으로부터 자신의 기기를 보호할 것을 권장받고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/apple-patches-200-vulnerabilities-with-new-ios-27-macos-golden-gate-27-releases/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "마이크로소프트, 사이버공격 경계와 안전 제약을 담은 AI 행동수칙 발표",
-      "summary": "마이크로소프트가 인공지능 시스템을 위한 행동수칙을 발표했으며, 이는 사이버공격의 경계 설정, 명령 체계, 그리고 안전 제약을 포함하고 있습니다. 이 코드는 AI 시스템이 악의적인 목적으로 사용되는 것을 방지하고, 책임 있는 개발과 배포를 강조합니다. 마이크로소프트는 AI의 안전성과 보안성을 중시하면서 업계 표준 설정에 나서고 있습니다. 이러한 행동수칙은 AI 기술의 급속한 발전에 따른 잠재적 위협으로부터 보호하기 위한 조치입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/microsoft-ai-code-of-conduct-sets-cyberattack-boundaries-chain-of-command-safety-constraints/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "IDC MarketScape: 델, 전 세계 하드웨어 지원 서비스 분야 리더로 인정받다",
-      "summary": "델 테크놀로지스는 AI 기반 옵저버빌리티와 글로벌 전문가 네트워크를 통해 IDC MarketScape 하드웨어 지원 서비스 부문에서 리더로 인정받았습니다. 이번 인정은 델이 고객의 IT 인프라 문제를 선제적으로 감지하고 해결할 수 있는 고도화된 기술 역량을 보유하고 있음을 의미합니다. 전 세계 수천 명의 기술 전문가로 구성된 글로벌 지원 조직은 24시간 365일 고객 지원을 제공합니다. 델의 AI 기반 분석 및 모니터링 솔루션은 다운타임을 최소화하고 시스템 성능을 최적화하는 데 기여합니다. 이러한 종합적인 지원 서비스는 기업의 디지털 혁신과 비즈니스 연속성을 보장하는 핵심 요소입니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/dell-recognized-as-a-leader-by-idc-marketscape-worldwide-hardware-support-services/",
-      "date": "2026-09-14"
     }
   ],
-  "totalItems": 4711,
+  "totalItems": 4717,
   "hasArchive": true
 }
