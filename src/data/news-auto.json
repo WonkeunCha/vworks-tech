@@ -4716,9 +4716,79 @@
     "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
     "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
     "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-    "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+    "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+    "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+    "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+    "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+    "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "구글, 제미나이 AI 코드를 훔친 해커 추적 중",
+      "summary": "구글이 자사의 제미나이(Gemini) AI 모델의 코드를 도용한 해커를 파악하기 위해 조사를 진행 중입니다. 이번 사건은 구글의 주요 AI 기술이 외부로 유출되었을 가능성을 시사하고 있습니다. 구글은 보안 침해의 범위와 영향을 파악하기 위해 조사를 확대하고 있으며, 관련 당국과 협력하고 있습니다. 이 사건은 AI 기술에 대한 사이버 위협이 증가하고 있음을 보여주는 사례입니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "CISO 대화: James Blake, CISO들의 CISO",
+      "summary": "현재 페이지에 접근할 수 없습니다. 웹사이트가 Cloudflare 보안 검증 프로세스를 진행 중이며, JavaScript와 쿠키를 활성화해야 콘텐츠에 접근할 수 있습니다. 이는 DDoS 공격이나 비정상적인 트래픽으로부터 사이트를 보호하기 위한 보안 조치입니다. 사용자는 브라우저 설정에서 JavaScript와 쿠키를 허용한 후 페이지를 새로고침해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Red Hat, Ansible Galaxy 해킹 사건 조사 중",
+      "summary": "Red Hat이 Ansible Galaxy 플랫폼에 대한 해킹 사건을 조사하고 있습니다. Ansible Galaxy는 Ansible 자동화 도구의 역할을 공유하고 관리하는 중앙 저장소로, 많은 조직에서 사용하고 있습니다. 이번 보안 사건으로 인해 플랫폼에 저장된 콘텐츠의 무결성과 사용자 보안에 대한 우려가 제기되고 있습니다. Red Hat은 사건의 범위와 영향을 파악하기 위한 조사를 진행 중이며, 영향을 받은 사용자들에게 적절한 안내를 제공할 것으로 예상됩니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "Citrix 클라우드 서비스, 알려진 Apache 취약점을 통해 해킹당함",
+      "summary": "Citrix의 클라우드 서비스가 알려진 Apache 취약점을 악용한 공격으로 인해 해킹되었습니다. 공격자들은 패치되지 않은 Apache 소프트웨어의 보안 허점을 이용하여 Citrix 클라우드 인프라에 접근했습니다. 이 사건은 정기적인 보안 패치와 업데이트의 중요성을 강조하고 있습니다. 영향을 받은 조직들은 즉시 보안 상태를 점검하고 필요한 패치를 적용해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "HaloPSA 제로데이 취약점 'Halo2Shell', 공개 1일 후 악용됨",
+      "summary": "HaloPSA의 제로데이 취약점 'Halo2Shell'이 공개된 지 단 1일 만에 악의적으로 악용되는 사건이 발생했습니다. 이 취약점은 HaloPSA 시스템에서 원격 코드 실행을 가능하게 하는 심각한 보안 결함입니다. 공격자들은 매우 빠른 시간 내에 이 취약점을 공격에 활용하기 시작했으며, 이는 조직들이 패치를 적용할 시간을 거의 주지 않았습니다. HaloPSA를 사용하는 기업들은 긴급히 이 취약점에 대한 패치를 적용하고 시스템을 점검해야 합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "페이퍼컷, 악용된 제로데이 취약점 패치 배포",
+      "summary": "PaperCut이 현재 공격에 악용되고 있는 제로데이 취약점에 대한 보안 패치를 긴급 배포했습니다. 이 취약점들은 실제 사이버 공격에서 활용되고 있으며, PaperCut 사용자들에게 심각한 보안 위협을 야기하고 있습니다. 회사는 모든 사용자에게 즉시 패치를 적용할 것을 권고하고 있습니다. 패치 배포를 통해 PaperCut은 알려진 취약점으로부터 시스템을 보호하려고 노력하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "산업자동화 거대 기업 피닉스 컨택트, 사이버공격 피해",
+      "summary": "산업자동화 분야의 글로벌 거대 기업인 피닉스 컨택트(Phoenix Contact)가 사이버공격의 대상이 되었습니다. 현재 제공된 정보는 제한적이지만, 이는 산업 제어 시스템과 자동화 솔루션을 다루는 주요 기업에 대한 공격으로 중요한 보안 사건입니다. 산업 기반시설 분야의 핵심 공급업체에 대한 공격은 전 세계 제조업 및 에너지 산업에 광범위한 영향을 미칠 수 있습니다. 이러한 사건은 산업 부문의 사이버보안 강화의 필요성을 다시 한번 강조하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+      "date": "2026-12-29"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "미스트랄 AI, Vibe 사용자에게 영향을 미친 보안 침해 공개",
@@ -13655,71 +13725,8 @@
       "source": "Dell",
       "sourceUrl": "https://www.dell.com/en-us/blog/how-to-choose-the-best-ai-pc-for-your-small-business/",
       "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "AI의 마지막 관문: 대규모 현대식 기기 도입",
-      "summary": "구식 기기는 AI 도입을 방해하는 핵심 장애물입니다. 엔드포인트 전략은 더 이상 IT 부서의 영역을 벗어나 경영진 수준의 논의가 필요한 중요한 사안입니다. 현대식 기기로의 전환은 단순한 기술 업그레이드가 아니라 조직의 AI 혁신 성공을 결정하는 전략적 투자입니다. 기업이 대규모로 AI를 도입하려면 인프라 전반에 걸쳐 하드웨어 현대화를 우선시해야 합니다. 효과적인 엔드포인트 관리는 AI 성능 극대화와 조직 전체의 디지털 전환을 가능하게 하는 필수 요소입니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/the-last-mile-of-ai-modern-devices-at-scale/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Wade Lee가 Dell의 AI 공급망 경쟁력 구축을 돕는 방법",
-      "summary": "Wade Lee는 탄력적인 소싱과 전략적 파트너십을 통해 Dell의 차세대 AI 확장을 지원하는 공급망 전문가입니다. 그는 AI 수요의 급속한 증가에 대응하기 위해 공급망의 회복력과 유연성을 강화하는 데 중점을 두고 있습니다. 지능형 파트너십과 다각화된 소싱 전략을 통해 Dell은 공급망 리스크를 최소화하면서 AI 제품의 안정적인 공급을 보장합니다. Wade Lee의 전략적 접근 방식은 Dell이 경쟁 시장에서 AI 리더십을 유지하는 데 핵심 역할을 하고 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/how-wade-lee-helps-build-dell-s-ai-supply-chain-advantage/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "마이크로소프트, 학생 대상 포괄적 AI 개인정보 보호 규칙 도입 약속",
-      "summary": "마이크로소프트가 미국교사연맹(AFT)과의 협상을 통해 학교에서 사용되는 AI에 대한 보안장치와 개인정보 보호 기준을 채택하기로 합의했습니다. 이는 학생들의 데이터 보호와 AI 시스템의 투명성을 강화하기 위한 포괄적인 조치로 평가됩니다. 해당 합의에는 학생 데이터 수집 제한, 프로파일링 금지, 개인정보의 제3자 공유 제한 등이 포함됩니다. 이러한 움직임은 다른 대형 기술 기업들이 유사한 개인정보 보호 기준을 도입할 것인지에 대한 관심을 불러일으키고 있습니다. 전문가들은 이 사례가 AI 산업 전반의 개인정보 보호 기준 마련에 영향을 미칠 가능성이 있다고 보고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/microsoft-commits-to-sweeping-ai-privacy-rules-for-students-will-other-tech-giants-follow/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "\"보안 통제가 작동하고 있다고 생각한다\"는 더 이상 충분하지 않다",
-      "summary": "보안 담당자(CISO)들은 샘플링된 평가와 특정 시점의 감사만으로는 끊임없이 변화하는 기업 환경에서 보안 통제가 제대로 작동하고 있다는 것을 증명할 수 없다는 것이 핵심이다. 현대 기업의 보안 위협은 지속적으로 진화하고 있으며, 일회성 감시나 부분적인 점검으로는 충분한 보안 보증을 제공할 수 없다. 보안 통제의 효과성을 입증하기 위해서는 지속적이고 포괄적인 모니터링과 검증이 필요하다. 이 기사는 CISO 전략과 위험 관리 측면에서 보안 통제의 검증 방식을 재검토해야 한다는 점을 강조하고 있다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/we-think-the-security-control-is-working-is-no-longer-good-enough/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "100만 달러 샌드박스 챌린지, 리눅스 커널 결함 발견",
-      "summary": "Vercel이 개최한 100만 달러 규모의 샌드박스 챌린지에서 1,285건의 버그 보고서가 제출되었으며, 이를 통해 리눅스 커널의 다양한 결함이 발견되었습니다. 이 챌린지는 보안 연구자들이 샌드박스 환경의 취약점을 발굴하도록 유도하는 버그 바운티 프로그램으로 운영되었습니다. 발견된 리눅스 커널 결함들은 시스템 보안에 심각한 영향을 미칠 수 있는 중요한 취약점들입니다. 이러한 대규모 챌린지는 오픈소스 소프트웨어의 보안 강화에 기여하고 있으며, 전문 보안 연구자들의 참여로 더욱 효과적인 결과를 도출했습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/1-million-sandbox-challenge-uncovers-linux-kernel-flaws/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Exein, 물리적 AI 보안을 위해 17억 달러 기업가치로 2억 7천만 달러 투자유치",
-      "summary": "사이버보안 회사 Exein이 물리적 AI 보안 분야에서 2억 7천만 달러의 펀딩을 확보했으며, 이를 통해 회사의 기업가치는 17억 달러로 평가받았습니다. 이 투자유치는 IoT 보안 및 AI 기술에 대한 시장의 높은 관심을 반영하고 있습니다. Exein은 물리적 환경에서의 보안 위협으로부터 보호하는 솔루션을 개발하고 있으며, 이번 자금조달을 통해 기술 개발과 시장 확대를 추진할 계획입니다. 이는 IoT 보안 분야에서의 주요 투자 사례로 주목되고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/exein-secures-270m-at-1-7b-valuation-for-physical-ai-security/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "텍사스 전력회사 센터포인트 에너지, 해커의 데이터 유출 후 침해 사실 확인",
-      "summary": "텍사스의 주요 전력 공급 업체인 센터포인트 에너지(CenterPoint Energy)가 해커에 의한 데이터 유출 사건 이후 시스템 침해를 공식 확인했습니다. 해당 해커는 탈취한 데이터를 온라인에 유출시켰으며, 이로 인해 고객 정보 보안에 심각한 위협이 발생했습니다. 본 사건은 중요 기반시설인 전력 회사를 대상으로 한 사이버 공격이라는 점에서 국가 안보 차원의 우려를 낳고 있습니다. 센터포인트 에너지는 현재 침해 범위와 영향받은 사용자 정보에 대해 조사 중인 것으로 알려졌습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/texas-utility-centerpoint-energy-confirms-breach-after-hacker-leaks-data/",
-      "date": "2026-09-15"
     }
   ],
-  "totalItems": 4717,
+  "totalItems": 4724,
   "hasArchive": true
 }
