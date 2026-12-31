@@ -3,6 +3,51 @@
   "items": [
     {
       "id": "aHR0cHM6Ly93d3cu",
+      "title": "CISA, 7가지 악용되고 있는 취약점의 즉시 패치 촉구",
+      "summary": "미국 사이버보안 및 기반시설보안청(CISA)이 현재 악용 중인 7가지 취약점에 대한 긴급 패치를 권고했습니다. 이 취약점들은 이미 사이버 공격에 활용되고 있어 보안 위협이 현실화된 상태입니다. 조직들은 영향받는 시스템을 파악하고 즉시 보안 업데이트를 적용해야 합니다. CISA의 공식 권고는 기업과 정부 기관의 사이버보안 태세 강화를 위한 필수 조치입니다. 패치 적용 지연 시 악의적 행위자의 공격 대상이 될 위험이 증가합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "오스카 헬스 데이터 유출로 810만 명 영향",
+      "summary": "미국 보험사 오스카 헬스(Oscar Health)에서 대규모 데이터 유출 사고가 발생하여 810만 명의 개인정보가 노출되었습니다. 이번 사고로 고객들의 민감한 보건 정보와 개인식별정보가 위험에 처하게 되었습니다. 오스카 헬스는 사고 사실을 공시하고 영향을 받은 고객들에게 무료 신용 모니터링 서비스를 제공하고 있습니다. 보안 전문가들은 보험 및 의료 산업을 대상으로 한 사이버 공격이 증가하는 추세를 경고하고 있습니다. 이번 사건은 대규모 조직의 데이터 보호 체계 강화의 필요성을 다시 한 번 부각시켰습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "와이오밍주, 12월에 사이버 긴급사태를 선포한 네 번째 주가 되다",
+      "summary": "와이오밍주가 12월 중 사이버 긴급사태를 선포함으로써 올해 사이버 긴급사태를 선포한 네 번째 주가 되었습니다. 이는 미국 전역에서 사이버 위협이 증가하고 있으며, 각 주 정부들이 이에 대응하기 위해 긴급사태 선포라는 조치를 취하고 있음을 보여줍니다. 사이버 긴급사태 선포는 주 정부가 추가 자원과 권한을 동원하여 사이버 공격에 대응할 수 있도록 합니다. 이러한 추세는 국가적 차원의 사이버 보안 위협이 얼마나 심각한지를 반영하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "바이트댄스 AI 에이전트의 심각한 취약점이 공격에 악용됨",
+      "summary": "바이트댄스의 AI 에이전트에서 발견된 심각한 취약점이 실제 공격에 악용되고 있는 것으로 보도되었습니다. 이 취약점은 공격자들이 AI 시스템을 통해 무단으로 접근하거나 악의적인 작업을 수행할 수 있게 하는 것으로 알려져 있습니다. 보안 전문가들은 이러한 AI 기반 시스템의 취약점이 광범위한 보안 위협을 초래할 수 있다고 경고하고 있습니다. 바이트댄스를 포함한 기업들은 즉각적인 패치 및 보안 조치를 취할 것을 권고받고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "ezTaxReturn 데이터 유출로 260만 명 영향",
+      "summary": "세금 신고 소프트웨어인 ezTaxReturn에서 발생한 데이터 유출 사고로 약 260만 명의 개인정보가 노출되었습니다. 이 사건은 금융 및 세무 관련 개인 정보를 다루는 서비스의 보안 취약점을 드러내는 심각한 사건입니다. 유출된 정보에는 사용자의 개인식별정보(PII)와 세무 관련 민감한 데이터가 포함된 것으로 추정됩니다. 해당 기업은 현재 영향을 받은 사용자들에게 공지하고 신용 모니터링 서비스 제공 등의 대응 조치를 취하고 있습니다. 이번 사건은 개인 재무 정보를 취급하는 기업들의 강화된 보안 체계 구축의 필요성을 강조하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
       "title": "구글, 제미나이 AI 코드를 훔친 해커 추적 중",
       "summary": "구글이 자사의 제미나이(Gemini) AI 모델의 코드를 도용한 해커를 파악하기 위해 조사를 진행 중입니다. 이번 사건은 구글의 주요 AI 기술이 외부로 유출되었을 가능성을 시사하고 있습니다. 구글은 보안 침해의 범위와 영향을 파악하기 위해 조사를 확대하고 있으며, 관련 당국과 협력하고 있습니다. 이 사건은 AI 기술에 대한 사이버 위협이 증가하고 있음을 보여주는 사례입니다.",
       "category": "보안",
@@ -7635,7 +7680,7 @@
     }
   ],
   "sources": {
-    "SecurityWeek": 562,
+    "SecurityWeek": 567,
     "VAST Data": 42,
     "Dell": 197,
     "HPE": 47

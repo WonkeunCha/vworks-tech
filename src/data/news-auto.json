@@ -4723,9 +4723,59 @@
     "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
     "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
     "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-    "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+    "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+    "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+    "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+    "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
   ],
   "items": [
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "CISA, 7가지 악용되고 있는 취약점의 즉시 패치 촉구",
+      "summary": "미국 사이버보안 및 기반시설보안청(CISA)이 현재 악용 중인 7가지 취약점에 대한 긴급 패치를 권고했습니다. 이 취약점들은 이미 사이버 공격에 활용되고 있어 보안 위협이 현실화된 상태입니다. 조직들은 영향받는 시스템을 파악하고 즉시 보안 업데이트를 적용해야 합니다. CISA의 공식 권고는 기업과 정부 기관의 사이버보안 태세 강화를 위한 필수 조치입니다. 패치 적용 지연 시 악의적 행위자의 공격 대상이 될 위험이 증가합니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "오스카 헬스 데이터 유출로 810만 명 영향",
+      "summary": "미국 보험사 오스카 헬스(Oscar Health)에서 대규모 데이터 유출 사고가 발생하여 810만 명의 개인정보가 노출되었습니다. 이번 사고로 고객들의 민감한 보건 정보와 개인식별정보가 위험에 처하게 되었습니다. 오스카 헬스는 사고 사실을 공시하고 영향을 받은 고객들에게 무료 신용 모니터링 서비스를 제공하고 있습니다. 보안 전문가들은 보험 및 의료 산업을 대상으로 한 사이버 공격이 증가하는 추세를 경고하고 있습니다. 이번 사건은 대규모 조직의 데이터 보호 체계 강화의 필요성을 다시 한 번 부각시켰습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "와이오밍주, 12월에 사이버 긴급사태를 선포한 네 번째 주가 되다",
+      "summary": "와이오밍주가 12월 중 사이버 긴급사태를 선포함으로써 올해 사이버 긴급사태를 선포한 네 번째 주가 되었습니다. 이는 미국 전역에서 사이버 위협이 증가하고 있으며, 각 주 정부들이 이에 대응하기 위해 긴급사태 선포라는 조치를 취하고 있음을 보여줍니다. 사이버 긴급사태 선포는 주 정부가 추가 자원과 권한을 동원하여 사이버 공격에 대응할 수 있도록 합니다. 이러한 추세는 국가적 차원의 사이버 보안 위협이 얼마나 심각한지를 반영하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "바이트댄스 AI 에이전트의 심각한 취약점이 공격에 악용됨",
+      "summary": "바이트댄스의 AI 에이전트에서 발견된 심각한 취약점이 실제 공격에 악용되고 있는 것으로 보도되었습니다. 이 취약점은 공격자들이 AI 시스템을 통해 무단으로 접근하거나 악의적인 작업을 수행할 수 있게 하는 것으로 알려져 있습니다. 보안 전문가들은 이러한 AI 기반 시스템의 취약점이 광범위한 보안 위협을 초래할 수 있다고 경고하고 있습니다. 바이트댄스를 포함한 기업들은 즉각적인 패치 및 보안 조치를 취할 것을 권고받고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cu",
+      "title": "ezTaxReturn 데이터 유출로 260만 명 영향",
+      "summary": "세금 신고 소프트웨어인 ezTaxReturn에서 발생한 데이터 유출 사고로 약 260만 명의 개인정보가 노출되었습니다. 이 사건은 금융 및 세무 관련 개인 정보를 다루는 서비스의 보안 취약점을 드러내는 심각한 사건입니다. 유출된 정보에는 사용자의 개인식별정보(PII)와 세무 관련 민감한 데이터가 포함된 것으로 추정됩니다. 해당 기업은 현재 영향을 받은 사용자들에게 공지하고 신용 모니터링 서비스 제공 등의 대응 조치를 취하고 있습니다. 이번 사건은 개인 재무 정보를 취급하는 기업들의 강화된 보안 체계 구축의 필요성을 강조하고 있습니다.",
+      "category": "보안",
+      "source": "SecurityWeek",
+      "sourceUrl": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "date": "2026-12-30"
+    },
     {
       "id": "aHR0cHM6Ly93d3cu",
       "title": "구글, 제미나이 AI 코드를 훔친 해커 추적 중",
@@ -13680,53 +13730,8 @@
       "source": "SecurityWeek",
       "sourceUrl": "https://www.securityweek.com/hackuity-raises-19-million-for-ai-powered-vulnerability-management/",
       "date": "2026-09-16"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "프리미어 의료 그룹 데이터 유출 사건으로 28만 명 피해",
-      "summary": "프리미어 의료 그룹(Premier Medical Group)에서 28만 명의 개인정보가 유출되는 데이터 유출 사건이 발생했습니다. 이 사건은 SecurityWeek에 의해 보도된 의료 산업의 주요 보안 침해 사건입니다. 해커들이 의료 기관의 환자 정보에 접근하여 민감한 개인정보를 탈취했을 것으로 추정됩니다. 이번 유출로 인해 영향을 받은 개인들은 신원 도용 및 관련 범죄의 위험에 노출될 가능성이 있습니다. 의료 기관들은 환자 데이터 보호를 위한 강화된 사이버보안 대책의 필요성이 더욱 강조되고 있습니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/280000-impacted-by-premier-medical-group-data-breach/",
-      "date": "2026-09-16"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Chrome과 Firefox, 115개의 취약점을 패치하는 업데이트 출시",
-      "summary": "Chrome과 Firefox 브라우저가 각각의 최신 보안 업데이트를 통해 총 115개의 취약점을 패치했습니다. 이번 업데이트는 사용자들의 브라우징 보안을 강화하고 악의적인 공격으로부터 보호하기 위해 출시되었습니다. 양쪽 브라우저 모두 중요한 보안 결함들을 수정하여 사용자 데이터 유출 및 악성 코드 실행 등의 위험을 완화했습니다. 보안 전문가들은 사용자들에게 최대한 빨리 최신 버전으로 업데이트할 것을 권장하고 있습니다. 이러한 정기적인 보안 업데이트는 사이버 위협에 대응하기 위한 브라우저 개발사들의 필수적인 노력입니다.",
-      "category": "보안",
-      "source": "SecurityWeek",
-      "sourceUrl": "https://www.securityweek.com/chrome-firefox-updates-patch-115-vulnerabilities/",
-      "date": "2026-09-16"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "혁신을 위해 설계된 솔루션: Dell AI 리더십을 뒷받침하는 완전한 스택",
-      "summary": "Dell Technologies는 AI 인프라 분야에서 다른 어떤 기업보다 많은 Market Leader 상을 수상하며 업계 리더십을 입증했습니다. IT 전문가들의 투표를 통해 Dell의 AI 솔루션이 기업의 혁신 요구에 가장 적합한 것으로 평가받았습니다. Dell은 하드웨어, 소프트웨어, 서비스에 이르는 완전한 스택을 제공함으로써 고객들의 AI 도입을 가속화하고 있습니다. 이러한 성과는 Dell이 AI 시대의 기술 혁신에 얼마나 적극적으로 대응하고 있는지를 보여줍니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/built-for-innovation-the-full-stack-behind-dell-ai-leadership/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "Google Chrome에서 탭을 복구하는 방법",
-      "summary": "Google Chrome에서 실수로 닫은 탭을 빠르게 복구할 수 있는 여러 가지 방법이 있습니다. 키보드 단축키(Ctrl+Shift+T), 브라우저 히스토리, 세션 파일 등을 활용하여 잃어버린 탭을 쉽게 찾을 수 있습니다. Chrome의 설정을 조정하여 시작 시 이전 탭을 자동으로 복구하도록 구성할 수 있습니다. 정기적인 백업과 동기화 기능을 활성화하면 향후 탭 손실을 효과적으로 방지할 수 있습니다. 이러한 방법들을 통해 생산성을 높이고 중요한 정보 손실을 막을 수 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/how-to-restore-tabs-on-google-chrome/",
-      "date": "2026-09-15"
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cu",
-      "title": "소규모 비즈니스를 위한 최고의 AI PC 선택하기",
-      "summary": "AI PC는 기기 내에서 지능형 작업을 수행하여 더 빠른 생산성과 강화된 보안을 제공합니다. 클라우드에 의존하지 않고 로컬에서 처리되는 AI 기능으로 인해 데이터 보안이 향상되고 응답 속도가 빨라집니다. 소규모 비즈니스는 AI PC를 통해 운영 효율성을 크게 개선할 수 있습니다. 이제는 기존의 AI 전략을 재검토하고 온디바이스 AI 기술을 활용한 새로운 접근 방식을 고려해야 할 시점입니다. AI PC 도입으로 경쟁력 있는 비즈니스 환경에서 우위를 확보할 수 있습니다.",
-      "category": "서버",
-      "source": "Dell",
-      "sourceUrl": "https://www.dell.com/en-us/blog/how-to-choose-the-best-ai-pc-for-your-small-business/",
-      "date": "2026-09-15"
     }
   ],
-  "totalItems": 4724,
+  "totalItems": 4729,
   "hasArchive": true
 }
