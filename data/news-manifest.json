@@ -1,6 +1,18 @@
 {
   "quarters": [
     {
+      "key": "2027-Q1",
+      "file": "news-2027-Q1.json",
+      "count": 1,
+      "sources": {
+        "Dell": 1
+      },
+      "dateRange": {
+        "from": "2027-01-04",
+        "to": "2027-01-04"
+      }
+    },
+    {
       "key": "2026-Q4",
       "file": "news-2026-Q4.json",
       "count": 857,
@@ -74,6 +86,6 @@
       }
     }
   ],
-  "totalItems": 4733,
-  "lastUpdated": "2027-01-01T05:50:09.581Z"
+  "totalItems": 4734,
+  "lastUpdated": "2027-01-02T05:17:03.070Z"
 }
